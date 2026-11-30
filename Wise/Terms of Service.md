@@ -345,6 +345,10 @@ Money added to your Wise Account by Auto Top-Up may be subject to Reversal or ch
 
 **12.17 Receiving Money from USD Account Details.** You may receive funds into your Wise Account using the US Automated Clearing House system or domestic wire transfer method. If you choose to receive money using these methods, for example by sharing your USD Account Details with a payee, you will not have access to such funds until we receive the cleared funds, which could take several days or longer.
 
+**12.18 Connecting and using third-parties.** You may connect eligible third-party artificial intelligence agents ('AI Agents') provided by third-party providers ('Agent Providers') to your Wise Account using our Model Context Protocol (MCP) service. The MCP Service is read-only. By connecting an AI Agent you are allowing it to view the specific data and profiles you authorise and instruct Wise to share this authorised data with the AI Agent and Agent Provider. Your use of any AI Agent is governed solely by your agreement with the Agent Provider and whilst Wise takes steps to limit and mask sensitive personal data before sharing, subsequent handling of your data is governed by the Agent Provider's own terms and privacy policy.
+
+**12.19 Access and security using AI Agents.** You are responsible for operating any systems or AI Agents you connect to your Wise Account and decide what access to grant AI Agents. We may suspend or disconnect an AI Agent where we reasonably suspect misuse or a security risk. You may view connected AI Agents or disconnect any AI Agent at any time through your account settings. Wise does not control, endorse, or recommend any AI Agent and is not responsible for their acts, omissions, data handling practices once shared, or the accuracy, completeness, or reliability of any output they produce.
+
 13\. Reversals and Chargebacks
 ------------------------------
 
