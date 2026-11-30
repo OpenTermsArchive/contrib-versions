@@ -9,7 +9,7 @@ July 1st, 2019
 
 Jotta AS (“Jottacloud”) offers a cloud storage service (“Service”) that lets you back up, store, synchronize and share files over the internet.
 
-These terms of use (the “Agreement”), and our [Privacy Policy](https://www.jottacloud.com/de/privacy.html) , is a legal binding agreement between Jottacloud and you the user. References to “we,” “our” and “us” refer to Jottacloud, while “you”, “your” and “user” refer to the user or customer.
+These terms of use (the “Agreement”), and our [Privacy Policy](https://jottacloud.com/de/privacy) , is a legal binding agreement between Jottacloud and you the user. References to “we,” “our” and “us” refer to Jottacloud, while “you”, “your” and “user” refer to the user or customer.
 
 By using the Service, you agree to and are bound by the terms of this agreement.
 
@@ -93,7 +93,7 @@ The User shall notify Jottacloud about changes in email address and payment info
 
 ### 11\. Privacy and data collection
 
-Jottacloud may collect and store non-personally identifiable information that is connected to the use of the Service. This includes statistics and performance metrics related to the software. This information is sent to Jottacloud and may only be used by Jottacloud according to our [Privacy Policy](https://www.jottacloud.com/de/privacy.html) .
+Jottacloud may collect and store non-personally identifiable information that is connected to the use of the Service. This includes statistics and performance metrics related to the software. This information is sent to Jottacloud and may only be used by Jottacloud according to our [Privacy Policy](https://jottacloud.com/de/privacy) .
 
 If presented with a binding court order from a Norwegian Court, Jottacloud will hand over personal user data to Norwegian authorities in accordance with the court order. Jottacloud will notify the user of such events, to the extent permitted by Norwegian law.
 
