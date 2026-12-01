@@ -239,49 +239,79 @@ Your requests are **not used to train or improve AI models**.
 
 ##### 4.5.2 Inference
 
-With Inference, we provide AI models that you can integrate into your applications via an application programming interface (API). **The AI models are operated entirely on our own Hetzner infrastructure**.
+With Inference, we provide AI models that you can integrate into your applications via an application programming interface (API).
 
-###### What data do we process and how does it reach Hetzner?
+**The AI models are operated entirely on our own Hetzner infrastructure. All data processed as part of the Inference service is processed exclusively within the European Union (EU).**
+
+###### What data is processed and how does Hetzner receive it?
+
+**The contents of your AI requests and the generated responses are not stored (Zero Retention Policy).**
 
 **Prompts and outputs**  
-The **content of your request** (prompt) is sent to our Hetzner servers and processed there to generate an **answer** (output).
+The contents of your requests (prompts) are sent to our Hetzner servers and processed there to generate responses (outputs).
 
-**Logfiles**  
-When you use the API, we also store the following technical data in a logfile:
+**Connection data**  
+When you use the Inference service, your IP address is stored.
 
-*   IP address (we store this in anonymized form)
+**Log files for managing the service**  
+When you manage the Inference service (e.g. create API tokens or retrieve a list of available AI models), the following data is stored:
+
+*   IP address
 *   Date and time of access
-*   Metadata of the API request (including HTTP requests and status codes)
-*   Settings selected by the user for the API request (e.g. the maximum length of the generated answer)
+*   Project ID and customer account ID
+*   Function of the service used and query parameters (e.g. filtering available AI models)
+*   HTTP method (type of request), status code (result of the request), and size and duration of the request and response
+*   User agent (information about the software used, e.g. browser or application)
+*   Referer (web address from which the request was made, if provided)
+*   Request ID (technical identifier used to identify an individual request) and trace ID (technical identifier used to track processing across multiple systems)
 
-The content of your requests and answers is not included in the logfiles.
+**Log files for processing AI requests**  
+When you send requests to an AI model, the following data is stored:
+
+*   IP address
+*   AI model used
+*   Settings you specify for the request (e.g. the maximum length of the generated response)
+*   Number of tokens processed for the request, the generation of the response, and the related calculations
+*   Technical information about the request and its processing (e.g. function of the service used, duration of the request, and output speed)
+*   Request ID (technical identifier used to identify an individual request) and token ID (technical identifier of the API token used)
+
+**Additional technical error logs**  
+Additional technical process and error logs are created to identify and resolve technical errors. Depending on the system involved, these logs may contain the following data in addition to the technical data already listed:
+
+*   Resource names
+*   Masked API tokens and hash values of API tokens
 
 **Billing data**  
-A Hetzner customer account is required to use Inference. The use of the AI service is billed via this account. In this context, we store the following **billing data**:
+A Hetzner customer account is required to use the Inference service. Billing is also handled through this account. For this purpose, we store the following data:
 
 *   Project ID
-*   Name of the API token (you can choose this yourself)
+*   Name of the API token (you can choose this name yourself)
 *   Time of the request
 *   Number of input and output tokens processed
 
-The content of your requests and answers is not included in the billing data.
+###### Why and on what legal basis is the data processed?
 
-###### Why do we process the data and what is the legal basis?
+We process the contents of your requests to **provide you with the Inference service** (Art. 6 (1) (b) GDPR).  
+Where we process personal data on your behalf, we act as a data processor.
 
-We process the content of your requests and the billing data to **provide the Inference service** and to bill you for its use. (Art. 6(1)(b) GDPR)
+We process billing data and the log data required for billing to **charge you for the use of the service** (Art. 6 (1) (b) GDPR). We also store the required billing data to comply with **legal retention requirements** (Art. 6 (1) (c) GDPR).
 
-We process the logfiles to ensure the **secure and reliable operation of the service**. (Art. 6(1)(f) GDPR)
+We process connection data, log files, and technical error logs to **ensure the secure and reliable operation of the service** and to **identify and resolve technical errors** (Art. 6 (1) (f) GDPR).
+
+We also process log data to create anonymized statistics in order to **analyze the use of our service and further develop it** (Art. 6 (1) (f) GDPR).
 
 ###### Who has access to the data and is it shared with third parties?
 
-*   **Your requests and the answers are processed on our servers and do not leave the Hetzner infrastructure.**
-*   Only **authorized Hetzner employees** have access to the **billing data** and **logfiles**.
+*   **Your requests and the responses are processed on our servers and do not leave the Hetzner infrastructure.**
+*   Only **authorized Hetzner employees** have access to the stored data.
 
-###### How long do we store the data?
+###### How long is the data stored?
 
-*   **Prompts and outputs**: Under our **zero-retention policy**, we do not store them. They are also not used in any other way to train or improve the AI models.
-*   **Logfiles**: 6 months
-*   **Billing data**: **8 years** (in accordance with statutory tax and commercial law retention requirements)
+*   **Prompts and outputs**: These are **not stored** under our Zero Retention Policy and are not used to train or improve the AI models.
+*   **Connection data and log files for processing AI requests**: **90 days**.
+*   **Log files for managing the service**: **9 days**.
+*   **Additional technical error logs**: As several technical systems are involved in processing, different retention periods apply. The logs are deleted **after no more than 60 days**.
+*   **Billing data**: **8 years** (in accordance with retention requirements under tax and commercial law).
 
 #### [4.6 Customer Account](https://www.hetzner.com/legal/privacy-policy/#collapse_4-6)
 
