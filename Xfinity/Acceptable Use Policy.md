@@ -1,158 +1,124 @@
-Acceptable Use Policy for Xfinity® Internet
+Customer Agreements, Policies & Service Disclosures
+---------------------------------------------------
 
-View full agreement [English (PDF)](https://assets.comcast.com/assets/dotcom/learn/Files/FEDCM-MIG/Batch-2/PDF/pages/Corporate/Customers/Policies/HighSpeedInternetAUP/Xfinity_Internet_AUP_Residential_ENG_02012021.pdf) **|** [Spanish (PDF)](https://assets.comcast.com/assets/dotcom/learn/Files/FEDCM-MIG/Batch-2/PDF/pages/Corporate/Customers/Policies/HighSpeedInternetAUP/Xfinity%20Internet%20AUP%20Residential_Spanish_02012021.pdf)
+Comcast strives to provide consumers with accessible, easy-to-understand information about the services we provide, so they can make informed decisions about which services best meet their needs. Consistent with that goal, we have designed this page to act as a single place where consumers and others can come to access and review the relevant policies, agreements, and other information about these services.
 
-**Why is Comcast providing this Policy to me?**
------------------------------------------------
+**Xfinity Residential Services**
 
-Comcast's goal is to provide its customers with the best residential cable Internet service possible. In order to help accomplish this, Comcast has adopted this Acceptable Use Policy (the “Policy”). This Policy outlines acceptable use of the residential Xfinity Internet service, including Comcast-provided Xfinity WiFi Internet service (collectively, the “Service”). This Policy is in addition to any restrictions or conditions contained in the Comcast Agreement for Residential Services (the “Subscriber Agreement”) available at [https://www.xfinity.com/policies](https://www.xfinity.com/policies). The Frequently Asked Questions (“FAQs”) at [https://www.xfinity.com/support/internet/comcast-acceptable-use-policy/](https://www.xfinity.com/support/internet/comcast-acceptable-use-policy/) explain how Comcast implements and applies many of the provisions contained in this Policy. All capitalized terms used in this Policy that are not defined here have the meanings given to them in the Subscriber Agreement.
+**General**
 
-All residential Xfinity Internet customers (the “customer,” “user,” “you,” or “your”) and all others who use the Service must comply with this Policy. Your failure, or others' failure, to comply with this Policy could result in the suspension or termination of your or their Service accounts. Therefore, you should take steps to ensure that others you permit to use your Service are aware of this Policy and agree to abide by it. If you are unwilling to comply with this Policy, you must immediately stop all use of the Service and notify Comcast so that it can close your account.
+[Xfinity Residential Services Agreement](https://www.xfinity.com/Corporate/Customers/Policies/SubscriberAgreement)
 
-**Does this Policy apply to my use of Xfinity WiFi-identified services inside and outside of my premises and in public places?**
---------------------------------------------------------------------------------------------------------------------------------
+[Additional Xfinity Internet & Xfinity Voice Terms](https://www.xfinity.com/Corporate/Customers/Policies/additionalterms)
 
-This Policy applies to your use of the Service if you are a residential Xfinity Internet customer who accesses Comcast-provided, Xfinity WiFi-identified services inside or outside of your premises or in public places using an Xfinity Internet login and password. You can learn more about Comcast-provided Xfinity WiFi services by going to the portal at [https://wifi.xfinity.com/](https://wifi.xfinity.com/). In the event certain provisions of this Policy may not apply to all uses of Xfinity WiFi-identified services, we explain those exceptions in the FAQs at [https://wifi.xfinity.com/faq.php](https://wifi.xfinity.com/faq.php).
+[Comcast Xfinity Customer Privacy Notice](https://www.xfinity.com/Corporate/Customers/Policies/CustomerPrivacy)
 
-**How will I know when Comcast changes this Policy and how do I report violations of it?**
-------------------------------------------------------------------------------------------
+[Comcast Acceptable Use Policy for Residential Services](https://preview.www.xfinity.com/policies/residential-acceptable-use-policy)
 
-Comcast may revise this Policy from time to time by posting a new version on the website at [https://www.xfinity.com/](https://www.xfinity.com/) or any successor URL(s) (the “Xfinity Website”). Comcast will use reasonable efforts to make customers aware of any changes to this Policy, which may include sending email announcements or posting information on the Xfinity Website. Revised versions of this Policy are effective immediately upon posting. Accordingly, customers of the Service should read any Comcast announcements they receive and regularly visit the Xfinity Website and review this Policy to ensure that their activities conform to the most recent version. You can send questions regarding this Policy to, and report violations of it, at [https://www.xfinity.com/support/account/ways-to-get-help](https://www.xfinity.com/support/account/ways-to-get-help). To report child exploitation or another child-related incident involving the Internet, go to [https://internetsecurity.xfinity.com/help/report-abuse](https://internetsecurity.xfinity.com/help/report-abuse).
+[Comcast Automatic Payments Terms and Conditions](https://www.xfinity.com/Corporate/Customers/Policies/autopayagreement)
 
-1.  **1\. Prohibited Uses and Activities**
-    --------------------------------------
-    
-    ### **What uses and activities does Comcast prohibit?**
-    
-    In general, the Policy prohibits uses and activities involving the Service that are illegal, infringe the rights of others, or interfere with or diminish the use and enjoyment of the Service by others. For example, these prohibited uses and activities include, but are not limited to, using the Service, Customer Equipment, or the Comcast Equipment, either individually or in combination with one another, to:
-    
-    #### **CONDUCT AND INFORMATION RESTRICTIONS**
-    
-    *   undertake or accomplish any unlawful purpose. This includes, but is not limited to, posting, storing, transmitting or disseminating information, data or material which is libelous, obscene, unlawful, threatening or defamatory, or which infringes the intellectual property rights of any person or entity, or which in any way constitutes or encourages conduct that would constitute a criminal offense, or otherwise violate any local, state, federal, or non-U.S. law, order, or regulation;
-        
-    *   post, store, send, transmit, or disseminate any information or material which a reasonable person could deem to be unlawful;
-        
-    *   upload, post, publish, transmit, reproduce, create derivative works of, or distribute in any way information, software or other material obtained through the Service or otherwise that is protected by copyright or other proprietary right, without obtaining any required permission of the owner;
-        
-    *   transmit unsolicited bulk or commercial messages commonly known as “spam;”
-        
-    *   send very large numbers of copies of the same or substantially similar messages, empty messages, or messages which contain no substantive content, or send very large messages or files that disrupts a server, account, blog, newsgroup, chat, or similar service;
-        
-    *   initiate, perpetuate, or in any way participate in any pyramid or other illegal scheme;
-        
-    *   participate in the collection of very large numbers of email addresses, screen names, or other identifiers of others (without their prior consent), a practice sometimes known as spidering or harvesting, or participate in the use of software (including “spyware”) designed to facilitate this activity;
-        
-    *   collect responses from unsolicited bulk messages;
-        
-    *   falsify, alter, or remove message headers;
-        
-    *   falsify references to Comcast or its network, by name or other identifier, in messages;
-        
-    *   impersonate any person or entity, engage in sender address falsification, forge anyone else’s digital or manual signature, or perform any other similar fraudulent activity (for example, “phishing”);
-        
-    *   violate the rules, regulations, terms of service, or policies applicable to any network, server, computer database, service, application, system, or website that you access or use;
-        
-    
-    #### **TECHNICAL RESTRICTIONS**
-    
-    *   access any other person’s computer or computer system, device, sensor, camera, network, software, or data without his or her knowledge and consent; breach the security of another user or system; or attempt to circumvent the user authentication or security of any host, network, or account. This includes, but is not limited to, accessing data not intended for you, logging into or making use of a server or account you are not expressly authorized to access, or probing the security of other hosts, networks, or accounts without express permission to do so;
-        
-    *   use or distribute tools or devices designed or used for compromising security or whose use is otherwise unauthorized, such as password guessing programs, decoders, password gatherers, keystroke loggers, analyzers, cracking tools, packet sniffers, encryption circumvention devices, or Trojan Horse programs. Unauthorized port scanning is strictly prohibited;
-        
-    *   copy, distribute, or sublicense any proprietary software provided in connection with the Service by Comcast or any third party, except that you may make one copy of each software program for back-up purposes only;
-        
-    *   distribute programs that make unauthorized changes to software (cracks);
-        
-    *   use or run dedicated, stand-alone equipment or servers from the Premises that provide network content or any other services to anyone outside of your Premises local area network (“Premises LAN”), also commonly referred to as public services or servers. Examples of prohibited equipment and servers include, but are not limited to, email, web hosting, file sharing, and proxy services and servers;
-        
-    *   use or run programs, devices, or equipment from the Premises that provide network content or any other services to anyone outside of your Premises LAN, except for your personal and non-commercial residential use;
-        
-    *   service, alter, modify, or tamper with the Comcast Equipment or Service or permit any other person to do the same who is not authorized by Comcast;
-        
-    
-    #### **NETWORK AND USAGE RESTRICTIONS**
-    
-    *   use the Service for any purpose other than personal and non-commercial residential use (except for your individual use for telecommuting);
-        
-    *   use the Service for operation as an Internet service provider or for any business, other legal entity, or organization purpose (whether or not for profit);
-        
-    *   restrict, inhibit, or otherwise interfere, regardless of intent, purpose or knowledge, with the ability of any other person to use or enjoy the Service (except for tools for safety and security functions such as parental controls, for example), including, without limitation, posting or transmitting any information or software which contains a worm, virus, or other harmful feature, or
-        
-    *   impede others’ ability to use, send, or retrieve information using the Service;
-        
-    *   restrict, inhibit, interfere with, or otherwise disrupt or cause a performance degradation, regardless of intent, purpose or knowledge, to the Service or any Comcast (or Comcast supplier) host, server, backbone network, node or service, or otherwise cause a performance degradation to any Comcast (or Comcast supplier) facilities used to deliver the Service;
-        
-    *   resell the Service or otherwise make available to anyone outside the Premises the ability to use the Service (for example, through WiFi or other methods of networking), in whole or in part, directly or indirectly, with the sole exception of your use of Comcast-provided WiFi service in accordance with its then-current terms and policies;
-        
-    *   connect the Comcast Equipment to any computer or device outside of your Premises;
-        
-    *   interfere with computer networking or telecommunications service to any user, host or network, including, without limitation, denial of service attacks, flooding of a network, overloading a service, improper seizing and abusing operator privileges, and attempts to “crash” a host; or
-        
-    *   access and use the Service with anything other than a dynamic Internet Protocol (“IP”) address that adheres to the dynamic host configuration protocol (“DHCP”). You may not configure the Service or any related equipment to access or use a static IP address or use any protocol other than DHCP unless you are subject to a Service plan that expressly permits you to do so.
-        
-2.  **2\. Customer Conduct and Features of the Service**
-    ----------------------------------------------------
-    
-    ### **What obligations do I have under this Policy?**
-    
-    You are responsible for your own compliance with this Policy. You are also responsible for any use or misuse of the Service that violates this Policy by anyone else you permit to access the Service (such as a friend, family member, or guest) with one exception: In cases where you permit others to access your Comcast-provided, Xfinity WiFi-identified Internet Service with their own login information, those users are responsible for complying with all then-current terms and policies that apply to their access. You can learn more about Comcast-provided WiFi access at [https://wifi.xfinity.com/](https://wifi.xfinity.com/).
-    
-    Comcast recommends against enabling file or printer sharing unless you do so in strict compliance with all security recommendations and features provided by Comcast and the manufacturer of the applicable file or printer sharing devices. Any files or devices you choose to make available for shared access on a home LAN, for example, should be protected with a strong password or as otherwise appropriate.
-    
-    In all cases, you are solely responsible for the security of any device you connect to the Service, including third party devices that provide or include any communications services, including any data stored or shared on that device. It is also your responsibility to secure the Customer Equipment and any other Premises equipment or programs not provided by Comcast that connect to the Service from external threats such as viruses, spam, bot nets, and other methods of intrusion.
-    
-    ### **How does Comcast address inappropriate content and transmissions?**
-    
-    Comcast reserves the right to refuse to transmit or post, and to remove or block, any information or materials, in whole or in part, that it, in its sole discretion, deems to be in violation of Sections I or II of this Policy, or otherwise harmful to Comcast’s network or customers using the Service, regardless of whether this material or its dissemination is unlawful so long as it violates this Policy. Neither Comcast nor any of its affiliates, suppliers, or agents have any obligation to monitor transmissions or postings (including, but not limited to, email, file transfer, blog, newsgroup, and instant message transmissions) made on the Service. However, Comcast and its affiliates, suppliers, and agents have the right to monitor these transmissions and postings from time to time for violations of this Policy and to disclose, block, or remove them in accordance with this Policy, the Subscriber Agreement, and applicable law.
-    
-    ### **What requirements apply to electronic mail?**
-    
-    The Service may not be used to communicate or distribute email or other forms of communications in violation of Section I of this Policy. As described below in Section III of this Policy, Comcast uses reasonable network management tools and techniques to protect customers from receiving spam and from sending spam (often without their knowledge over an infected computer). Comcast’s anti-spam approach is explained in the FAQs under the topic “What is Comcast doing about spam?” located at [https://www.xfinity.com/support/internet/reducing-spam-email/](https://www.xfinity.com/support/internet/reducing-spam-email/).
-    
-    Comcast is not responsible for deleting or forwarding any email sent to the wrong email address by you or by someone else trying to send email to you. Comcast is also not responsible for forwarding email sent to any account that has been suspended or terminated. This email will be returned to the sender, ignored, deleted, or stored temporarily at Comcast’s sole discretion. If you cancel or terminate your Service account for any reason, all email associated with that account (and any secondary accounts) may be permanently deleted as well.
-    
-    If Comcast believes in its sole discretion that any subscriber name, account name, or email address (collectively, an “identifier”) on the Service may be used for, or is being used for, any misleading, fraudulent, or other improper or illegal purpose, Comcast (i) reserves the right to block access to and prevent the use of any of these identifiers and (ii) may at any time require any customer to change his or her identifier. In addition, Comcast may at any time reserve any identifiers on the Service for its own purposes.
-    
-3.  **3\. Network Management**
-    --------------------------
-    
-    ### **Why does Comcast manage its network?**
-    
-    Comcast manages its network with one goal: to deliver the best possible broadband Internet experience to all of its customers. High-speed bandwidth and network resources are not unlimited. Managing the network is essential as Comcast works to promote the use and enjoyment of the Internet by all of its customers. The company uses reasonable network management practices that are consistent with industry standards. Comcast tries to use tools and technologies that are minimally intrusive and, in its independent judgment guided by industry experience, among the best in class. Of course, the company’s network management practices will change and evolve along with the uses of the Internet and the challenges and threats on the Internet.
-    
-    The need to engage in network management is not limited to Comcast. In fact, all large Internet service providers manage their networks. Many of them use the same or similar tools that Comcast does. If the company didn’t manage its network, its customers would be subject to the negative effects of spam, viruses, security attacks, network congestion, and other risks and degradations of service. By engaging in responsible network management including enforcement of this Policy, Comcast can deliver the best possible broadband Internet experience to all of its customers. Visit Comcast’s Network Management page at [https://networkmanagement.xfinity.com/](https://networkmanagement.xfinity.com/) for more information.
-    
-    ### **How does Comcast manage its network?**
-    
-    Comcast uses various tools and techniques to manage its network, deliver the Service, and ensure compliance with this Policy and the Subscriber Agreement. These tools and techniques are dynamic, like the network and its usage, and can and do change frequently. For example, these network management activities may include (i) identifying spam and preventing its delivery to customer email accounts, (ii) detecting malicious Internet traffic and preventing the distribution of viruses or other harmful code or content, (iii) temporarily lowering the priority of traffic for users who are the top contributors to current network congestion, and (iv) using other tools and techniques that Comcast may be required to implement in order to meet its goal of delivering the best possible broadband Internet experience to all of its customers.
-    
-4.  **4\. Data Consumption**
-    ------------------------
-    
-    ### **What data consumption requirements apply to the Service?**
-    
-    Comcast applies a monthly data consumption threshold to Xfinity Internet accounts. The company retains the right to trial or adopt a different data consumption threshold or other usage plan for the Service at any time. If we do this we will notify customers and, if necessary, post an updated version of this Policy. You can learn about the data plan that applies in your area by going to [https://dataplan.xfinity.com/](https://dataplan.xfinity.com/). You can view your current data usage at any time by signing into your account on xfinity.com and viewing the data usage meter at [https://customer.xfinity.com/MyServices/Internet/UsageMeter/](https://customer.xfinity.com/#/devices). You can also use the Xfinity app to view your data usage.
-    
-5.  **5\. Violation of this Acceptable Use Policy**
-    -----------------------------------------------
-    
-    ### **What happens if you violate this Policy?**
-    
-    Comcast reserves the right immediately to suspend or apply other interim measures in its sole discretion to your Service, or terminate your Service account and terminate the Subscriber Agreement if you violate the terms of this Policy or the Subscriber Agreement, or if anyone else you permit to access the Service violates this Policy. In that event, Comcast also reserves the right to downgrade, suspend, or terminate other Comcast services you receive.
-    
-    Comcast does not routinely monitor the activity of individual Service accounts for violations of this Policy, except for determining aggregate data consumption in connection with Section IV of this Policy. However, in the company’s efforts to promote good citizenship within the Internet community, it will respond appropriately if it becomes aware of inappropriate use of the Service. Comcast has no obligation to monitor the Service and/or the network. Comcast and its suppliers reserve the right at any time to monitor bandwidth, usage, transmissions, and content in order to, among other things, operate the Service; identify violations of this Policy; and/or protect the network, the Service and Comcast users.
-    
-    Comcast prefers to inform customers of inappropriate activities and give them a reasonable period of time in which to take corrective action. Comcast also prefers to have customers directly resolve any disputes or disagreements they may have with others, whether customers or not, without Comcast’s intervention. However, if the Service is used in a way that Comcast or its suppliers, in their sole discretion, believe violates this Policy, Comcast or its suppliers may take any responsive actions they deem appropriate under the circumstances with or without notice. These actions include, but are not limited to, temporary or permanent removal of content, filtering of Internet transmissions, and the immediate suspension or termination of all or any portion of the Service. Neither Comcast nor its affiliates, suppliers, or agents will have any liability for any of these responsive actions. These actions are not Comcast’s exclusive remedies and Comcast may take any other legal or technical actions it deems appropriate with or without notice.
-    
-    Comcast reserves the right to investigate suspected violations of this Policy, including the gathering of information from the user or users involved and the complaining party, if any, and examination of material and data on Comcast’s servers and network. During an investigation, Comcast may suspend the account or accounts involved and/or remove or block material that potentially violates this Policy. You expressly authorize and consent to Comcast and its suppliers cooperating with (i) law enforcement authorities in the investigation of suspected legal violations, and (ii) and system administrators at other Internet service providers or other network or computing facilities in order to enforce this Policy. Upon termination of your Service account, Comcast is authorized to delete any files, programs, data, email and other messages associated with your account (and any secondary accounts).
-    
-6.  **6\. Copyright**
-    -----------------
-    
-    ### **What is Comcast’s DMCA policy?**
-    
-    Users of the Service and copyright owners should refer to the Comcast Digital Millennium Copyright Act (DMCA) Policy at [https://www.xfinity.com/dmca](https://www.xfinity.com/dmca) to learn more about how Comcast handles notifications of alleged copyright infringement and its repeat infringer policy.
-    
-    Revised and effective: February 1, 2021
-    
-    [< Back](https://www.xfinity.com/policies)
+[Stored Payment Methods Terms and Conditions](https://www.xfinity.com/Corporate/Customers/Policies/storedpayment)
+
+[Payment Terms and Conditions](https://www.xfinity.com/Corporate/Customers/Policies/onetimepayment)
+
+[Paperless Billing Terms of Service](https://www.xfinity.com/Corporate/Customers/Policies/ecobilltermsofservice)
+
+[NOW Internet Service Cancellation Policy and Limited Warranty](https://assets.comcast.com/assets/dotcom/learn/Files/FEDCM-MIG/Policies/Legal%20Disclaimer%20Returns%20and%20Warranty.pdf)
+
+**Xfinity Mobile**
+
+[Xfinity Mobile and NOW Mobile Customer Agreement](https://www.xfinity.com/policies/mobile/customer-agreement)
+
+[Xfinity Mobile and NOW Mobile Billing Disclosures](https://www.xfinity.com/policies/mobile/bill-disclosures)
+
+[Device Payment Plan Agreement: Orders After 12/03/2025](https://www.xfinity.com/policies/mobile/device-payment-plan-agreement)
+
+[Device Payment Plan Agreement: Orders Before 12/03/2025](https://www.xfinity.com/policies/mobile/device-payment-plan-agreement-24mo) 
+
+[Mobile Broadband Disclosures](https://www.xfinity.com/policies/mobile/broadband-disclosures)
+
+[E-SIGN Act Disclosure and Agreement](https://www.xfinity.com/policies/mobile/esign-act-disclosure-agreement)
+
+[WiFi Calling](https://www.xfinity.com/policies/mobile/wifi-calling)
+
+[Xfinity Mobile Care Plus Terms and Conditions](https://www.xfinity.com/policies/mobile/xmc-plus)
+
+[Xfinity Mobile Care Terms and Conditions](https://www.xfinity.com/policies/mobile/xmc-terms)
+
+[Xfinity Mobile Care Paperless Consent](https://www.xfinity.com/policies/mobile/xmc-paperless-consent)
+
+[Xfinity Mobile Early Device Upgrade Program Terms and Conditions](https://www.xfinity.com/policies/mobile/device-upgrades-terms)
+
+[Xfinity Mobile Elite Device Upgrade Program Terms and Conditions](https://www.xfinity.com/policies/mobile/elite-upgrade-terms) 
+
+[Xfinity Mobile Trade-In Program Terms and Conditions](https://www.xfinity.com/policies/mobile/trade-ins-terms)
+
+**Xfinity TV**
+
+[Important Notices and Policies for Video Customers](https://www.xfinity.com/Corporate/Customers/Policies/VideoNotice)
+
+**Xfinity Voice** 
+
+[Collection and Use of Personal Information Disclosure for California Xfinity Voice Customers](https://www.xfinity.com/Corporate/Customers/Policies/CAVoiceDisclosure)
+
+**Xfinity Internet** 
+
+[Xfinity WI-FI Non-Subscriber Terms of Service (Section 23)](http://my.xfinity.com/terms/web/)
+
+[Xfinity WI-FI Non-Subscriber Privacy Notice (Section 21)](http://my.xfinity.com/privacy/)
+
+[Xfinity Internet Broadband Disclosures](https://www.xfinity.com/policies/internet-broadband-disclosures)
+
+[Xfinity Storm Ready WiFi & Battery Backup Limited Warranty](https://www.xfinity.com/srw-warranty)
+
+**Xfinity Home**
+
+[E-Sign Disclosure for Agreements Signed Electronically](https://www.xfinity.com/Corporate/Customers/Policies/EsignDisclosureAgreement)
+
+[Control Services Agreement (PDF)](https://assets.comcast.com/assets/dotcom/learn/Files/FEDCM-MIG/Policies/Control-updated.pdf)
+
+Retail Installment Sale Agreements
+
+[Base Home System (PDF)](https://assets.comcast.com/assets/dotcom/learn/Files/FEDCM-MIG/Policies/Base%20Home%20System%20Equipment%20Installment%20Agreement_022025.pdf)
+
+[Complete Home System (PDF)](https://assets.comcast.com/assets/dotcom/learn/Files/FEDCM-MIG/Policies/Complete%20Home%20System%20Equipment%20Installment%20Agreement_022025.pdf)
+
+[Ultimate Home System (PDF)](https://assets.comcast.com/assets/dotcom/learn/Files/FEDCM-MIG/Policies/Ultimate%20Home%20System%20Equipment%20Installment%20Agreement_022025.pdf)
+
+[Alarm Installation and Services Agreement](https://www.xfinity.com/secureagreement)
+
+[Xfinity Home Security Limited Warranty](https://www.xfinity.com/home-security/warranty)
+
+**Xfinity Self Protection**
+
+[Self Protection Services Addendum to Comcast Agreement for Residential Services](https://www.xfinity.com/policies/selfprotection)
+
+[Self Protection Limited Warranty](https://www.xfinity.com/support/articles/camera-for-internet-warranty)
+
+**Xfinity Service Protection Plan**
+
+[Service Protection Plan](https://www.xfinity.com/spp)
+
+**Additional Policies & Disclosures**
+
+[FAQ about Network Management](https://www.xfinity.com/support/articles/network-management-information)
+
+[Internet Security](https://internetsecurity.xfinity.com/)
+
+[Ports Blocked for Security Reasons](https://customer.xfinity.com/help-and-support/internet/list-of-blocked-ports/)
+
+[Email Information for Postmasters](http://postmaster.comcast.net/)
+
+[What is Comcast doing about Spam?](https://customer.xfinity.com/help-and-support/internet/reducing-spam-email/)
+
+[iPad Retail Installment](https://www.xfinity.com/Corporate/Customers/Policies/RetailInstallment)
+
+[Notice of NH Public Utilities Commission Proceeding](https://assets.comcast.com/assets/dotcom/learn/Files/FEDCM-MIG/Policies/NH%20Public%20Utilities%20Commission%20Proceeding/22-047_2022-09-28_nhpuc_ntc-of-adjudicative-proceeding.pdf)
+
+**Legal Requests**
+
+[Guidance for Law Enforcement (PDF)](https://assets.comcast.com/assets/dotcom/projects_2/privacy_policy_pdfs/Comcast%20Guidance%20for%20Law%20Enforcement.pdf)
+
+**Contact Us**
+
+If you have any questions about the Xfinity Broadband Disclosures, please [contact us](mailto:bbdisclosures@comcast.net). Comcast will review and respond to all submissions. If you need immediate assistance for account or service-related issues or questions, please call 1-800-Xfinity for Xfinity residential services or 1-800-391-3000 for Comcast Business Services.
