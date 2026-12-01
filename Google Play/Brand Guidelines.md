@@ -57,7 +57,7 @@ The green Android robot can be reproduced and/or modified as long as the followi
 
 [PNG](https://developer.android.com/static/images/brand/android-head_flat.png) [SVG](https://developer.android.com/static/images/brand/android-head_flat.svg)
 
-The color value for print is `PMS 2412C` and the online hex color is `#3ddc84`.
+The color value for print is `PMS 2257C` and the online hex color is `#34a853`.
 
 You may not file trademark applications for or claim trademark rights to the Android robot logo or any derivatives thereof. Google retains all trademark rights to the Android robot. We want to ensure that the Android robot remains available for all to use.
 
