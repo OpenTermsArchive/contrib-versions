@@ -66,7 +66,7 @@ Other languages:
 *   [Bahasa Melayu](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/ms "Melayu Sarawak (3% translated)")
 *   [Bân-lâm-gí (Tâi-lô)](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/nan-latn-tailo "Tsìng-tshik:Sú-iōng tiâu-khuán (1% translated)")
 *   [bosanski](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/bs "Uslovi korištenja (3% translated)")
-*   [català](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/ca "Policy:Condicions d'ús (86% translated)")
+*   [català](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/ca "Policy:Condicions d'ús (87% translated)")
 *   [čeština](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/cs "Policy:Podmínky užití (100% translated)")
 *   [Cymraeg](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/cy "Telerau defnydd (5% translated)")
 *   [dansk](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/da "Brugsbetingelser (100% translated)")
