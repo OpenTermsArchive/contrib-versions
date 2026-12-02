@@ -363,12 +363,13 @@ We use Google Ads to draw attention to our services. In doing so, we use:
 *   Conversion Tracking: If you click on a Google ad, a cookie is set that informs us (and Google) whether you have performed a specific action (e.g., registration).
 *   Click IDs: With your consent, we store the click ID from an ad (e.g., gclid, fbclid) with your account for up to 90 days to attribute a later purchase to that ad in Google Ads or Meta.
 *   Remarketing Lists: Visitors to our site can later be addressed with personalized advertising on other websites in the Google advertising network.
+*   Google Analytics data: Google may also use data from Google Analytics, including the IP address, to measure and personalize ads in Google Ads.
 
 Regarding the collection and transmission of the data to Google, there is joint controllership pursuant to Art. 26 GDPR. The further processing of the data by Google takes place under its own responsibility. Further information can be found in the privacy policies of Google.
 
 The activation of these functions takes place only after your consent (Art. 6 para. 1 lit. a GDPR).
 
-Further information: [Google Ads privacy policy](https://policies.google.com/technologies/ads)
+Further information: [Google Ads privacy policy](https://policies.google.com/technologies/ads) and [How Google uses data from partner sites](https://policies.google.com/technologies/partner-sites)
 
 ### 12.2 Meta Pixel (Facebook & Instagram Advertising)
 
