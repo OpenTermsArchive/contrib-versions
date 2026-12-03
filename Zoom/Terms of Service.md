@@ -26,7 +26,7 @@ Integrate
 
 Select a language
 
-[Deutsch](https://zoom.us/de/trust/terms/)[English](https://zoom.us/en/trust/terms/)[Español](https://zoom.us/es/trust/terms/)[Français](https://zoom.us/fr/trust/terms/)[Indonesia](https://zoom.us/id/trust/terms/)[Italiano](https://zoom.us/it/trust/terms/)[日本語](https://zoom.us/ja/trust/terms/)[한국어](https://zoom.us/ko/trust/terms/)[Nederlands](https://zoom.us/nl/trust/terms/)[Polski](https://zoom.us/pl/trust/terms/)[Português](https://zoom.us/pt/trust/terms/)[Русский](https://zoom.us/ru/trust/terms/)[Svenska](https://zoom.us/sv/trust/terms/)[Türkçe](https://zoom.us/tr/trust/terms/)[Tiếng Việt](https://zoom.us/vi/trust/terms/)[中文（简体，中国）](https://zoom.us/zh-cn/trust/terms/)[中文（繁體，台灣）](https://zoom.us/zh-tw/trust/terms/)
+[Deutsch](https://zoom.us/de/trust/terms/)[English](https://zoom.us/en/trust/terms/)[Español](https://zoom.us/es/trust/terms/)[Français](https://zoom.us/fr/trust/terms/)[Indonesia](https://zoom.us/id/trust/terms/)[Italiano](https://zoom.us/it/trust/terms/)[日本語](https://zoom.us/ja/trust/terms/)[한국어](https://zoom.us/ko/trust/terms/)[Nederlands](https://zoom.us/nl/trust/terms/)[Polski](https://zoom.us/pl/trust/terms/)[Português (Brasil)](https://zoom.us/pt/trust/terms/)[Русский](https://zoom.us/ru/trust/terms/)[Svenska](https://zoom.us/sv/trust/terms/)[Türkçe](https://zoom.us/tr/trust/terms/)[Tiếng Việt](https://zoom.us/vi/trust/terms/)[中文（简体，中国）](https://zoom.us/zh-cn/trust/terms/)[中文（繁體，台灣）](https://zoom.us/zh-tw/trust/terms/)
 
 ZOOM TERMS OF SERVICE
 =====================
