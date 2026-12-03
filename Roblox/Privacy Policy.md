@@ -178,7 +178,7 @@ You can also find the full Privacy Policy [here](https://en.help.roblox.com/hc/a
     
     To learn more about COPPA, you can visit the US Federal Trade Commission’s COPPA website: [https://www.ftc.gov/news-events/topics/protecting-consumer-privacy-security/kids-privacy-coppa](https://www.ftc.gov/news-events/topics/protecting-consumer-privacy-security/kids-privacy-coppa)
     
-    You can also learn more about COPPA by looking at this simple guide from the kidSAFE Seal Program – [www.kidsafeseal.com/knowaboutcoppa.html](https://en.help.roblox.com/hc/en-us/articles/www.kidsafeseal.com/knowaboutcoppa.html)
+    You can also learn more about COPPA by looking at this simple guide from the kidSAFE Seal Program – [A Parent’s Guide to COPPA](https://kidsafe.com/pdfs/Parent%27s%20Guide%20to%20COPPA_October%202026.pdf)
     
     [](https://kidsafe.com/member/roblox_platform_features_and_controls_for_under-13_users_web_web)
     
