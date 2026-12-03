@@ -57,7 +57,7 @@ In developing the App and other features, BID has used third party software and 
 -----------------
 
 5.1  
-To use the App, BID needs to process certain personal data about You. For more information on how your personal data is processed in connection with your use of the App, please review BID's privacy policy which can aldso be found in the App.
+To use the App, BID needs to process certain personal data about You. For more information on how your personal data is processed in connection with your use of the App, please review BID's privacy policy which can also be found in the App.
 
 6\. Changes, updates, restricted access to the App, etc.
 --------------------------------------------------------
@@ -118,7 +118,13 @@ Disputes arising from the Terms of Use shall be exclusively settled by the court
 
 [Subscribe](https://www.bankid.com/en/business/newsletter-for-businesses#subscribe)
 
-[![](/assets/stock/1400x930/himmel_1400x930.jpg)
+[![](/assets/stock/1400x930/office-sticky-notes.jpg)
+
+#### Work at BankID
+
+2026-12-03
+
+Would you like to be part of a company with an important role in society and help build trust in the digital world? We're growing and looking for new colleagues to join us.](https://www.bankid.com/en/about-us/news/work-at-bankid)[![](/assets/stock/1400x930/himmel_1400x930.jpg)
 
 #### Safe today. Quantum-safe tomorrow.
 
@@ -130,10 +136,4 @@ Tomorrow’s security is being built today. We are already working intensively t
 
 2026-10-28
 
-Fraud targeting businesses no longer rely solely on technical breaches. Instead, they often exploit something much simpler: pretending to be someone else.](https://www.bankid.com/en/about-us/news/fraud-a-growing-business-risk) [![](/assets/stock/1400x930/Man_kaffe_1400x930.jpg)
-
-#### How we prevent fraud
-
-2026-10-21
-
-Preventing fraud is not about a single control or feature. It requires a coordinated security approach across multiple layers.](https://www.bankid.com/en/about-us/news/how-we-prevent-fraud)
+Fraud targeting businesses no longer rely solely on technical breaches. Instead, they often exploit something much simpler: pretending to be someone else.](https://www.bankid.com/en/about-us/news/fraud-a-growing-business-risk)
