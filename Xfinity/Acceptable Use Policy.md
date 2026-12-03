@@ -115,10 +115,6 @@ Retail Installment Sale Agreements
 
 [Notice of NH Public Utilities Commission Proceeding](https://assets.comcast.com/assets/dotcom/learn/Files/FEDCM-MIG/Policies/NH%20Public%20Utilities%20Commission%20Proceeding/22-047_2022-09-28_nhpuc_ntc-of-adjudicative-proceeding.pdf)
 
-**Legal Requests**
-
-[Guidance for Law Enforcement (PDF)](https://assets.comcast.com/assets/dotcom/projects_2/privacy_policy_pdfs/Comcast%20Guidance%20for%20Law%20Enforcement.pdf)
-
 **Contact Us**
 
 If you have any questions about the Xfinity Broadband Disclosures, please [contact us](mailto:bbdisclosures@comcast.net). Comcast will review and respond to all submissions. If you need immediate assistance for account or service-related issues or questions, please call 1-800-Xfinity for Xfinity residential services or 1-800-391-3000 for Comcast Business Services.
