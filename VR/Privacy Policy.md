@@ -501,8 +501,8 @@ In addition, you have the right to lodge a complaint with the Office of the Data
 *   Questions concerning the register should be sent by e-mail to: **palaute(a)vr.fi**  
     
 
-Data Protection Notice for VR-Group Plc’s camera surveillance (CCTV)
---------------------------------------------------------------------
+Data Protection Notice for VR-Group Plc’s camera sur­veil­lance (CCTV)
+----------------------------------------------------------------------
 
 17 June 2025
 
