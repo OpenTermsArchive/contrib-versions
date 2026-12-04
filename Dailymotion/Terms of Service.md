@@ -7,6 +7,8 @@ If you want to access the main points of our Terms of Use in a simplified way, f
 
 **Your use of the Dailymotion Service implies your acceptance of these Terms of Use including the [Prohibited Content Policy](https://legal.dailymotion.com/en/terms-of-use/#prohibited-content) and the [Data Protection Annex](https://legal.dailymotion.com/en/terms-of-use/#appendix-b-data-protection-annex) below (with the Standard Contractual Clauses incorporated therein). We ask You to read them carefully.**
 
+**If You have any questions, please feel free to [contact us](https://faq.dailymotion.com/hc/en-us/requests/new?).**
+
 Last update:
 
 June 30, 2026.
@@ -35,7 +37,7 @@ For further information, the previous version of our Terms of Use, which remains
 
 1.7. Both Users and Partners can record and/or edit video files via the Dailymotion Service, upload those video files on the Dailymotion Service, post comments and reacts, provide further information with each video, such as a title, a description, and pick a video category. Any and all elements saved or posted through Your Dailymotion Account on the Dailymotion Service are deemed to be “**Your Content**”.
 
-1.8. Users and Partners are expected to be an active part of the Dailymotion community. As such, You acknowledge that if Your Dailymotion Account remains inactive for a significant period of time, Dailymotion reserves the right to delete, reclaim or remove Your Dailymotion Account for this reason, with or without prior notice to You.
+1.8. Users and Partners are expected to be an active part of the Dailymotion community. As such, You acknowledge that if Your Dailymotion Account remains inactive for a significant period of time (e.g. no login to Your Dailymotion Account for more than one year, no video uploaded during this period, etc.), Dailymotion reserves the right to delete, reclaim or remove Your Dailymotion Account for this reason, with or without prior notice to You.
 
 1.9. Any individual or entity accessing the Dailymotion Service may be referred hereafter as a “**Visitor,**” regardless of their status (Viewer, User or Partner). Any Visitor shall respect these Terms.
 
@@ -80,6 +82,8 @@ You also grant Users of the Dailymotion Service a worldwide, non-exclusive, free
 #### 3.3. Your Content
 
 Despite this allowance, Your Content shall always remain Your property. Please note that due to the nature of the Internet and digital media, data transmitted – including Your Content – cannot be protected against risks of misappropriation and/or piracy, for which Dailymotion shall not be liable. You are responsible for taking all appropriate steps to protect Your data, where applicable.
+
+Furthermore, You may delete Your Content and/or Your Dailymotion Account Yourself, at any time and for any reason, in particular if You no longer hold the rights required under these Terms. Any deletion of Your Dailymotion Account results in the deletion of Your Content. We therefore recommend that You back up Your Content before deleting it.
 
 However, You acknowledge and agree that the deletion of Your Content, whether carried out by yourself or by Dailymotion, will not necessarily result in the deletion of the Third-Party Videos that may have been created from your Content within the scope of section 3.2 herein. In such a case, the license provided for in section 3.2 will continue to apply to those Third-Party Videos that have copied, reused, or modified your Content, until their own deletion by the relevant users or by Dailymotion. 
 
@@ -297,35 +301,58 @@ Should any illegal activity(ies) be detected, Dailymotion will report it to the 
   
 For more information on this type of content, you can read the dedicated article on the [Dailymotion help center](https://faq.dailymotion.com/hc/en-us/articles/360015770319-What-are-the-prohibited-content-on-Dailymotion).
 
-#### B. Content depicting a child in danger or being abused
+#### **B. Child sexual exploitation material (CSEM)**
 
-Any sexually explicit content featuring children or representing any form of exploitation of a child or persons whose physical appearance is that of a minor is strictly prohibited on Dailymotion. Any content involving abusing or endangering a child in any way is also prohibited.
+Any sexually explicit content featuring children or depicting any form of sexual exploitation of a minor or of a person whose physical appearance is that of a minor is strictly prohibited on Dailymotion. Dailymotion applies a zero-tolerance policy to such content, which constitutes a serious violation of children’s fundamental rights and is a criminal offence in virtually all jurisdictions.
 
 In particular, it is forbidden for our Users to post online any content (real, animated, illustrated and/or AI generated/altered):
 
-*   Sexually representing children;
-*   Representing and/or promoting incest or pedophilia;
-*   Depicting children as victims of sexual abuse;
-*   Providing instructions or inviting participation in any sexual assault of children;
-*   Aiming to sexually exploit or solicit children, including by threatening to expose intimate images or information (grooming, sextortion, etc.);
-*   Inciting a minor to perform an act of a sexual nature on himself or on another person;
-*   Constituting porn-disclosure involving minors, more commonly known as “revenge porn”;
-*   Sexualizing children;
-*   Depicting children in a sexual context;
-*   Involving abuse or harassment of children (verbal, physical and/or psychological abuse);
-*   Constituting acts considered as bullying; or
-*   Representing a child in a dangerous situation.
+*   Depicting acts of a sexual nature involving children, whether real or simulated;
+*   Depicting and/or promoting incest or pedophilia;
+*   Depicting or describing children in a sexualized manner, including through framing, staging, clothing or commentary;
+*   Sexually objectifying children, in particular by focusing on their bodies for the purpose of sexual gratification;
+*   Constituting voyeuristic or covert recordings of minors in private settings;
+*   Providing instructions on, or inviting participation in, any sexual assault or exploitation of children;
+*   Aiming to solicit, manipulate or sexually groom children, in particular through grooming, sextortion or incitement to perform acts of a sexual nature;
+*   Advocating, promoting or normalizing sexual relations between adults and minors;
+*   Using codes, aesthetics or platform features intended for children to conceal or disseminate sexual content to a minor audience; or
+*   Constituting porn-disclosure involving minors, more commonly known as “revenge porn”.
 
-The above list is not exhaustive and applies to all types of content.  
-Some content representing or evoking one of the situations listed above can be exceptionally maintained on the Dailymotion Service notably because of its manifestly educational, documentary, scientific or artistic context.
+The above list is not exhaustive and applies to all types of content.
 
-Any User who violates the rules set out above and/or encourages their violation shall be subject to the consequences set out in Section III.  
+Some content representing or evoking one of the situations listed above can be exceptionally maintained on the Dailymotion Service notably because of its manifestly educational, documentary, scientific or artistic context. However, Dailymotion reserves the right to reduce the visibility of such content.
 
-Should any illegal activity(ies) be detected, Dailymotion will report it to the relevant authorities in accordance with the applicable regulations.  
+Any User who violates the rules set out above and/or encourages their violation shall be subject to the consequences set out in Section III.
 
-For more information on this type of content, you can read the dedicated article on the Dailymotion help center.  
+Should any illegal activity(ies) be detected, Dailymotion will contact the relevant authorities in accordance with the applicable regulations.
 
-#### C. Content that may offend Visitor’s sensibilities
+For more information on this type of content, you can read the dedicated article on the Dailymotion help center.
+
+#### **C. Content depicting a child in danger or being abused**
+
+Any content promoting, glorifying, normalizing or exploiting physical, emotional or psychological abuse, neglect or non-sexual exploitation of children is strictly prohibited on Dailymotion. Children must under no circumstances be used or endangered for the purposes of entertainment, virality or sensationalism.
+
+In particular, it is forbidden for our Users to post online any content:
+
+*   Depicting physical violence inflicted on children, including corporal punishment, for the purpose of entertainment, glorification or normalization;
+*   Showing emotional or psychological abuse of children, in particular through the dissemination of scenes of intimidation, humiliation, threats or verbal harassment, outside a manifestly informative or awareness-raising context;
+*   Exposing children to situations of neglect, unsanitary conditions or danger for sensationalist, entertainment or exploitative purposes;
+*   Promoting or normalizing situations of child exploitation, such as forced labor or forced participation in degrading or dangerous acts;
+*   Constituting acts considered as bullying, including school bullying;
+*   Featuring pranks, practical jokes or dangerous challenges involving children that are likely to cause them distress, harm or humiliation; or
+*   Glorifying, mocking or encouraging abusive behavior towards children.
+
+The above list is not exhaustive and applies to all types of content.
+
+Some content evoking one of the situations listed above can be exceptionally maintained on the Dailymotion Service because of its manifestly educational, documentary, scientific or artistic context, provided that it does not aim to exploit, endanger or humiliate children. However, Dailymotion reserves the right to reduce the visibility of such content.
+
+Any User who violates the rules set out above and/or encourages their violation shall be subject to the consequences set out in Section III.
+
+Should any illegal activity(ies) be detected, Dailymotion will report it to the relevant authorities in accordance with the applicable regulations.
+
+For more information on this type of content, you can read the dedicated article on the Dailymotion help center.
+
+#### D. Content that may offend Visitor’s sensibilities
 
 Dailymotion has elaborated rules and tools aimed at protecting its Visitors and, in particular, young audiences, from videos which may offend their sensibilities (“Sensitive Content(s)”).
 
@@ -349,7 +376,7 @@ Any User who violates the rules set out above and/or encourages their violation 
 
 For more information on this type of content, you can read the dedicated article on the Dailymotion help center.
 
-#### D. Hateful Content
+#### E. Hateful Content
 
 Dailymotion prohibits any content which contains hateful behavior and/or which undermines human dignity. Thus, Dailymotion strictly prohibits any content, behavior, or statements which aim to attack, insult, threaten, or incite to hatred, violence or discrimination against a person or a group of persons on the basis of attributes or personal characteristics, real or supposed, such as: race, ethnicity, nationality, religion/faith/beliefs, caste, language, sexual orientation, sex/gender, gender identity, physical appearance, illness, disability, migratory status, and eating disorders, or more generally, fueling hatred by instilling discriminatory ideas and beliefs in people’s mind.
 
@@ -379,7 +406,7 @@ Should any illegal activity(ies) be detected, Dailymotion will report it to the 
 
 For more information on this type of content, you can read the dedicated article on the Dailymotion help center.
 
-#### E. Content glorifying, normalizing or denying a crime
+#### F. Content glorifying, normalizing or denying a crime
 
 Dailymotion strictly prohibits any content legitimizing, glorifying, normalizing, or denying violent events or international crimes committed against a population, a nation, and ethnic, racial, religious or any other group on the basis of personal attributes or characteristics. Dailymotion also prohibits any content that advocates crimes against persons or property.
 
@@ -402,7 +429,7 @@ Should any illegal activity(ies) be detected, Dailymotion will report it to the 
 
 For more information on this type of content, you can read the dedicated article on the Dailymotion help center.
 
-#### F. Disinformation / Misinformation
+#### G. Disinformation / Misinformation
 
 Dailymotion prohibits the dissemination of false, distorted, misleading, and/or malicious speech or information that may disturb public order and/or public opinion.
 
@@ -432,7 +459,7 @@ Should any illegal activity(ies) be detected, Dailymotion will report it to the 
 
 For more information on this type of content, you can read the dedicated article on the Dailymotion help center.
 
-#### G. Terrorist content
+#### H. Terrorist content
 
 Dailymotion prohibits any content that advocates or promotes violent extremist and/or terrorist organizations, individuals, or acts.
 
@@ -460,7 +487,7 @@ Should any illegal activity(ies) be detected, Dailymotion will report it to the 
   
 For more information on this type of content, you can read the dedicated article on the Dailymotion help center.
 
-#### H. Shocking, Malicious, violent or dangerous content
+#### I. Shocking, Malicious, violent or dangerous content
 
 Dailymotion strictly prohibits any macabre, sadistic, threatening, violent, or harmful content as well as any content intended to shock or inspire disgust. Dailymotion also prohibits any content that is dangerous and/or aims to encourage, normalize, or glorify violence, suffering, death, or any situation that may cause injury.  
   
@@ -490,7 +517,7 @@ Should any illegal activity be detected, Dailymotion will report it to the relev
   
 For more information on this type of content, you can read the dedicated article on the [Dailymotion Help Center](https://faq.dailymotion.com/hc/en-us/sections/200384117-Community-guidelines).
 
-#### I. Misleading and/or spam content
+#### J. Misleading and/or spam content
 
   
 Dailymotion prohibits the diffusion of misleading or fraudulent content. Indeed, spam, scams, and/or any other deceptive practices intended to abuse or mislead Users are prohibited on Dailymotion.
@@ -514,7 +541,7 @@ Some content representing or evoking one of the situations listed above can be e
 Any User who violates the rules set out above and/or encourages their violation is subject to the consequences set out in Section III.  
 For more information on this type of content, you can read the dedicated article on the Dailymotion help center.
 
-#### J. Copyright-Infringing Content
+#### K. Copyright-Infringing Content
 
 Dailymotion prohibits any copyright-infringing content. The distribution of any content reproducing all or part of a work protected by a copyright without the authorization of the author or the person who holds the rights for this exploitation is indeed forbidden.
 
@@ -539,7 +566,7 @@ However, it should be noted that:
 
 Any User who violates the rules set out above and/or encourages their violation is liable to the consequences set out in Section III. For more information on this type of content, you can read our dedicated article on our Help Center.
 
-#### K. Content infringing other’s rights
+#### L. Content infringing other’s rights
 
 Dailymotion prohibits the diffusion and/or publication of any content that threatens, offends, and/or insults any person and/or infringes on their rights.  
 In particular, our Users are prohibited from posting any content online (real, animated, illustrated and/or AI generated/altered):
@@ -573,7 +600,7 @@ Any User who violates the rules set out above and/or encourages their violation 
   
 For more information on this type of content, you can read the dedicated article on the Dailymotion Help Center.
 
-#### **L. Any Other Content Violating Applicable Laws or Regulations**
+#### **M. Any Other Content Violating Applicable Laws or Regulations**
 
   
 Prohibited Content shall also include any other content in violation of applicable laws and/or regulations.
@@ -627,7 +654,7 @@ To report **video** Content, you need to:
 2.  Specify whether the report concerns the entire video or only a specific extract (a time stamp is assigned by default but can be modified);
 3.  Select the main motive for the report;
 4.  Describe in the dedicated free text field any information that will allow Dailymotion to process the report; and
-5.  Fill in your first name and surname(s) (as they appear on an official identity document issued by an administration) as well as your e-mail address. This information will allow Dailymotion to inform the Visitor who has reported the Content of the follow-up given to the report.
+5.  Fill in your first name and surname(s) (as they appear on an official identity document issued by an administration) as well as your e-mail address. Providing this information is optional for reports concerning child sexual abuse material. This information will allow Dailymotion to inform the Visitor who has reported the Content of the follow-up given to the report.
 
   
 It should be noted that it is NOT necessary to have a Dailymotion account to report Prohibited video Content.
@@ -715,7 +742,7 @@ Service Contenus Abusifs,
 Regarding reports of copyright infringement, we remind you that certain uses of protected works may be permitted without the authorization of their authors or of the person who holds their rights when they fall within the scope of the exceptions to copyright and/or related rights provided for by the applicable laws and regulations (and in particular in France by articles L.122-5 L and L.211-3 of the Intellectual Property Code, as detailed in our Help Center at the following link: [Exceptions to copyright](https://faq.dailymotion.com/hc/en-us/articles/360020018900-What-are-the-exceptions-to-copyright-and-related-rights)).  
   
 Before reporting any Content for copyright infringement, it is recommended to check whether the use of the protected work in question is permitted under one of these exceptions.  
-Please note that reports of copyright infringement or infringement of other rights must be made by the owner of the rights concerned or by its duly authorized representative.
+Please note that reports of copyright infringement or infringement of other rights must be made by the owner of the rights concerned or by its duly authorized representative (who shall, where applicable, provide Dailymotion with any supporting documents evidencing its mandate).
 
 Regarding reports from **competent EU Member States Authorities in regards to the DSA application**, Dailymotion can process the requests in **English**, as a language broadly understood by a large number of EU citizens, as well as in **French**.
 
@@ -748,7 +775,20 @@ If the concerned Content violates a specific law/regulation in a given country o
 
 ##### 4\. Moderation action affecting the monetization of Content: video demonetization
 
-Dailymotion reserves the right to demonetize video Content that is not suitable for advertising purposes.
+Compliance with this Policy does not by itself make Content eligible for monetization. Content permitted on the Dailymotion Service may be excluded from monetization, or monetized only with limited or contextual advertising, where it falls within one of the following categories, which reflect advertising suitability standards commonly applied in the advertising industry and the requirements of applicable law:
+
+*   graphic or gratuitous depiction of violence, injury, death or tragic events, including in news or documentary content;
+*   mature or sexually suggestive themes that are not sexually explicit;
+*   excessive profanity or vulgar language, including in titles, descriptions or thumbnails;
+*   sensitive or controversial social issues treated in a shocking or inflammatory manner;
+*   promotion of regulated products or activities (such as alcohol, tobacco and vaping products, gambling, weapons or medicines), where legal or age-related restrictions apply;
+*   Content subject to Restricted Mode (Section IV);
+*   Content that has not been labelled as required under Section 6.1 (xi) of the Terms (AI-generated, sponsored or child-directed content);
+*   Content consisting mainly of reused or mass-produced material primarily designed to generate advertising impressions.
+
+Dailymotion may also withhold or reverse monetization in case of invalid traffic or artificial inflation of views (Section 6.5 of the Terms). Eligibility may be assessed, in whole or in part, by automated means, and Dailymotion is under no obligation to review Content for that purpose. A decision regarding the monetization of Content does not mean that Dailymotion has reviewed its lawfulness or endorses it. A demonetization decision is a Moderation Action: the User is informed of it and of the applicable category, and may contest it in accordance with Section III.B of this Policy.
+
+Where a Moderation Decision is taken, in whole or in part, by automated means, the statement of reasons sent to the User will indicate it. In any event, Users may request information on whether automated means were used for a given Moderation Decision by contacting our Support teams, and any appeal lodged under Section III.B of this Policy is reviewed by human moderators.
 
 #### B. Appealing a moderation decision
 
@@ -757,7 +797,7 @@ Dailymotion has established an internal appeal mechanism for the decisions taken
 1.  the author of a report to contest the Moderation Decision taken following their report; and
 2.  the User who has put Content online that has been subject to a Moderation Action mentioned in Section III. A of this Policy to contest the corresponding Moderation Decision.
 
-This internal appeal mechanism is available by contacting our Support teams (see Section II.A.C.) or, in certain cases, via a URL link indicated in the e-mails sent by the moderation team to the author of the report or to the User who posted the Content online.  
+This internal appeal mechanism is available by contacting our Support teams (see Section II.C) or, in certain cases, via a URL link indicated in the e-mails sent by the moderation team to the author of the report or to the User who posted the Content online.  
 This URL link redirects to an appeal form which must be filled in by providing all the mandatory information required to process such appeal.  
 This appeal system is open for a period of 6 (six) months from the Moderation Decision.  
 Dailymotion is committed to processing these appeals quickly and impartially.  
@@ -765,6 +805,8 @@ If the moderation team considers that the Content subject to the appeal is not i
 On the contrary, if the moderation team considers that the Content that is subject of the appeal is illegal or incompatible with this Prohibited Content Policy, a Moderation Action will be applied to the relevant Content.  
 The author of the appeal will be informed of the outcome of the appeal as soon as possible via email sent to the address given on the appeal form.  
 If you consider that a Moderation Decision goes against the law or if you consider yourself a victim of Content put online on the Dailymotion Service, legal recourses are at your disposal (such as filing a complaint or requests for summary proceedings).
+
+If You are established in the European Union and You disagree with the outcome of Your appeal, You may also refer the Moderation Decision to an out-of-court dispute settlement body certified under Article 21 of the Digital Services Act, as further detailed on our [Appeal process](https://faq.dailymotion.com/hc/en-us/articles/6170025136018-Appeal-process) page. Recourse to such a body is without prejudice to Your right to initiate proceedings before a competent court.
 
 #### **C.** Repeated Infringement Policy 
 
@@ -810,6 +852,8 @@ In addition, Dailymotion might restrict the ability of a User to comment on Thir
 Apart from the disabling of a Dailymotion Account, all the sanctions applied are temporary, meaning that all the restrictions applied will be lifted automatically at the end of the sanction duration announced in the email informing you of such account restriction decision. 
 
 For sake of clarity, a restriction applied to a Dailymotion Account will continue until the notified end date of such sanction even if your Counter falls below the threshold in the meantime. 
+
+Dailymotion periodically reviews Accounts that may be in breach of this repeated infringement policy. If Your Account is subject to a moderation decision in this respect, You will be notified by email.
 
 We remind you that you may always appeal every moderation decision taken by Dailymotion through the link that was provided to you in the email informing you of such account restriction decision. 
 
