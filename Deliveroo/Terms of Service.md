@@ -248,6 +248,8 @@ Credits cannot be exchanged for cash or any other alternatives and have no monet
 
 Any attempt to manipulate our Site and our offers of Credits by use of bulk entry via third parties or syndicates, macros, ‘script’, ‘brute force’, masking identity by manipulating IP addresses, using identities other than their own or any other automated means (including systems which can be programmed to enter), will render the order and the relevant Credit invalid. Deliveroo is entitled to take all reasonable steps to protect itself against fraudulent or invalid Credit redemptions, including requiring additional reasonable verification close the accounts of any customers it reasonably believes have carried out any such acts.
 
+Vouchers and Account Credits may not be redeemed on alcohol, tobacco, vapes, non-medicinal nicotine pouches, CBD items, 0-6m baby formula and certain other restricted items.
+
 Deliveroo Gift Card Terms and Conditions
 ----------------------------------------
 
