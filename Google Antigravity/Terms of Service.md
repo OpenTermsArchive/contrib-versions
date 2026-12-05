@@ -2,7 +2,7 @@ Google Antigravity Additional
 Terms of Service
 ================================================
 
-If you are accessing the Service through Gemini for business, Google Cloud Platform, or Google Workspace, then you are subject to the terms of use accepted or signed by your administrator applicable to such service. Your use of Antigravity Marketplace remains subject to the terms below.
+If you are accessing the Service through Gemini for business, Gemini Team Standard, Google Cloud Platform, or Google Workspace, then you are subject to the terms of use accepted or signed by your administrator applicable to such service. Your use of Antigravity Marketplace remains subject to the terms below.
 
 BY DOWNLOADING, INSTALLING, OR OTHERWISE ACCESSING OR USING THE GOOGLE ANTIGRAVITY SERVICES (HEREIN REFERRED TO AS THE “SERVICE”), YOU AGREE THAT YOU HAVE READ AND UNDERSTOOD, AND, AS A CONDITION TO YOUR USE OF THE SERVICE, YOU AGREE TO BE BOUND BY, THE FOLLOWING TERMS AND CONDITIONS:
 
