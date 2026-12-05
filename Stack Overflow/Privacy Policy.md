@@ -68,7 +68,7 @@ We collect:
 
 **Identity Data**
 
-We collect information such as your username, password, email address, IP address (collected at each site visit). This information is also used to identify individual users to the Public Network and to award activities and attribute them to you. Your username and additional content you provide, including your profile picture, question and answer content, and your reputation, are visible publicly. We or our community moderators may delete a question, an answer, a comment, or all of them and after deletion such information is only available to certain community members or Stack employees.
+We collect information such as your username, password, email address, IP address (collected at each site visit). This information is also used to identify individual users to the Public Network and to award activities and attribute them to you. Your display name and additional content you provide, including your profile picture, question and answer content, and your reputation, are visible publicly. We or our community moderators may delete a question, an answer, a comment, or all of them and after deletion such information is only available to certain community members or Stack employees.
 
 **Contact Data**: including delivery address, email address, and telephone numbers for operational purposes, including providing Services and Products.
 
@@ -76,7 +76,7 @@ We collect information such as your username, password, email address, IP addres
 
 **Account registration information**
 
-When you register for a Stack Overflow account, we collect your name and email address, your username and any additional information you provide. We will generate a unique identification number that we will use to recognize you when you are signed in. We need to collect your personal information for account registration purposes. Although the Network provides for anonymous and pseudonymous participation, in some instances in order to use certain Products or Services, we require account registration. This requires a name associated with your account, an email address at which we can contact you, and in some cases, additional information, including a contact address, a billing address, and a password to help secure your personal information.
+When you register for a Stack Overflow account, we collect your name and email address, your display name and any additional information you provide. We will generate a unique identification number that we will use to recognize you when you are signed in. We need to collect your personal information for account registration purposes. Although the Network provides for anonymous and pseudonymous participation, in some instances in order to use certain Products or Services, we require account registration. This requires a name associated with your account, an email address at which we can contact you, and in some cases, additional information, including a contact address, a billing address, and a password to help secure your personal information.
 
 **Billing information**
 
@@ -136,7 +136,7 @@ Additionally, from time to time, Stack Overflow makes such public content availa
 
 |     |     |
 | --- | --- |
-| Account information | If you create a Stack Overflow account, we require an email address, username and password. Only your username is public. You also have the option to provide other information about yourself, such as your name, bio or any profile picture you have uploaded. We also store your user account preferences and settings. |
+| Account information | If you create a Stack Overflow account, we require an email address, display name and password. Your display name and any assigned username can be public. You also have the option to provide other information about yourself, such as your name, bio or any profile picture you have uploaded. We also store your user account preferences and settings. |
 | Content you submit | We collect the content you submit to the Services. This includes your posts and comments and any communications with moderators and with us. |
 | Actions you take | We collect information about the actions you take when using the Services. This includes your interactions with content, like voting, saving, hiding, and reporting. It also includes your interactions with other users, such as following. We collect your interactions with communities, like your subscriptions or moderator status. |
 | Transactional information | If you purchase any products or services from us, we will collect certain information from you, including your name, address, email address, and information about the product or service you are purchasing. |
