@@ -17,6 +17,10 @@ If you use any of the Services, you are agreeing to the terms and conditions of 
 
 **(b) Family Unlimited Plans**. A Family Unlimited Plan allows you to share Unlimited Content with up to five family members. If you invite someone under 18 years of age, or the age of majority in your location, to the Family Unlimited Plan, you must either be their parent or legal guardian, or act with the parent's or legal guardian's consent.
 
+**(c) Audiobooks by Audible**. Certain Unlimited Plans in [these](https://www.amazon.com/gp/help/customer/display.html?nodeId=ThaBDv8VQGCNvNGXiY) locations allow you to access audiobook Content from Audible’s catalog.
+
+**(d) Amazon Music Standard**. Amazon Music Standard is an Unlimited Plan that allows you to access certain Unlimited Content if you subscribe.
+
 **1.3 Amazon Music Prime**. Amazon Music Prime allows you to access certain Content from our catalog ("Amazon Music Prime Content") if you (a) are eligible for the Amazon Music Prime benefit under the [Amazon Prime Terms](https://www.amazon.com/gp/help/customer/display.html?nodeId=200738950&view-type=content-only) applicable to you, and (b) opt-in to Amazon Music Prime by playing Amazon Music Prime Content.
 
 **1.4 Amazon Music (free with ads).** We may offer a music service with advertisements, which allows you to access certain Content from our catalog (such content, collectively with Unlimited Content and Amazon Music Prime Content, "Music Service Content"). This service may contain advertising, and advertising may be personalized as described in the [Interest-Based Ads](https://www.amazon.com/gp/help/customer/display.html?nodeId=200738950&view-type=content-only) notice applicable to you. Amazon offers you choices about receiving interest-based ads from us. You can choose not to receive interest-based ads from Amazon. If you choose this option, this service may continue to contain ads but they will not be personalized. Please visit the [Advertising Preferences](https://www.amazon.com/gp/help/customer/display.html?nodeId=200738950&view-type=content-only) page applicable to you to learn how to set your preference.
