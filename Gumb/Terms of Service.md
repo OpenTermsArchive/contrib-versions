@@ -401,7 +401,7 @@ Part B - Subscription (Owners Only)
     
 4.  12.4
     
-    **Prices.** The prices at the time of purchase apply. The currency depends on the country (CHF for Switzerland and Liechtenstein, EUR for the eurozone, USD otherwise). The checkout shows whether taxes (such as VAT or sales tax) are included. The customer bears any taxes that apply.
+    **Prices.** The prices at the time of purchase apply. The currency depends on the country (CHF for Switzerland and Liechtenstein, EUR for the EU, Iceland, Norway and the United Kingdom, USD otherwise). The checkout shows whether taxes (such as VAT or sales tax) are included. The customer bears any taxes that apply.
     
 5.  12.5
     
