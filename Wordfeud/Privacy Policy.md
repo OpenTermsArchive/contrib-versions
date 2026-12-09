@@ -24,6 +24,7 @@ Bertheussen IT collect and process your personal data for the following purposes
 *   Provide customer and technical support
 *   Managing and providing Services (including user accounts, chat services and advertisement serving)
 *   Analyzing usage of the Services
+*   Measuring and improving our own advertising for the Services
 *   Maintain a server log to prevent misuse or to identify hacking etc.
 *   Maintain, manage and improve our products and to optimize the user experience, and to further develop the Services and other Bertheussen IT services and products
 *   Help diagnose technical and service issues
@@ -40,7 +41,7 @@ Bertheussen IT will only use your personal data for a specific purpose if we hav
     
 *   **Your voluntary and informed consent:** we will process your personal data based on your informed and freely given consent to use your personal data for analytics, diagnosing technical issues and bugs and for tailored advertisements.
     
-    Please note that you can always withdraw your consent by contacting us at [support@wordfeud.com](mailto:support@wordfeud.com).
+    Please note that you can always withdraw your consent by contacting us at [support@wordfeud.com](mailto:support@wordfeud.com). Your consent to tailored advertisements can also be changed or withdrawn in the Wordfeud app, as described in chapter 8 below.
     
 
 2\. Personal data that are processed
@@ -71,7 +72,8 @@ The types of personal data may vary depending on the type of activity you are en
 *   friend connections,
 *   contacts from your contact list,
 *   avatar image,
-*   device properties, including, but not limited to unique device identifier or other device identifier ("UDID"),
+*   device properties, including, but not limited to device identifiers such as the advertising identifier of your device (Google advertising ID or Apple IDFA),
+*   IP address,
 *   information you provide through our chat-services in our applications,
 *   Facebook-ID and location (only if directly identifiable to you, otherwise we treat location as non-personal data).
 
@@ -136,7 +138,7 @@ Bertheussen IT may hire agents and contractors ("data processors") to collect an
 
 Bertheussen IT may disclose your personal data to third parties as required by law enforcement or other government officials in connection with an investigation of fraud, intellectual property infringements, or other activity that is illegal or may expose you or Bertheussen IT to legal liability. Bertheussen IT may also disclose your personal data to third parties when Bertheussen IT has a reason to believe that a disclosure is necessary to address potential or actual injury or interference with Bertheussen IT's rights, property, operations, users or others who may be harmed or may suffer loss or damage, or Bertheussen IT believes that such disclosure is necessary to protect Bertheussen IT's rights, combat fraud and/or comply with a judicial proceeding, court order, or legal process served on Bertheussen IT.
 
-For processing of personal data in relation to Bertheussen IT's use of analytics, in relation to the placement of ads in our applications as well as in relation to your use of you accounts with social medias to log in with us, se chapters 8, 9 and 10 below.
+For processing of personal data in relation to Bertheussen IT's use of analytics, in relation to the placement of ads in our applications, in relation to the measurement of our own advertising as well as in relation to your use of your accounts with social medias to log in with us, see chapters 8, 9, 10 and 11 below.
 
 As Bertheussen IT delivers applications used worldwide, we will store and/or transfer your personal data to our data processors and partners in and outside of EU/EEA member states and the United States in accordance with mandatory legislation and this Privacy Policy.
 
@@ -170,57 +172,79 @@ Our webpage wordfeud.com does not set cookies.
 
 Some versions of our applications, such as Wordfeud Free, serve advertisements. Advertisements shown can be generic or tailored to the user (personalized).
 
-We use ad serving technology from Google, Facebook and MoPub/Twitter.
+We use Google AdMob to serve advertisements. Through Google AdMob, advertisements may also be delivered by the following advertising partners, whose software is included in our applications: Meta Audience Network, Unity Ads, DT Exchange (Digital Turbine), Liftoff Monetize (Vungle) and Moloco.
 
-### Ads placed by Facebook
+To deliver advertisements, measure them and prevent fraud, Google and these advertising partners collect data directly from your device. This includes your IP address, the advertising identifier of your device (where available), information about your device (such as model, operating system and language) and information about the advertisements you are shown and how you interact with them. Google and the advertising partners process this data in accordance with their own privacy policies, which are linked below.
 
-Personalized ads delivered by Facebook is based in your user terms with Facebook.
+### Your choices
 
-If you choose to log into our services using your Facebook ID, Facebook will place advertisements for you. Our apps do not require your log in with Facebook ID. It is optional for you to log in with Facebook ID. Bertheussen IT has no influence over ad placement conducted by Facebook and Bertheussen IT do not process your personal data in relation to ads placed by Facebook. Facebook's processing of personal data is subject to terms entered into by you with Facebook and Facebook provide you as a Facebook user with settings for personal data and ads, on the Facebook platform. You can find more information on Facebook's use of personal data here:  
-[https://www.facebook.com/about/basics](https://www.facebook.com/about/basics)  
-and more information on their use of, and your settings with them, concerning use of personal data to tailor ads here:  
-[https://www.facebook.com/about/basics/advertising](https://www.facebook.com/about/basics/advertising).
+If you are located in the European Economic Area, the United Kingdom or Switzerland, we ask for your consent before personalized advertisements are shown. The consent message lists Google and the advertising partners that may receive your data, and the purposes they use it for. If you do not consent, the advertisements you see will not be tailored to you. Limited data, such as your IP address, is still processed in order to deliver advertisements and prevent fraud.
 
-### Ads placed by MoPub/Twitter
+You can change or withdraw your consent at any time in the Wordfeud app under Settings → Privacy → Personalized ads.
 
-Personalized ads delivered by MoPub is based on your consent.
-
-If you consent, you will be presented with personalized ads delivered by MoPub/Twitter in some of Bertheussen IT's applications. For more information visit MoPubs Privacy Policy here: [https://www.mopub.com/legal/privacy/](https://www.mopub.com/legal/privacy/).  
-Section 1 will be especially relevant to you as Section 1 describes personal data that will be processed if you consent to personalized ads.
+You can also limit personalized advertisements in the settings of your device: on iOS by not allowing Wordfeud to track you, and on Android by deleting the advertising ID of your device.
 
 ### Ads placed by Google
 
-Personalized ads delivered by Google is based on your consent.
+Google uses data collected in our applications, including your IP address and the advertising identifier of your device, to deliver advertisements, to measure them and, if you have consented, to personalize them. For more information on how Google processes personal data, visit Google's sites here: [https://business.safety.google/privacy/](https://business.safety.google/privacy/) and [https://policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites).  
+The latter page also informs you about how you can administer your ads personalization settings with Google.
 
-If you consent, you will be presented with personalized ads delivered by Google in some of Bertheussen IT's applications. For more information on how Google process personal data in relation to ad placement, visit Google's site here: [https://policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites).  
-This page also informs you about how you can administer your ads personalization settings with Google.
+### Ads placed by Meta (Facebook)
+
+Advertisements may be delivered by Meta Audience Network whether or not you log into our Services with Facebook. If you have an account with Meta, such as a Facebook or Instagram account, Meta may use information it holds about you to personalize these advertisements, subject to the choices described above, the terms you have entered into with Meta and your ad settings with Meta. You can find more information on Meta's use of personal data here: [https://www.facebook.com/privacy/policy/](https://www.facebook.com/privacy/policy/).
+
+### Ads placed by other advertising partners
+
+You can find more information on each advertising partner's use of personal data here:
+
+*   Unity Ads: [https://unity.com/legal/game-player-and-app-user-privacy-policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)
+*   DT Exchange (Digital Turbine): [https://www.digitalturbine.com/legal/privacy-policy](https://www.digitalturbine.com/legal/privacy-policy)
+*   Liftoff Monetize (Vungle): [https://liftoff.ai/privacy-policy/](https://liftoff.ai/privacy-policy/)
+*   Moloco: [https://www.moloco.com/privacy-policy](https://www.moloco.com/privacy-policy)
 
 Bertheussen IT is not liable for the acts and omissions of these third parties, except as provided by mandatory law.
 
 9\. In-app analytics
 --------------------
 
-Bertheussen IT uses Google Firebase Analytics to measure the usage of our applications. Google is our data processor for Firebase Analytics and Bertheussen IT has entered into a data processing agreement with Google.
+Bertheussen IT uses Google Analytics for Firebase ("Firebase Analytics") to measure the usage of our applications. Google is our data processor for Firebase Analytics and Bertheussen IT has entered into a data processing agreement with Google.
 
 Through Firebase Analytics we monitor and collect statistics on usage of our applications. We use data collected through Firebase Analytics to monitor our applications as well as to improve our applications.
 
-We do not use first party cookies or first party identifiers in relation to Google Firebase Analytics, which means that we do not relate data collected through Google Firebase Analytics to users we can identify.
+Firebase Analytics collects information about how you use our applications (such as screens viewed and actions taken in the app), information about your device (such as model, operating system, language and app version), an identifier for your installation of the app, the advertising identifier of your device (where available) and your IP address, which is used to determine your approximate location.
 
-Our implementation of Firebase Analytics is limited to collection and our use of statistical and aggregated data.
+We do not send your name, username, e-mail address or Wordfeud user ID to Firebase Analytics.
 
-You can read more about data collected through Firebase Analytics including Firebase Analytics' use of Advertising Identifier and use of masked IP-addresses here:
+### Sharing of analytics data with Google Ads
+
+We advertise our applications through Google Ads, and our Firebase Analytics account is linked to our Google Ads account. This means that data collected through Firebase Analytics, such as the first time the app is opened, advertisements shown and in-app purchases, together with identifiers such as the advertising identifier of your device, is shared with Google Ads so that we can measure and improve our own advertising.
+
+Google may also use IP addresses collected through Firebase Analytics for ads measurement and ads personalization in Google Ads. For more information on how Google processes this data, visit Google's site here: [https://business.safety.google/privacy/](https://business.safety.google/privacy/).
+
+You can read more about data collected through Firebase Analytics including Firebase Analytics' use of Advertising Identifier and IP addresses here:
 
 *   [https://support.google.com/firebase/answer/6317485](https://support.google.com/firebase/answer/6317485)
 *   [https://support.google.com/firebase/answer/6317486](https://support.google.com/firebase/answer/6317486)
 *   [https://support.google.com/analytics/answer/6004245](https://support.google.com/analytics/answer/6004245) (see sections 3,4 and 5)
 *   [https://support.google.com/firebase/answer/6318039](https://support.google.com/firebase/answer/6318039) (the section called "Firebase Performance Monitoring data collection" is not relevant as we do not use this feature)
 
-10\. Third party Terms and Conditions
+10\. Measurement of our own advertising
+---------------------------------------
+
+We advertise our applications in other apps and services, such as Google and Meta (Facebook and Instagram). To understand which advertisements lead to installs and use of our applications, we use the service AppsFlyer, which processes data on our behalf.
+
+AppsFlyer collects your IP address, the advertising identifier or another identifier of your device (where available), information about your device (such as model, operating system and language), the time the app was installed and opened, and certain events in the app (such as reaching game milestones, advertisements shown and purchases made).
+
+In order to attribute installs to our advertisements and to improve our advertising, AppsFlyer shares information about installs and events in the app with the advertising platforms we advertise on, currently Google and Meta.
+
+You can find more information on AppsFlyer's use of personal data here: [https://www.appsflyer.com/legal/services-privacy-policy/](https://www.appsflyer.com/legal/services-privacy-policy/).
+
+11\. Third party Terms and Conditions
 -------------------------------------
 
 Please note that your access to and use of the Services may be subject to certain third party terms and conditions and privacy policies, including but not limited to application stores, mobile software platforms, on-line gaming platforms, social networking services and payment providers. Bertheussen IT is not liable for any such third party terms and conditions and their use of your personal data. Bertheussen IT may in its discretion make available links through advertisements or otherwise enable you to access third party products or services. Please note that, while using such products or services, you are using products or services developed and administered by people or companies not affiliated with or controlled by Bertheussen IT. Bertheussen IT is not responsible for the actions of those people or companies, the content of their products or services, the use of information you provide to them, or any products or services they may offer. The fact that Bertheussen IT is linking to those products or services does not constitute our sponsorship of, or affiliation with, those people or companies. Please note that certain Services that Bertheussen IT may offer, such as multiplayer gaming, social networking and gaming console services, may use third party services to provide authentication for the Services with a gaming console ID, social networking ID or gaming network account. When you register to join or use the Services from a third-party gaming or social networking system, certain personally identifiable user and/or membership data may be transferred automatically to and from Bertheussen IT.
 
-11\. Miscellaneous
+12\. Miscellaneous
 ------------------
 
 Please be aware of the open nature of certain social networking and other open features of the Services Bertheussen IT may make available to you. You may choose to disclose data about yourself in the course of contributing user generated content to the Services. Any Data that you disclose in any of these forums, blogs, chats or the like is public information, and there is no expectation of privacy or confidentiality. Bertheussen IT is not responsible for any personal data you choose to make public in any of these forums.
@@ -229,12 +253,12 @@ If you are under 15 years of age or a minor in your country of residence, please
 
 In addition, in the event of a merger, acquisition, reorganization, bankruptcy, or other similar event involving all or a portion of Bertheussen IT, Bertheussen IT's customer information may be transferred to Bertheussen IT's successor or assign.
 
-12\. Changes to our Privacy Policy
+13\. Changes to our Privacy Policy
 ----------------------------------
 
 Due to changes in relevant regulations and administrative practices as well as due to changes in our services, we may from time to time need to modify this Privacy Policy. An updated version will at all times be available here. Please review our Privacy Policy frequently.
 
-Last update: 25 October, 2021
+Last update: 7 December, 2026
 
 [Home](http://wordfeud.com/) — [Wordfeud Dictionaries](http://wordfeud.com/dictionaries/) — [Terms of Service](http://wordfeud.com/tos/) — [Support](http://wordfeud.com/support/) — [Report a security vulnerability](http://wordfeud.com/secreport/) — [Company info (Norwegian)](http://wordfeud.com/company/)
 
