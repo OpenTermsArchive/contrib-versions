@@ -24,23 +24,23 @@
 
   
 
-**Terms and Conditions**
+**Terms of Service**
 
-Last updated: May 7, 2026
-=========================
+Effective Date: December 8, 2026
+================================
 
 Thanks for using Instacart!  
   
 
-These Terms of Service ("Terms") govern your access to and use of Instacart's Services offered to customers in the United States and Canada, including our websites, mobile apps, devices, APIs, embedded partner experiences, and any AI or agentic features we may offer (collectively, the “Services”). Certain provisions of these Terms apply based on your place of residence, as described below. 
+These Terms of Service ("Terms") govern your access to and use of Instacart's Services offered to customers in the United States and Canada, including our websites, mobile apps, devices, APIs, embedded partner experiences, and any AI or agentic features we may offer (collectively, the "Services"). Certain provisions of these Terms apply based on your place of residence, as described below. 
 
   
 
-“Instacart” means Maplebear Inc. (d/b/a Instacart), a Delaware corporation, together with its subsidiaries and affiliates. “We,” “us,” and “our” mean Instacart.
+"Instacart" means Maplebear Inc. (d/b/a Instacart), a Delaware corporation, together with its subsidiaries and affiliates. "We," "us," and "our" mean Instacart.
 
   
 
-“You” means any person who visits or uses the Services. If you use the Services on behalf of a company or other organization, “you” also means that organization, and you represent that you’re authorized to bind it.
+"You" means any person who visits or uses the Services. If you use the Services on behalf of a company or other organization, "you" also means that organization, and you represent that you’re authorized to bind it.
 
   
 
@@ -48,13 +48,13 @@ IMPORTANT: ARBITRATION AGREEMENT & CLASS ACTION WAIVER 
 
   
 
-Before initiating any legal proceedings, all users must complete a 60-day informal dispute resolution process, except where prohibited by applicable law. See [Section 7](https://www.instacart.com/terms#section-7). 
+Before initiating any legal proceedings, all users must complete a 60-day informal dispute resolution process, except where prohibited by applicable law. See [Section 7](https://www.instacart.com/terms#section-7) (Dispute Resolution and Arbitration Agreement). 
 
   
 
-FOR U.S. RESIDENTS, EXCEPT IN NARROW CIRCUMSTANCES, ALL DISPUTES BETWEEN YOU AND INSTACART NOT RESOLVED INFORMALLY ARE SUBJECT TO THE ARBITRATION AGREEMENT OF [SECTION 7](https://www.instacart.com/terms#section-7), WHICH REQUIRES BINDING, FINAL ARBITRATION—NO CLASS ACTIONS OR JURY TRIALS. PLEASE READ [SECTION 7](https://www.instacart.com/terms#section-7) CAREFULLY.  
+FOR U.S. RESIDENTS, EXCEPT IN NARROW CIRCUMSTANCES, ALL DISPUTES BETWEEN YOU AND INSTACART (AND CERTAIN THIRD PARTIES) NOT RESOLVED INFORMALLY ARE SUBJECT TO THE ARBITRATION AGREEMENT OF [SECTION 7](https://www.instacart.com/terms#section-7), WHICH REQUIRES BINDING, FINAL ARBITRATION—NO CLASS ACTIONS OR JURY TRIALS. PLEASE READ [SECTION 7](https://www.instacart.com/terms#section-7) CAREFULLY.  
   
-YOU MAY OPT OUT OF THE ARBITRATION AGREEMENT WITHIN 30 DAYS OF ACCEPTING THESE TERMS. SEE [SECTION 7](https://www.instacart.com/terms#section-7) (DISPUTE RESOLUTION AND ARBITRATION AGREEMENT) FOR WHAT'S COVERED, EXCEPTIONS, FEES, RULES, AND HOW TO OPT OUT.
+YOU MAY OPT OUT OF THE ARBITRATION AGREEMENT WITHIN 30 DAYS OF ACCEPTING THESE TERMS. SEE [SECTION 7](https://www.instacart.com/terms#section-7) FOR WHAT'S COVERED, EXCEPTIONS, FEES, RULES, AND HOW TO OPT OUT.
 
   
 
@@ -62,7 +62,7 @@ FOR CANADIAN RESIDENTS, WHERE PERMITTED UNDER THE LAWS OF YOUR PROVINCE OR TERR
 
   
 
-By using the Services, you agree to these Terms and to our [Privacy Policy](https://www.instacart.com/privacy) (how we collect, use, and disclose personal information). If you access the Services through a Business Account, the [Instacart Business Account Terms](https://www.instacart.com/terms-business) also apply.
+By accessing or using the Services, including through any Automated System (as defined in Section 4.4), you agree to these Terms and to our [Privacy Policy](https://www.instacart.com/privacy) (how we collect, use, and disclose personal information). If you access the Services through a Business Account, the [Instacart Business Account Terms](https://www.instacart.com/terms-business) also apply.
 
 1\. About Instacart & How It Works
 ==================================
@@ -76,7 +76,7 @@ Instacart operates a technology platform that connects you with Retailers and Th
 
   
 
-The Platform. The Services include, but are not limited to, presentation of one or more retailer virtual storefronts (each a “Retailer”) from which you can select goods for picking and packing by one or more personal shoppers and delivery or, if available, pickup. We also offer other features and programs that may change or expand over time.
+The Platform. The Services include, but are not limited to, presentation of one or more retailer virtual storefronts (each a "Retailer") from which you can select goods for picking and packing by one or more personal shoppers and delivery or, if available, pickup. We also offer other features and programs that may change or expand over time.
 
   
 
@@ -113,7 +113,7 @@ Delivery Restrictions. We may be unable to complete delivery to certain locatio
 
   
 
-Contactless Delivery. You accept full responsibility for your order once it is delivered. If you choose contactless delivery, items that do not require ID verification, signature or delivery confirmation may be left at your door if you request it or if you are not present when the order arrives. You assume the risk of loss or damage to the goods after they are delivered to your specified location. Except as specifically permitted in section 2.2, orders containing alcohol, prescriptions, or other age-restricted products cannot be left unattended and require ID verification and/or signature upon delivery. See Sections 2.1, 2.2, and 2.3 below. 
+Contactless Delivery. You accept full responsibility for your order once it is delivered. If you choose contactless delivery, items that do not require ID verification, signature or delivery confirmation may be left at your door if you request it or if you are not present when the order arrives. You assume the risk of loss or damage to the goods after they are delivered to your specified location. Except as specifically permitted in Section 2.2, orders containing alcohol, prescriptions, or other age-restricted products cannot be left unattended and require ID verification and/or signature upon delivery. See Sections 2.1, 2.2, and 2.3 below. 
 
   
 
@@ -135,7 +135,7 @@ Retailer-Set Pricing. Retailers control their own pricing. Some Retailers may s
 
   
 
-Instacart Fees. We may charge different fees for the Services, which may change from time to time. These may include delivery fees, priority fees, service fees (including additional service fees and/or surcharges to offset costs), direct-to-consumer shipping fees, long-distance fees, regulatory-related fees, bag fees, and special handling fees. Fees may also vary based on demand, order attributes, or other factors.
+ Fees. In addition to item prices and taxes, your order total may include fees, which may include delivery fees, pickup fees, priority fees, service fees (including additional service fees and/or surcharges to offset costs), direct-to-consumer shipping fees, long-distance fees, regulatory-related fees, and special handling fees. We charge these fees for use of the Services and they may vary based on demand, order attributes, or other factors, and may change from time to time. Depending on your location and/or selected Retailer, your order may also include local charges or other fees which may include bag fees or bottle deposits.
 
   
 
@@ -147,6 +147,10 @@ Payment Authorizations. 
     
 *   Multiple Authorizations. If your order changes after you place it (for example, if you add items, request replacements, or your shopper makes adjustments), we may place additional temporary authorization holds on your payment method for the same order. These are temporary holds, not charges. They will be released according to your financial institution's policies. You will only be charged once for the final order total. If you see multiple pending authorizations, they are not duplicate charges—your card will only be charged for the actual goods and services you receive.
     
+
+  
+
+Backup Payment Methods. If your selected payment method is declined or can’t be charged for any amount you owe on an order (including post-delivery adjustments, replacements, or tips), you authorize us to retry it or charge any other active payment method on file in your account. You can update or remove payment methods in your account settings at any time.
 
   
 
@@ -180,11 +184,13 @@ Service Communications. You agree to receive communications from Instacart, its
 
   
 
-SMS/Text Messaging. By providing your mobile phone number, you consent to receive automated text (SMS) messages from Instacart, its affiliated companies, and/or Third-Party Providers related to your orders, deliveries, and account. By providing your consent to receive text messages, you understand that messages may be delivered at any time, even if they fall outside federal, state, or locally defined quiet hours. Message frequency varies depending on your activity. To opt out, reply STOP. For help, reply HELP or contact us directly at 1-888-246-7822 or [help@instacart.com](mailto:help@instacart.com). For questions about your text or data plan, contact your wireless provider. Message and data rates may apply. Carriers are not liable for delayed or undeliverable messages. 
+SMS/Text Messaging. By providing your mobile phone number, you consent to receive automated text (SMS) messages from Instacart, its affiliated companies, and/or Third-Party Providers related to your orders, deliveries, and account. By providing your consent to receive text messages, you understand that messages may be delivered at any time, even if they fall outside federal, state, or locally defined quiet hours. Message frequency varies depending on your activity. To opt out, reply STOP. For help, reply HELP or contact us directly at 1-888-246-7822 or [help@instacart.com](mailto:help@instacart.com). 
+
+For questions about your text or data plan, contact your wireless provider. Message and data rates may apply. Carriers are not liable for delayed or undeliverable messages. 
 
   
 
-Promotional Communications. If you do not wish to receive promotional emails, texts, push notifications, or other communications, you can opt out at any time in your account settings, by using the unsubscribe mechanism included in the message, where applicable. You may also opt out of receiving promotional text messages from Instacart by replying “STOP” from the mobile device receiving the messages. Opting out of promotional messages does not affect service or transactional communications (e.g., about your orders or account).
+Promotional Communications. If you do not wish to receive promotional emails, texts, push notifications, or other communications, you can opt out at any time in your account settings, by using the unsubscribe mechanism included in the message, where applicable. You may also opt out of receiving promotional text messages from Instacart by replying "STOP" from the mobile device receiving the messages. Opting out of promotional messages does not affect service or transactional communications (e.g., about your orders or account).
 
 1.6. Coupons & Promotions 
 --------------------------
@@ -257,11 +263,11 @@ Health & Nutrition Information. Health, wellness, and nutritional information i
 1.9. In-Store Features
 ----------------------
 
-You may have access to certain features on the Services that are intended to be used while shopping in Retailers’ physical stores, including In-Store Mode and Scan & Pay (“In-Store Features”). In-Store Mode allows customers to browse items via the Services that are available for purchase in Retailers’ stores. Scan & Pay allows you to scan and pay for items via the Services on your mobile device while shopping in Retailers’ stores.
+You may have access to certain features on the Services that are intended to be used while shopping in Retailers’ physical stores, including In-Store Mode and Scan & Pay ("In-Store Features"). In-Store Mode allows customers to browse items via the Services that are available for purchase in Retailers’ stores. Scan & Pay allows you to scan and pay for items via the Services on your mobile device while shopping in Retailers’ stores.
 
   
 
-Retailer Terms Apply. In addition to these Terms, your use of In-Store Features in a Retailer’s store may be subject to that Retailer’s policies and terms and conditions of service (“Retailer Terms”). Retailer Terms govern issues such as hours of operation, in-store conduct, refunds, returns, and Retailer loyalty programs when using In-Store Features.
+Retailer Terms Apply. In addition to these Terms, your use of In-Store Features in a Retailer’s store may be subject to that Retailer’s policies and terms and conditions of service ("Retailer Terms"). Retailer Terms govern issues such as hours of operation, in-store conduct, refunds, returns, and Retailer loyalty programs when using In-Store Features.
 
   
 
@@ -341,7 +347,7 @@ Restricted Delivery Locations. Instacart does not allow delivery to certain typ
 
   
 
-Cross-State Alcohol Delivery Restrictions. We do not deliver alcohol across state lines; alcohol may only be delivered to an address within the same state as the fulfilling retailer, and any ineligible items will be removed at checkout.
+Cross-State Alcohol Delivery Restrictions. We do not deliver alcohol across state lines; alcohol may only be delivered to an address within the same state as the Retailer store location from which your order is fulfilled, and any ineligible items will be removed at checkout.
 
   
 
@@ -370,11 +376,11 @@ No Warranties. Instacart makes no warranties about the quality of prescription 
 
   
 
-Age Requirements. By placing an order for a Prescription Drug Product, you represent that both you and the Recipient (if different) are of legal age in the delivery location to purchase, possess, use, and/or consume the Prescription Drug Product.
+Age Requirements. By placing an order for a Prescription Drug Product, you represent that both you and the Recipient (if different) are of legal age in the delivery location to purchase, possess, use, and/or consume the Prescription Drug Product (other than as described under “Household Prescriptions” below).
 
   
 
-Verification at Delivery. When Prescription Drug Products are delivered by a Third-Party Provider:
+Verification at Delivery. Except for Unattended Delivery (as described below), when Prescription Drug Products are delivered by a Third-Party Provider:
 
 *   The recipient must show valid government-issued photo identification proving age.
     
@@ -384,7 +390,7 @@ Verification at Delivery. When Prescription Drug Products are delivered by a Th
     
 *   The recipient must not show any signs of intoxication when receiving the delivery.
     
-*   Prescription Drug Products may not be purchased for resale or for anyone who is not of legal age.
+*   Prescription Drug Products may not be purchased for resale or for anyone who is not of legal age (other than as described under “Household Prescriptions” below).
     
 *   If verification requirements are not met, the Prescription Drug Product will not be delivered and that portion of the order will be canceled.
     
@@ -433,7 +439,7 @@ IF YOU ARE HAVING A MEDICAL EMERGENCY, CALL 911 OR YOUR LOCAL EMERGENCY SERVICES
 2.3. Other Age-Restricted Products
 ----------------------------------
 
-Compliance with Law. You agree to follow all laws and regulations that apply to age-restricted product purchases (for example, spray paint or dextromethorphan) and deliveries, and not cause Instacart or any Third-Party Provider or Retailer to violate those laws. The minimum age requirements vary based on the product(s) and jurisdiction(s).
+Compliance with Law. You agree to follow all laws and regulations that apply to age-restricted product purchases (for example, spray paint or dextromethorphan) and deliveries, and not cause Instacart, any Third-Party Provider, or Retailer to violate those laws. The minimum age requirements vary based on the product(s) and jurisdiction(s).
 
   
 
@@ -488,7 +494,7 @@ How to Use SNAP/EBT On Instacart. If you have questions about using your SNAP E
 2.5. Gift Cards
 ---------------
 
-Instacart offers currency-denominated digital and physical gift cards that can be redeemed for eligible goods and services only on Instacart’s website and apps, and on certain Retailers’ “white label” sites that are powered by Instacart (“Gift Cards”).
+Instacart offers currency-denominated digital and physical gift cards that can be redeemed for eligible goods and services only on Instacart’s website and apps, and on certain Retailers’ "white label" sites that are powered by Instacart ("Gift Cards").
 
   
 
@@ -506,7 +512,7 @@ Certain Retailers may allow you to purchase memberships through the Services. If
 2.7. Gifts & Orders for Others
 ------------------------------
 
-You may send orders to third-party recipients (“Recipients”). You’re responsible for any information about Recipients that you share with us. 
+You may send orders to third-party recipients ("Recipients"). You’re responsible for any information about Recipients that you share with us. 
 
   
 
@@ -523,7 +529,7 @@ Recipient Data You Share. If you provide information about a Recipient to Insta
 
   
 
-Where applicable, you represent that you have obtained any authorizations needed to share Recipient data with us without causing Instacart to become your “Business Associate” under the Health Insurance Portability and Accountability Act (HIPAA).
+Where applicable, you represent that you have obtained any authorizations needed to share Recipient data with us without causing Instacart to become your "Business Associate" under the Health Insurance Portability and Accountability Act (HIPAA).
 
   
 
@@ -566,7 +572,7 @@ AUTOMATIC RENEWALS. UNLESS YOU CANCEL, YOUR INSTACART+ MEMBERSHIP WILL AUTOMATIC
 
   
 
-*   Billing dates. Your billing date depends on the subscription type you select and is shown on your “Your Instacart+ Membership” page. You will be charged within 24 hours of the billing date indicated on the “Your Instacart+ Membership” page. Billing dates may shift in certain circumstances (for example, due to holidays, technical issues, or payment processing issues). 
+*   Billing dates. Your billing date depends on the subscription type you select and is shown on your "Your Instacart+ Membership" page. You will be charged within 24 hours of the billing date indicated on the "Your Instacart+ Membership" page. Billing dates may shift in certain circumstances (for example, due to holidays, technical issues, or payment processing issues). 
     
 *   Payment methods. If your payment details change, your card issuer may provide us with updated information, which we may use to prevent interruption of your membership. You must keep billing information truthful and accurate and represent that you are authorized to use the payment method. To opt out of card-updater services, contact your card issuer.
     
@@ -575,7 +581,7 @@ AUTOMATIC RENEWALS. UNLESS YOU CANCEL, YOUR INSTACART+ MEMBERSHIP WILL AUTOMATIC
 
   
 
-Cancellation & Refunds. You can cancel your membership at any time through your “Your Instacart+ Membership” page by following the “[Cancel Membership” link](https://www.instacart.com/store/subscriptions/express_churn_steps). Instructions for managing your membership are available in the [Help Center](https://www.instacart.com/help/section/107169420/423178048).
+Cancellation & Refunds. You can cancel your membership at any time through your "Your Instacart+ Membership" page by following the “[Cancel Membership” link](https://www.instacart.com/store/subscriptions/express_churn_steps). Instructions for managing your membership are available in the [Help Center](https://www.instacart.com/help/section/107169420/423178048).
 
   
 
@@ -588,7 +594,7 @@ Cancellation & Refunds. You can cancel your membership at any time through your
 
   
 
-Trials & Promotions. Trial or promotional memberships may be offered to select users. These additional benefits or features may not be available to all subscribers and may be subject to additional terms referenced in the offer terms or included in the [Instacart+ Promotional Terms and Conditions](https://www.instacart.com/help/section/514030119). Only one trial/promo per household; not combinable with other offers. At the end of a trial/promo, we automatically charge your payment method unless you cancel first. If you cancel your Instacart+ membership before the free trial or promotional membership period has expired, Instacart will not charge you for the subsequent Instacart+ membership term unless you restart your membership.
+Trials & Promotions. Trial or promotional memberships may be offered to select users. These additional benefits or features may not be available to all subscribers and may be subject to additional terms referenced in the offer terms or included in the [Instacart+ Promotional Terms and Conditions](https://www.instacart.com/help/section/514030119). Only one trial/promo per household; not combinable with other offers. At the end of a trial/promo, we automatically charge your payment method unless you cancel first. If you cancel your Instacart+ membership before the free trial or promotional membership period has expired, Instacart will not charge you for the subsequent Instacart+ membership term unless you restart your membership.
 
   
 
@@ -673,16 +679,18 @@ Software & Open Source. Consistent with these Terms, you may access the Service
 
 What This Covers. 
 
-*   “Automated System” means any software or service that accesses or interacts with the Services through automated or programmatic means, whether directly or indirectly, including bots, scripts, crawlers, agentic browsers, integrations, and AI-powered systems. 
+*   "Automated System" means any software or service that accesses or interacts with the Services through automated or programmatic means, whether directly or indirectly, including bots, scripts, crawlers, agentic browsers, integrations, and AI-powered systems. 
     
-*   “AI Agent” means an Automated System that acts autonomously or semi-autonomously on your behalf or at your direction—including by initiating, executing, or adapting actions without real-time human input—and includes any sub-agent or downstream process it invokes. All requirements that apply to Automated Systems apply equally to AI Agents. 
+*   "AI Agent" means an Automated System that acts autonomously or semi-autonomously on your behalf or at your direction—including by initiating, executing, or adapting actions without real-time human input—and includes any sub-agent or downstream process it invokes. All requirements that apply to Automated Systems apply equally to AI Agents. 
     
 *   Assistive Technology. Assistive technologies—such as screen readers, voice control, magnification tools, or similar accessibility aids—that are used by individuals with disabilities to access or interact with the Services in real time for their personal use are not considered Automated Systems under these terms.
     
 
   
 
-Automated Access; Approved Systems Only. You may not authorize, permit, enable, deploy, delegate to, or otherwise cause any Automated System to access or operate the Services through your account unless Instacart has expressly authorized that access. Any authorized Automated System may access or operate the Services only through Instacart-provided interfaces, tokens, and scopes, and only for the specific actions and purposes Instacart expressly permits. 
+Application of Terms. These Terms apply to any person or entity that deploys or operates an Automated System to access the Services, whether on its own behalf or for someone else and whether or not an account is used. By accessing the Services through an Automated System, that person or entity agrees to these Terms on its own behalf. That person or entity must comply with these Terms and ensure that its Automated System complies with them. Suspension or termination of an account does not exempt subsequent access from these Terms.
+
+Automated Access; Approved Systems Only. You may not use, authorize, permit, enable, deploy, delegate to, or otherwise cause any Automated System to access or operate the Services unless Instacart has expressly authorized that access. Any authorized Automated System may access or operate the Services only through Instacart-provided interfaces, tokens, and scopes, and only for the specific actions and purposes Instacart expressly permits. 
 
   
 
@@ -700,7 +708,7 @@ Identification and Transparency. You must ensure that any Automated System that
     
 *   Does not give false or misleading responses to any prompts or challenges seeking to determine whether it is human, and does not impersonate or attempt to appear as a human user. 
     
-*   Discloses that it is an agent and its name by including “Agent/\[agent name\]” in the user-agent string of all HTTP/HTTPS requests.
+*   Discloses that it is an agent and its name by including "Agent/\[agent name\]" in the user-agent string of all HTTP/HTTPS requests.
     
 
   
@@ -742,7 +750,7 @@ Feedback. If you provide feedback or comments, you grant Instacart the right to
 5.2. AI Features
 ----------------
 
-Some parts of the Services use automated systems and means—including large language models, agentic AI, and other AI technologies (“AI Features”)—to generate, summarize, rank, recommend, or assist with information, content, or actions. For rules about using AI Agents to access Instacart, see Section 4.4.
+Some parts of the Services use automated systems and means—including large language models, agentic AI, and other AI technologies ("AI Features")—to generate, summarize, rank, recommend, or assist with information, content, or actions. For rules about using AI Agents to access Instacart, see Section 4.4.
 
   
 
@@ -775,7 +783,7 @@ Prohibited Uses. In addition to the restrictions in Section 4, you may not use 
 
   
 
-Data Processing. We may process Inputs, Outputs, and your interactions with AI Features to operate, secure, prevent fraud and abuse, and improve the Services. See our [Privacy Policy](https://www.instacart.ca/privacy) for details, including your choices where available.
+Data Processing. We may process Inputs, Outputs, and your interactions with AI Features to operate, secure, prevent fraud and abuse, and improve the Services. See our [Privacy Policy](https://www.instacart.com/privacy) for details, including your choices where available.
 
   
 
@@ -794,11 +802,11 @@ This section sets the ground rules for warranties, risk allocation, indemnities,
 6.1. Warranties & Disclaimers
 -----------------------------
 
-The Services are provided “as is.” We make no promises about the Services, third parties, or Retailers beyond what is required by law.
+The Services are provided "as is." We make no promises about the Services, third parties, or Retailers beyond what is required by law.
 
   
 
-As-is Basis. The Services (including our website and software) are provided “as is” and “as available.” We disclaim all representations, conditions, and warranties—express, implied, legal, or statutory—including implied warranties or conditions of merchantability, quality, fitness for a particular purpose, durability, title, and non-infringement.
+As-is Basis. The Services (including our website and software) are provided "as is" and "as available." We disclaim all representations, conditions, and warranties—express, implied, legal, or statutory—including implied warranties or conditions of merchantability, quality, fitness for a particular purpose, durability, title, and non-infringement.
 
   
 
@@ -814,7 +822,7 @@ Third-Party Disclaimers. We do not guarantee the quality, suitability, safety, 
 
   
 
-Release of Claims. If you have a dispute with one or more Third-Party Providers, you agree to release Instacart (including Instacart’s subsidiaries and affiliates, and each of their respective officers, directors, employees, agents, shareholders, retail partners, licensors, and suppliers) from all claims, demands, and damages of every kind and nature, known or unknown, suspected or unsuspected, disclosed or undisclosed, arising out of or in any way connected to such disputes. To the maximum extent permitted by law, you expressly waive rights under California Civil Code § 1542 (and similar laws), which states: “A general release does not extend to claims that the creditor or releasing party does not know or suspect to exist in his or her favor at the time of executing the release, and that, if known by him or her, would have materially affected his or her settlement with the debtor or released party.”
+Release of Claims. If you have a dispute with one or more Third-Party Providers, you agree to release Instacart (including Instacart’s subsidiaries and affiliates, and each of their respective officers, directors, employees, agents, shareholders, retail partners, licensors, and suppliers) from all claims, demands, and damages of every kind and nature, known or unknown, suspected or unsuspected, disclosed or undisclosed, arising out of or in any way connected to such disputes. To the maximum extent permitted by law, you expressly waive rights under California Civil Code § 1542 (and similar laws), which states: "A general release does not extend to claims that the creditor or releasing party does not know or suspect to exist in his or her favor at the time of executing the release, and that, if known by him or her, would have materially affected his or her settlement with the debtor or released party."
 
   
 
@@ -934,12 +942,16 @@ Effect of Termination. Termination does not affect any rights or obligations th
 7\. Dispute Resolution & Arbitration Agreement
 ==============================================
 
-This Section explains how disputes between you and Instacart are resolved. All users must first follow the informal dispute resolution process in Section 7.1. If a dispute remains unresolved, it is subject to the Arbitration Agreement in Section 7.2 (U.S. residents) and Section 7.3 (Canadian residents, where permitted under the laws of your province or territory). The arbitration provisions in Sections 7.2 and 7.3 are collectively referred to as the “Arbitration Agreement.” 
+This Section explains how disputes between you and Instacart are resolved. All users must first follow the informal dispute resolution process in Section 7.1. If a dispute remains unresolved, it is subject to the Arbitration Agreement in Section 7.2 (U.S. residents) and Section 7.3 (Canadian residents, where permitted under the laws of your province or territory). 
+
+  
+
+The arbitration provisions in Sections 7.2 through 7.8 are collectively referred to as the "Arbitration Agreement." 
 
 7.1. Informal Dispute Resolution
 --------------------------------
 
-Before you or Instacart can start arbitration or go to court, the side raising the dispute must send a written notice and allow at least 60 days to try to work things out, except where prohibited by applicable law in the jurisdiction where you reside (“Informal Dispute Resolution”).
+Before you or Instacart can start arbitration or go to court, the side raising the dispute must send a written notice and allow at least 60 days to try to work things out, except where prohibited by applicable law in the jurisdiction where you reside ("Informal Dispute Resolution"). This Section 7.1 also applies to Third-Party Disputes (as described in Section 7.4) as if the third party were Instacart.
 
   
 
@@ -947,7 +959,7 @@ Good Faith Requirement. You and Instacart agree to make good faith efforts to re
 
   
 
-Notice of Dispute. Whichever side raises the dispute must send the other party a written notice (“Notice”) that includes: 
+Notice of Dispute. Whichever side raises the dispute must send the other party a written notice ("Notice") that includes: 
 
 *   their name, telephone number, mailing address, and email address (or, if Instacart is raising the dispute, our contact information);
     
@@ -962,7 +974,7 @@ Each Notice must relate to a single claimant only. Notices may not be submitted 
 
   
 
-How to Send a Notice. For any dispute you raise, send your Notice to:
+How to Send a Notice. For any dispute you raise against Instacart, send your Notice to:
 
   
 
@@ -980,7 +992,9 @@ For any dispute we raise, we’ll send our Notice to the most recent delivery ad
 
   
 
-Informal Dispute Resolution Conference. The party receiving the Notice may request an individual settlement discussion by telephone or video conference during the resolution period (“Conference”). If a Conference is requested, you and Instacart must each fully participate—it is not enough for only lawyers to attend. 
+For a Third-Party Dispute (as described in Section 7.4), send your Notice to the third party’s registered agent or principal place of business.
+
+Informal Dispute Resolution Conference. The party receiving the Notice may request an individual settlement discussion by telephone or video conference during the resolution period ("Conference"). If a Conference is requested, you and Instacart must each fully participate—it is not enough for only lawyers to attend. 
 
   
 
@@ -1013,7 +1027,7 @@ The Federal Arbitration Act (FAA), 9 U.S.C. § 1 et seq., exclusively governs th
 
 ### 7.2.2. Covered Claims
 
-This Arbitration Agreement covers any dispute, controversy, or claim between you and Instacart (together, “Claims”), including Claims that arose or involve facts or conduct that occurred before the Effective Date of these Terms (other than Claims that were already filed in arbitration or court before the Effective Date), as well as any disputes that may arise after the termination of these Terms. “Claims” include disputes arising out of or relating to:
+This Arbitration Agreement covers any dispute, controversy, or claim between you and Instacart (together, "Claims"), including Claims that arose or involve facts or conduct that occurred before the Effective Date of these Terms (other than Claims that were already filed in arbitration or court before the Effective Date), as well as any disputes that may arise after the termination of these Terms. "Claims" include disputes arising out of or relating to:
 
 *   these Terms, including their formation, existence, breach, termination, enforcement, interpretation, validity, scope, or enforceability;
     
@@ -1023,7 +1037,7 @@ This Arbitration Agreement covers any dispute, controversy, or claim between you
     
 *   any other aspect of your relationship or transactions with Instacart as a consumer; and
     
-*   any Third-Party Disputes as described in Section 7.2.6.
+*   any Third-Party Disputes as described in Section 7.4.
     
 
 ### 7.2.3. Exceptions
@@ -1044,7 +1058,7 @@ The following types of claims may be brought in court instead of arbitration: 
 
 ### 7.2.4. Delegation Clause
 
-Except as otherwise provided here, you and Instacart agree that the arbitrator, not any court or agency, has exclusive authority to decide disputes about the interpretation or application of the Arbitration Agreement, including the applicability, enforceability, formation, revocability, scope, or validity of this Arbitration Agreement, including whether all or part of it is void or voidable and any threshold arbitrability issues (such as waiver, delay, laches, unconscionability, or estoppel), except that any dispute over whether all or part of Section 7.2.8 (Class, Collective, and Representative Action Waiver) is unenforceable, illegal, void or voidable, or that such section has been breached, shall be decided by a court of competent jurisdiction and not by an arbitrator. 
+Except as otherwise provided here, you and Instacart agree that the arbitrator, not any court or agency, has exclusive authority to decide disputes about the interpretation or application of the Arbitration Agreement, including the applicability, enforceability, formation, revocability, scope, or validity of this Arbitration Agreement, including whether all or part of it is void or voidable and any threshold arbitrability issues (such as waiver, delay, laches, unconscionability, or estoppel), except that any dispute over whether all or part of Section 7.2.7 (Class, Collective, and Representative Action Waiver) is unenforceable, illegal, void or voidable, or that such section has been breached, shall be decided by a court of competent jurisdiction and not by an arbitrator. 
 
 ### 7.2.5. Arbitration Procedures for U.S. Residents
 
@@ -1056,29 +1070,17 @@ Arbitrator Authority. A single neutral arbitrator selected in accordance with t
 
   
 
-Location & Format. Except as provided in Section 7.2.9 (Batch Arbitration), arbitration will take place in the county where you reside, or another location you and Instacart agree on in writing. If your Claim is for $10,000 or less, arbitration will be decided on the documents submitted, unless the arbitrator requires a hearing. For larger claims, your right to a hearing will be determined by the AAA Rules.
+Location & Format. Except as provided in Section 7.2.8 (Batch Arbitration), arbitration will take place in the county where you reside, or another location you and Instacart agree on in writing. If your Claim is for $10,000 or less, arbitration will be decided on the documents submitted, unless the arbitrator requires a hearing. For larger claims, your right to a hearing will be determined by the AAA Rules.
 
   
 
-Fees & Fee-shifting. The AAA Rules govern payment of filing, administrative, and arbitrator fees (“Arbitration Fees”). Either party may request an award of reasonable attorneys' fees and costs (including Arbitration Fees), and if the arbitrator finds that the other party's claim, cross-claim, or defense was groundless, brought in bad faith or for harassment, or otherwise frivolous under the standard of Federal Rule of Civil Procedure 11 or a state or local equivalent, the arbitrator shall award appropriate attorneys’ fees and costs.
+Fees & Fee-shifting. The AAA Rules govern payment of filing, administrative, and arbitrator fees ("Arbitration Fees"). Either party may request an award of reasonable attorneys' fees and costs (including Arbitration Fees), and if the arbitrator finds that the other party's claim, cross-claim, or defense was groundless, brought in bad faith or for harassment, or otherwise frivolous under the standard of Federal Rule of Civil Procedure 11 or a state or local equivalent, the arbitrator shall award appropriate attorneys’ fees and costs.
 
-### 7.2.6. Application to Third Parties
-
-This Arbitration Agreement is binding on more than just you and Instacart. It also covers Third-Party Disputes, meaning any dispute, controversy, or claim arising out of or relating to your use of the Services or your account that involves third parties, to the maximum extent permitted by law.
-
-  
-
-Third-Party Disputes include claims involving Retailers; Third-Party Providers (including personal shoppers, delivery personnel, or logistics partners); payment processors; partners assisting in fraud prevention; companies advertising through the Services; partners providing advertising measurement, attribution, or analytics; companies offering co-branded services or products with Instacart; and your spouses, dependents, heirs, third-party beneficiaries, or assigns. These are all intended third-party beneficiaries of this Arbitration Agreement.
-
-  
-
-For the avoidance of doubt, a Claim under this Arbitration Agreement includes any dispute between you and a Retailer related to the Services or to services in connection with any white label sites that are powered by Instacart.
-
-### 7.2.7. Jury Trial Waiver
+### 7.2.6. Jury Trial Waiver
 
 TRIAL BY JURY WAIVER: BY ENTERING INTO THESE TERMS, YOU AND INSTACART AGREE TO WAIVE ANY RIGHT TO SUE IN COURT AND HAVE A TRIAL IN FRONT OF A JUDGE OR JURY FOR CLAIMS COVERED BY THIS ARBITRATION AGREEMENT. There is no judge or jury in arbitration, and court review of an arbitration award is limited. 
 
-### 7.2.8. Class, Collective, and Representative Action Waiver
+### 7.2.7. Class, Collective, and Representative Action Waiver
 
 Individual Claims Only. EACH OF US MAY BRING CLAIMS AGAINST THE OTHER ONLY ON AN INDIVIDUAL BASIS AND NOT ON A CLASS, COLLECTIVE, COORDINATED, CONSOLIDATED, OR REPRESENTATIVE BASIS, AND THE PARTIES HEREBY WAIVE ALL RIGHTS TO HAVE ANY CLAIM BE BROUGHT, HEARD, ADMINISTERED, RESOLVED, OR ARBITRATED ON A CLASS, COLLECTIVE, COORDINATED, CONSOLIDATED, OR REPRESENTATIVE BASIS. ONLY INDIVIDUAL RELIEF IS AVAILABLE, EXCEPT AS OTHERWISE REQUIRED BY APPLICABLE LAW.
 
@@ -1088,19 +1090,19 @@ Arbitrator Authority for Individual Relief. Subject to this Arbitration Agreeme
 
   
 
-Batch Arbitration and Class-Wide Settlements. Nothing in this Section limits the Batch Arbitration procedures in Section 7.2.9 or prevents you or Instacart from participating in a class-wide or mass settlement of claims.
+Batch Arbitration and Class-Wide Settlements. Nothing in this Section limits the Batch Arbitration procedures in Section 7.2.8 or prevents you or Instacart from participating in a class-wide or mass settlement of claims.
 
   
 
 Severability of This Subsection. Notwithstanding anything to the contrary in this Arbitration Agreement, if a final decision — not subject to any further appeal or recourse — determines that the limitations of this subsection are invalid or unenforceable as to a particular claim or request for relief (such as a request for public injunctive relief), then only that claim or request will be severed from the arbitration. The severed claim may be litigated in a court of competent jurisdiction. 
 
-### 7.2.9. Batch Arbitration
+### 7.2.8. Batch Arbitration
 
-Overview: To increase the efficiency of arbitration, if 25 or more individual arbitration demands (“Demands”) that are substantially similar are filed against Instacart by or with the assistance of the same Claimant’s Counsel, those Demands will be administered in coordinated batches, with one arbitrator and one set of administrative fees per batch as described below (“Batch Arbitration”). 
+Overview: To increase the efficiency of arbitration, if 25 or more individual arbitration demands ("Demands") that are substantially similar are filed against Instacart or any third party described in Section 7.4 by or with the assistance of the same Claimant’s Counsel, those Demands will be administered in coordinated batches, with one arbitrator and one set of administrative fees per batch as described below ("Batch Arbitration"). 
 
   
 
-When It Applies. These Batch Arbitration procedures apply if 25 or more substantially similar individual arbitration Demands are filed against Instacart by or with the assistance of the same law firm, group of law firms, or organization acting together with such counsel (“Claimant’s Counsel”) within a 90-day period. The AAA may also apply these procedures to Demands filed outside that period if it determines that they involve the same Claimant’s Counsel and are substantially similar.
+When It Applies. These Batch Arbitration procedures apply if 25 or more substantially similar individual arbitration Demands are filed against Instacart or any third party described in Section 7.4 by or with the assistance of the same law firm, group of law firms, or organization acting together with such counsel ("Claimant’s Counsel") within a 90-day period. The AAA may also apply these procedures to Demands filed outside that period if it determines that they involve the same Claimant’s Counsel and are substantially similar.
 
   
 
@@ -1118,7 +1120,7 @@ How Batching Works. 
     
 
   
-Substantially Similar. Demands are “substantially similar” if they arise out of or relate to the same or similar facts or legal issues.
+Substantially Similar. Demands are "substantially similar" if they arise out of or relate to the same or similar facts or legal issues.
 
   
 
@@ -1133,7 +1135,7 @@ If you reside in Canada and a dispute is not resolved under Section 7.1, the fol
 
 Application of Law. The dispute resolution provisions in these Terms apply only to the extent permitted by the laws of your province or territory of residence. Nothing in these Terms limits or takes away any rights you have under applicable consumer protection or other laws that can't be waived or limited by contract. 
 
-Covered Claims. To the extent permitted by the laws of your province or territory, this Section 7.3 applies to the same disputes described in Section 7.2.2 (Covered Claims), including disputes involving Third-Party Providers and Retailers as described in Section 7.2.6, subject to the exceptions in Section 7.2.3. 
+Covered Claims. To the extent permitted by the laws of your province or territory, this Section 7.3 applies to the same disputes described in Section 7.2.2 (Covered Claims), subject to the exceptions in Section 7.2.3. 
 
 Arbitration Procedure (Where Permitted). Where permitted and enforceable under the laws of your province or territory of residence, the dispute will be resolved by binding arbitration on an individual basis as follows:
 
@@ -1166,10 +1168,32 @@ Court Proceedings Where Arbitration Is Unavailable. Where arbitration is not pe
 
 Statutory Rights. Nothing in these Terms limits your statutory rights, including any right to participate in class or representative proceedings where your provincial law does not allow that right to be waived.
 
-7.4. Arbitration Opt-Out
+7.4. Disputes Involving Third Parties
+
+  
+
+This Arbitration Agreement is binding on more than just you and Instacart. It also covers Third-Party Disputes, meaning any dispute, controversy, or claim arising out of or relating to your use of the Services or your account that involves third parties, to the maximum extent permitted by law. 
+
+  
+
+Third-Party Disputes include claims involving Retailers; Third-Party Providers (including personal shoppers, delivery personnel, or logistics partners); payment processors; partners assisting in fraud prevention; companies advertising through the Services; partners providing advertising measurement, attribution, or analytics; and companies offering co-branded services or products with Instacart. These third parties are all intended third-party beneficiaries of this Arbitration Agreement and may enforce it as if they were Instacart.
+
+  
+
+This Arbitration Agreement also applies to anyone claiming through you, such as your heirs, assigns, or legal representatives, and, to the extent permitted by law, your spouse or dependents.
+
+  
+
+For the avoidance of doubt, Third-Party Disputes include any dispute between you and a Retailer related to the Services or to services in connection with any white label sites that are powered by Instacart.
+
+7.5. Arbitration Opt-Out
 ------------------------
 
-How to Opt Out. You may opt out of this Arbitration Agreement within 30 days of first accepting these Terms. To do so, email [arbitration-opt-out@instacart.com](mailto:arbitration-opt-out@instacart.com) with: (1) your first and last name; (2) the email address linked to your account; and (3) a clear statement that you intend to opt out of the Arbitration Agreement.
+How to Opt Out. You may opt out of this Arbitration Agreement within 30 days of first accepting these Terms. To do so, email
+
+[arbitration-opt-out@instacart.com](mailto:arbitration-opt-out@instacart.com) with: 
+
+(1) your first and last name; (2) the email address linked to your account; and (3) a clear statement that you intend to opt out of the Arbitration Agreement.
 
   
 
@@ -1187,21 +1211,21 @@ Effect on Other Arbitration Agreements. Opting out of this Arbitration Agreemen
 
 Other Terms Still Apply. Opting out of arbitration does not affect any other part of these Terms, including the Informal Dispute Resolution requirement in Section 7.1 and the provisions on governing law and venue in Section 8.3.
 
-7.5. Changes to this Arbitration Agreement
+7.6. Changes to this Arbitration Agreement
 ------------------------------------------
 
-Modifications. Instacart may modify this Arbitration Agreement in the future. We will post any updated version on our website at [https://www.instacart.com/terms](https://www.instacart.com/terms). If we make a material change to this Arbitration Agreement, we will notify you before the change takes effect. Your continued use of the Services after any change takes effect constitutes your acceptance of the change. 
+Modifications. Instacart may modify this Arbitration Agreement in the future. We will post any updated version on our website at [https://www.instacart.com/terms](https://www.instacart.com/terms). If we make a material change to this Arbitration Agreement, we will notify you before the change takes effect. Your continued use of the Services after any change takes effect constitutes your acceptance of the change. 
 
   
 
-Effect on Already-Noticed Claims. A material change to this Arbitration Agreement will not apply to any Claim you had already given us notice of under Section 7 before the change took effect.
+Effect on Already-Noticed Claims. A material change to this Arbitration Agreement will not apply to any Claim you had already given notice of under Section 7.1 before the change took effect.
 
-7.6. Severability
+7.7. Severability
 -----------------
 
-Subject to Section 7.2.8 (Class, Collective, and Representative Action Waiver), if any part of this Section 7 is found to be void or unenforceable, that part will be severed and the remainder will stay in force.
+Subject to Section 7.2.7 (Class, Collective, and Representative Action Waiver), if any part of this Section 7 is found to be void or unenforceable, that part will be severed and the remainder will stay in force.
 
-7.7. Survival
+7.8. Survival
 -------------
 
 Except as otherwise provided, this Section 7 will survive termination of these Terms or of your access to the Services. It will continue to apply even if you or we close your account.
@@ -1223,7 +1247,7 @@ Changes to these Terms. We may update these Terms from time to time. We will po
 8.2. Relationship to Other Agreements 
 --------------------------------------
 
-If you have more than one agreement with Instacart, these Terms govern your use of the Services as a consumer. Other agreements you've accepted (such as, for example, the Business Account Terms) may also apply and supplement these Terms for specific programs, features, or services. If a supplemental agreement conflicts with these Terms, the supplemental agreement controls to the extent of the conflict for the program, feature, or service it governs.
+If you have more than one agreement with Instacart, these Terms govern your use of the Services as a consumer. Other agreements you've accepted (such as, for example, the Privacy Policy or Business Account Terms) may also apply and supplement these Terms for specific programs, features, or services. If a supplemental agreement conflicts with these Terms, the supplemental agreement controls to the extent of the conflict for the program, feature, or service it governs.
 
   
 
@@ -1282,7 +1306,9 @@ Instacart 
 
 50 Beale St., Suite 600 
 
-San Francisco, CA 94105  [legal@instacart.com](mailto:legal@instacart.com)
+San Francisco, CA 94105 
+
+[legal@instacart.com](mailto:legal@instacart.com)
 
   
 
