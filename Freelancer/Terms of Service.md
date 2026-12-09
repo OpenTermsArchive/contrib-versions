@@ -1,9 +1,3 @@
-FREELANCER.COM
-==============
-
-User Agreement
-==============
-
 This Agreement was last modified on 05 June 2025.
 
 This User Agreement describes the terms and conditions which you accept by using our Website or our Services. We have incorporated by reference some linked information.
