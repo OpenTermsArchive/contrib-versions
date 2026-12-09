@@ -29,7 +29,7 @@ You can reach us by contacting our customer support team at [https://support.par
 3\. What categories of data do we collect and process?
 ------------------------------------------------------
 
-For a full breakdown of what personal data we process, why, and on what legal basis, please see our Personal Data Map [https://drive.google.com/file/d/1oUi4Q9cqFhRxN9IC2NrDR0byZ90nK-aa/view](https://drive.google.com/file/d/1oUi4Q9cqFhRxN9IC2NrDR0byZ90nK-aa/view).
+For a full breakdown of what personal data we process, why, and on what legal basis, please see our Personal Data Map [https://drive.google.com/file/d/1IhOgyQb7tk5yQ-p8E9xsBkfXkzLpK-HE/view?usp=sharing](https://drive.google.com/file/d/1IhOgyQb7tk5yQ-p8E9xsBkfXkzLpK-HE/view?usp=sharing).
 
 We may collect and process the following categories of personal data: - contact details, for example name and email address; - demographic and geographic details, for example your age and your IP-address; - account identifiers, for example your Paradox account ID (“Paradox ID”) and the unique identifier for your account on the platform you use to play our games (“Platform ID”); - online identifiers, for example nickname and cookies; - data that is essential for conducting our business operations and ensuring our Services function as expected (“Required Telemetry”), for example when you start or exit our Games or if installation of our Paradox Launcher fails; - data on how you interact with our Services (“Gameplay Data”), for example in-game actions and choices; - purchase information, for example which of our games you have purchased and own; - financial information; for example payment method, bank name and card number (except for the last four digits); - interest details, for example which Services you have added as interests; and - survey information, for example your email, name and any other personal information that you contribute with if you voluntarily answer a survey from us.
 
@@ -40,7 +40,7 @@ We process your personal data for different purposes depending on how you use ou
 
 To be able to fulfill our User Agreement [https://legal.paradoxplaza.com/eula?locale=en](https://legal.paradoxplaza.com/eula?locale=en), we may process your data as necessary to: - enable you to access the Services; - troubleshoot and correct errors and bugs in the Services; - safeguard our Services; - operate and maintain our Services, for example by making sure that they function as intended; and - enforce the terms and conditions of our User Agreement.
 
-Based on our legitimate interest to provide our Services as intended, reach business and marketing related insights, and improve our Services, we may process your data to: - measure and analyze the use of our Services and data we collect through our Services, for example to identify the number of players, trends or other insights; - understand the effectiveness of our marketing campaigns and inform future marketing campaigns; - analyze how ownership of our Games affects purchase behavior; - perform A/B testing; and - improve our Services, for example identify if certain gameplay moments are too easy or too difficult, and to develop new Services, for example, to identify what content a new DLC should have.
+Based on our legitimate interest to provide our Services as intended, reach business and marketing related insights, and improve our Services, we may process your data to: - measure and analyze the use of our Services and data we collect through our Services, for example to identify the number of players, trends or other insights; - understand the effectiveness of our marketing campaigns and inform future marketing campaigns; - analyze how ownership of our Games affects purchase behavior; - perform A/B testing; - provide recommendations and social features based on your activity and interactions with our Services, including the profiles you follow, profiles followed by those you follow, and content you or they like. Your interactions may also be used to provide recommendations and social features to other users; and - improve our Services, for example identify if certain gameplay moments are too easy or too difficult, and to develop new Services, for example, to identify what content a new DLC should have.
 
 Based on your consent, we may process your personal data to: - send emails with news, offers and information about our Services; - provide you with targeted advertisements via our advertising partners; - connect your Paradox account with your other gaming accounts; - provide customer support; - enable multiplayer; and - improve our Services and marketing and/or for statistical purposes, based on the information you provide in surveys from us.
 
@@ -113,4 +113,47 @@ In addition to this section, the preceding sections of this privacy policy are a
 
 This Policy may change from time to time. Any changes to this Policy will be posted on this page, and if the changes are significant, we will provide you with a more distinct notice, for example by email or with a pop-up on our Services or on your Paradox account page. If you are asked to accept material changes to this Policy and decline to do so, you might not be able to continue using the Services with all functionalities preserved.
 
-Last updated: 2025-05-01
+Last updated: 2026-10-14
+
+Cookie Policy
+=============
+
+With this cookie policy (“Policy”) we want to inform you how Paradox Interactive AB ("Paradox Interactive'', "we" or "us") uses cookies and similar technologies and for what purposes.
+
+What are cookies?
+-----------------
+
+Cookies are small text files that a website stores on your computer or mobile device when you, for instance, visit our website. They allow us and our partners to recognize your device and improve your experience of our services.
+
+There are different types of cookies: - First party cookies, which are set by the website that you are visiting. For these cookies, only that specific website can read them. They are usually used to identify a user between pages, store selected preferences, shopping carts etc. - Third party cookies, which are set by external parties. They are usually used to track users between different websites and show you more relevant ads.
+
+Third party services are outside of our control, please review their terms: Google: [https://policies.google.com/technologies?hl=en-US](https://policies.google.com/technologies?hl=en-US) Meta: [https://www.facebook.com/privacy/policy/](https://www.facebook.com/privacy/policy/) X: [https://twitter.com/en/privacy](https://twitter.com/en/privacy) Reddit: [https://www.reddit.com/policies/privacy-policy](https://www.reddit.com/policies/privacy-policy) TikTok: [https://www.tiktok.com/legal/page/eea/privacy-policy/en](https://www.tiktok.com/legal/page/eea/privacy-policy/en) Stackadapt: [https://www.stackadapt.com/platform-and-services-privacy-policy](https://www.stackadapt.com/platform-and-services-privacy-policy)
+
+What do we use cookies for?
+---------------------------
+
+Below are some examples of the types of purposes for our cookies: - Targeting cookies: These can be both first party cookies and third party cookies. They enable us to deliver more relevant advertisements to you regarding Paradox and our games across the internet and social media platforms, based on your activity on our websites.
+
+These cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly personal information, but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising. - Performance cookies: These cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site, and will not be able to monitor its performance. - Functional cookies: These cookies enable the website to provide enhanced functionality and personalization. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly. - Strictly necessary cookies: These cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any personally identifiable information. They cannot be disabled.
+
+For more in depth information, please click the green cookie button on the left side of our website.
+
+Managing cookies
+----------------
+
+Consenting and changing consent You can click on the green cookie button on the bottom left side of our website to change cookies settings on our website. Your consent choices can be updated at any time.
+
+Deleting cookies from your device Cookies can be deleted by clearing your browsing history. Please note that you may lose some saved information as well, e.g. login details, preferences etc.
+
+Blocking cookies In most browsers, you can prevent cookies from being placed on your device.
+
+Managing targeting cookies If you choose to not allow targeting cookies, we will not share your information with our advertising partners. You will see advertisements that are less relevant to you.
+
+Opt out from interest based ads To opt out from the use of your online activities for interest-based activities by participating providers, please visit the Network Advertising Initiative at[http://www.networkadvertising.org/managing/opt\_out.asp](http://www.networkadvertising.org/managing/opt_out.asp) or the Digital Advertising Alliance at[http://www.aboutads.info/](http://www.aboutads.info/). For visitors from the UK, EU, EEA or Switzerland, visit Your Online Choices at[http://www.youronlinechoices.eu/](http://www.youronlinechoices.eu/).
+
+Please note that you will still receive generic, or non-targeted ads.
+
+Contact us
+----------
+
+You can reach us by contacting our customer support team at [https://support.paradoxplaza.com/hc/en-us](https://support.paradoxplaza.com/hc/en-us).
