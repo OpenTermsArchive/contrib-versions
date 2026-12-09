@@ -231,7 +231,8 @@ If you place an order online via our website or apps, we collect the data necess
 For payment processing, we use the following external payment service providers, who process your payment data as independent controllers:
 
 *   Stripe: Stripe Payments Europe, Ltd., 1 Grand Canal Street Lower, Dublin, Ireland. [Stripe privacy policy](https://stripe.com/en/privacy)
-*   PayPal: PayPal (Europe) S.à r.l. et Cie, S.C.A., 22-24 Boulevard Royal, L-2449 Luxembourg. [PayPal privacy policy](https://www.paypal.com/us/legalhub/privacy-full)
+*   Wallee: Wallee Group AG, Neuwiesenstrasse 15, 8400 Winterthur, Switzerland. Creates the QR‑bills in CHF on our behalf. [Wallee privacy policy](https://wallee.com/privacy_policy.html)
+*   PayPal: PayPal (Europe) S.à r.l. et Cie, S.C.A., 22‑24 Boulevard Royal, L‑2449 Luxembourg. Now only for past payments (refunds, chargebacks). [PayPal privacy policy](https://www.paypal.com/us/legalhub/privacy-full)
 
 The transmission of your data to the payment service providers is based on Art. 6 para. 1 lit. b GDPR (contract performance).
 
