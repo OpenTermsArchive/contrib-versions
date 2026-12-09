@@ -1,14 +1,19 @@
 Privacy Policy for App
 ======================
 
-**Date:** September 10, 2026
+**Date:** December 9, 2026
 
 Key Changes to the Terms of Service and Privacy Policy for Spark
 ----------------------------------------------------------------
 
 At Spark, we greatly care about our users. As Spark evolves, we update our [Privacy Policy](https://sparkmailapp.com/legal/privacy-app) to ensure it remains clear and aligned with how the product works. 
 
-In a nutshell, we detailed the processing of our AI features.
+In a nutshell, we detailed:
+
+*   the processing of our AI features;
+*   the processing within the Team features; 
+*   the processing of feedback; and
+*   the processing of contact avatars.
 
 We encourage you to carefully review the [Privacy Policy](https://sparkmailapp.com/legal/privacy-app) in full. The changes take effect as of the date above.
 
@@ -49,6 +54,8 @@ Table of Contents
     *   [Team Data](#teamdata)
     *   [Customer Support Requests](#support)
     *   [Feedback Data](#feedback)
+    *   [Surveys Conducted with Our Partners](#h_19778257391261796814265822)
+*   [Feature Requests Data](#h_55736644097171796814291487)
 *   [Data Retention](#retention)
     *   [User Account](#useraccount)
     *   [Emails and Other Data](#emailsother)
@@ -127,6 +134,8 @@ We may also ask for some information about you to help tailor the App for you.
 | *   Other email addresses added to Spark<br>*   OAuth login or mail server credentials<br>*   Photo | Providing the functionality of the App | Performance of the contract |
 | *   Spark usage type<br>*   Your role and industry<br>*   Problems with inbox and goals for Spark<br>*   How do you know about Spark | Tailoring the App for you and its improvement | Legitimate interest |
 
+Also, to display contact avatars and organization logos in your inbox and visually distinguish contacts, email addresses are converted into pseudonymised MD5 hashes directly on your device to retrieve the relevant images. Such hashes are processed locally and may be temporarily stored in cache to optimize performance. This data is not transmitted to or stored on Spark servers. It remains on your device until the App cache is cleared, your account is removed, or the App is uninstalled.
+
 ### Technical Data
 
 When you use Spark, we collect or generate certain technical data automatically.
@@ -165,7 +174,7 @@ Once you connect an email account, your email communications, email contacts, an
 
 **General**
 
-For AI features, Spark leverages AI models that operate locally on your device and/or provided by third-party AI providers such as [Azure OpenAI Service](https://azure.microsoft.com/products/ai-services/openai-service) by Microsoft Corporation, [OpenAI](https://openai.com/) by OpenAI LLC, [Claude](https://www.anthropic.com/) by Anthropic, and [Vertex AI](https://cloud.google.com/vertex-ai) by Google. For seamless service delivery, we may manually switch between these AI providers. Please note that data processing rules and interaction protocols will remain consistent even if we switch between the AI providers.
+For AI features, Spark leverages AI models that operate locally on your device and/or provided by third-party AI providers such as [OpenAI](https://openai.com/) by OpenAI LLC, [Claude](https://www.anthropic.com/) by Anthropic, and [Vertex AI](https://cloud.google.com/vertex-ai) by Google. For seamless service delivery, we may manually switch between these AI providers. Please note that data processing rules and interaction protocols will remain consistent even if we switch between the AI providers.
 
 We do not use your data to train any AI model. AI providers may only retain your inputs for up to thirty (30) days as part of their abuse and misuse monitoring. After this period, they delete the inputs automatically unless a longer retention period is required by law.
 
@@ -234,6 +243,8 @@ You may create Teams in Spark to effectively collaborate with other Users.
 | --- | --- | --- |
 | *   Team name and photo<br>*   Comments<br>*   Read statuses<br>*   Shared drafts<br>*   Shared Inbox data<br>*   Assignments | Providing the functionality of the App | Performance of the contract |
 
+The Team members may also use the Apple-driven on-screen awareness within the Team Comments functionality. The feature's availability can be managed by the Team Owner through the Team settings.
+
 ### Customer Support Requests
 
 When you address your support request, we collect some information to help you.
@@ -270,15 +281,42 @@ When you submit your feedback about the App to us directly or via third-party pl
 | Use in marketing activities |
 | Meeting records | Improvement of the App and/or use in marketing activities | Consent |
 
-tt
+You may share feedback publicly via a third-party platform, such as the App Store.
 
-| Feedback Provided via a Third-party Platform |     |     |
-| --- | --- | --- |
 | Data | Reasons for Processing | Lawful Basis |
 | --- | --- | --- |
-| *   Name or username<br>*   Text of the feeedback<br>*   Attachments and/or photos<br>*   Other information related to your feedback, such as rating, the date of the feedback, etc. | To use your feedback in our product development and/or marketing activities | Legitimate interest |
+| *   Name or username<br>*   Email<br>*   Feedback ID<br>*   Text of the feeedback<br>    *   Screenshots and attachments<br>    *   Related details, such as the date of the feedback, assigned rating<br>    *   Device type<br>    *   App and operating system versions | To use your feedback in our product development and/or marketing activities | Legitimate interest |
 
-We may collect analytics on the categories of issues mentioned in the feedback to improve our services. We may retain AI providers to define the category of your feedback more efficiently. The feedback is pseudonymised before such processing. No data will be used for training.
+### Surveys Conducted with Our Partners
+
+From time to time, we run surveys together with our partners. Participation is always voluntary. You may receive an invitation even if you do not use Spark. Before each survey, you will be told who runs it, who will receive your responses, and which privacy notice applies.
+
+Surveys about Spark distributed by our partners. A partner may invite its own users to take part in a survey about our products. With your consent, collected by the partner, the partner shares your responses with us. The partner processes your data under its own privacy notice.
+
+If we follow up with you, further communication is handled as feedback provided to us directly.
+
+| Data | Reasons for Processing | Lawful Basis |
+| --- | --- | --- |
+| *   Survey responses<br>*   Name<br>*   Email<br>*   Technical data (date, id, country etc.) | To use your feedback in our product development | Consent |
+| To contact you about your responses |
+
+Surveys about our partners' products. We may invite you to a survey about a partner's product or service. With your consent, we share your responses with that partner. The partner then processes them as an independent controller under its own privacy notice, which we link to in the survey. 
+
+| Data | Reasons for Processing | Lawful Basis |
+| --- | --- | --- |
+| *   Email<br>*   Data used for improvement of the App | To ask for your feedback or suggest participation in the users’ surveys | Legitimate interest |
+| *   Survey responses<br>*   Name<br>*   Email<br>*   Technical data (date, id, country etc.) | To share your responses with the partner that runs the survey | Consent |
+
+Feature Requests Data
+---------------------
+
+When you submit your feedback, you might also request a new feature. Your insights are invaluable to us for enhancing the service and improving user experience. We process personal data regarding a feature request in a way described below:
+
+| Data | Reasons for Processing | Lawful Basis |
+| --- | --- | --- |
+| *   Feedback, including feature request details<br>*   Attached files<br>*   User email or Chat URL<br>*   Ticket ID<br>*   Technical data | To process your proposal | Consent |
+
+We may collect analytics on the categories of user requests to improve our services. We may retain AI providers to more efficiently define the category of your request. The requests are pseudonymised before such processing. No data will be used for training.
 
 Data Retention
 --------------
@@ -318,8 +356,10 @@ If the data category is not listed herein, it is stored locally on your device. 
 | Custom Auto-Draft Instructions within the Inbox Automation section | Until manual deletion or deletion of the Spark account |
 | Custom Instructions within the Personalization section | Until manual deletion or account deletion of the Spark account |
 | Customer Support Requests | For six (6) years after the communication on the ticket is closed |
-| Feedback Provided to Us Directly | For six (6) years from the feedback or last communication on feedback |
-| Feedback Provided via a Third-Party Platform | For two (2) years from the feedback or last communication on feedback |
+| Feedback Provided to Us Directly and gathered through Third-Party Platforms | For six (6) years from the feedback or last communication on feedback |
+| Feature Requests Data | For six (6) years, or unless you withdraw your consent |
+| Survey responses, distributed by our partner | For six (6) months after receiving the feedback |
+| Survey responses about the partners' product and consent records | For six (6) months after receiving the feedback |
 
 Additionally, where we process data based on consent or legitimate interest, you may always withdraw your consent or object to the relevant processing by [contacting us](#aboutus). You may also object to email communications via the Unsubscribe button in the relevant email.
 
