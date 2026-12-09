@@ -635,21 +635,22 @@ You can change your privacy settings by logging into My Vodafone and going to 'M
 
 [My Vodafone Login](https://n.vodafone.ie/myaccount/privacy-preferences.html)
 
-[](https://www.citizensinformation.ie/en/consumer/phone-internet-tv-and-postal-services/regulation-of-postal-services-phone-internet-radion-and-tv/)
-
-### Assisting law enforcement
-
-Vodafone has to respond to government's legal demands for customer data. You can read more about the legal powers to access customer communications.
-
-[Read about the legalities around customer communications](https://www.citizensinformation.ie/en/consumer/phone-internet-tv-and-postal-services/regulation-of-postal-services-phone-internet-radion-and-tv/)
-
-[](https://www.dataprotection.ie/en/organisations/know-your-obligations/breach-notification)
-
-### To report a data breach
-
-If you think there is a data breach please submit the details
-
-[Learn how to report a data breach](https://www.dataprotection.ie/en/organisations/know-your-obligations/breach-notification)
+*   [](https://www.citizensinformation.ie/en/consumer/phone-internet-tv-and-postal-services/regulation-of-postal-services-phone-internet-radion-and-tv/)
+    
+    ### Assisting law enforcement
+    
+    Vodafone has to respond to government's legal demands for customer data. You can read more about the legal powers to access customer communications.
+    
+    [Read about the legalities around customer communications](https://www.citizensinformation.ie/en/consumer/phone-internet-tv-and-postal-services/regulation-of-postal-services-phone-internet-radion-and-tv/)
+    
+*   [](https://www.dataprotection.ie/en/organisations/know-your-obligations/breach-notification)
+    
+    ### To report a data breach
+    
+    If you think there is a data breach please submit the details
+    
+    [Learn how to report a data breach](https://www.dataprotection.ie/en/organisations/know-your-obligations/breach-notification)
+    
 
 Frequently asked questions
 --------------------------
