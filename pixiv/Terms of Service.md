@@ -452,6 +452,7 @@ Supplementary Provisions
 Revisions
 ---------
 
+*   December 10, 2026: "Community Project Guidelines" was added to "Article 2. Individual Agreements etc.", Table 1.
 *   June 22, 2026: Article 2. Individual Agreements etc., Article 7. Account Registration, Article 14. Prohibited Conduct, Article 15. Responses to Violation etc. and Cancellation of Registration, and Article 17. Authority to Delete Posted Information have been revised. In addition, references and related terms concerning pixiv Sketch LIVE and pixiv Points have been removed following the discontinuation of those services.
 *   July 31, 2025: "Collection Feature Individual Terms of Use" and "Collection Feature Guidelines" were added to "Article 2. Individual Agreements etc.", Table 1.
 *   December 9, 2024: pixiv Novel was removed from "Article 2. Individual Agreements etc.", Table 1. "Article 24. Disclaimers", Section 2 was revised.
