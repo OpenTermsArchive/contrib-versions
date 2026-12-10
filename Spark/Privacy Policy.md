@@ -281,11 +281,11 @@ When you submit your feedback about the App to us directly or via third-party pl
 | Use in marketing activities |
 | Meeting records | Improvement of the App and/or use in marketing activities | Consent |
 
-You may share feedback publicly via a third-party platform, such as the App Store.
+ feedback publicly via a third-party platform, such as the App Store.
 
 | Data | Reasons for Processing | Lawful Basis |
 | --- | --- | --- |
-| *   Name or username<br>*   Email<br>*   Feedback ID<br>*   Text of the feeedback<br>    *   Screenshots and attachments<br>    *   Related details, such as the date of the feedback, assigned rating<br>    *   Device type<br>    *   App and operating system versions | To use your feedback in our product development and/or marketing activities | Legitimate interest |
+| *   Name or username<br>*   Email<br>*   Feedback ID<br>*   Text of the feeedback<br>*   Screenshots and attachments<br>*   Related details, such as the date of the feedback, assigned rating<br>*   Device type<br>*   App and operating system versions | To use your feedback in our product development and/or marketing activities | Legitimate interest |
 
 ### Surveys Conducted with Our Partners
 
