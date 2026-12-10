@@ -594,7 +594,7 @@ Examples:
         
     
 
-✅ **If you have questions or concerns, contact your Account Manager, email [support@taboola.com](mailto:support@taboola.com), or chat with Abby, our AI assistant in Realize, who can also connect you with our support team over live chat.**
+✅ **If you have questions or concerns, contact your Account Manager, chat with Abby, our AI assistant on realize, email [support@taboola.com](mailto:support@taboola.com) or contact our support over live chat within Realize.**
 
 * * *
 
