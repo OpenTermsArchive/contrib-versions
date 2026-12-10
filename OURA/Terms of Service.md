@@ -174,11 +174,11 @@ XII. Notice for California Users
 
 Under California Civil Code Section 1789.3, California users of the Services are entitled to the following specific consumer rights notice:
 
-The provider of Services in the United States Ouraring, Inc. with its principal address at 415 Kearny Street, San Francisco, CA 94108. For inquiries or complaints, you may contact us by email at support@ouraring.com or by writing to us at the address above.
+The provider of Services in the United States Ouraring, Inc. with its principal address at 415 Kearny Street, San Francisco, CA 94108. For inquiries or complaints, you may contact us at [support.ouraring.com opens in new tab](https://support.ouraring.com/hc/) or by writing to us at the address above.
 
 The charges for the Services are as set forth in the applicable subscription or pricing page at the time of purchase and as further described herein.
 
-If you have a complaint regarding the service or wish to receive further information regarding use of the service, please contact us at the address above or at support@ouraring.com. If the matter is not resolved to your satisfaction, you may contact the Complaint Assistance Unit of the Division of Consumer Services of the California Department of Consumer Affairs in writing at 1625 North Market Blvd., Suite N 112, Sacramento, California 95834, or by telephone at (800) 952-5210 or (916) 445-1254.
+If you have a complaint regarding the service or wish to receive further information regarding use of the service, please contact us at the address above or at [support.ouraring.com opens in new tab](https://support.ouraring.com/hc/). If the matter is not resolved to your satisfaction, you may contact the Complaint Assistance Unit of the Division of Consumer Services of the California Department of Consumer Affairs in writing at 1625 North Market Blvd., Suite N 112, Sacramento, California 95834, or by telephone at (800) 952-5210 or (916) 445-1254.
 
 XIII. Termination; Cancellation
 -------------------------------
