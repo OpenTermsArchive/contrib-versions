@@ -3,7 +3,7 @@ Disqus Privacy Policy
 
 Written by Disqus
 
-July 10, 2026
+Updated today
 
 **Updated** July 10, 2026
 
@@ -267,7 +267,11 @@ Whenever your personal data is processed outside of the EEA, we protect it using
 
 Disqus recognizes and processes user preferences as set in the browser-based “Do Not Track” signals via the Global Privacy Control (“GPC”) feature.
 
-#### 12\. GENERAL
+#### 12\. TRANSPARENCY AND CONSENT FRAMEWORK PARTICIPATION
+
+Disqus participates in the IAB Europe Transparency and Consent Framework (“TCF”) and complies with its Specifications and Policies as outlined in TCF v2.2. Discus' vendor identification number within the framework is 833. More information about TCF is available on the IAB Europe website.
+
+#### 13\. GENERAL
 
 **Contact**
 
