@@ -1,16 +1,16 @@
 Advertising
 ===========
 
-Advertising keeps Google and many of the websites and services you use free of charge. We work hard to make sure that ads are safe, unobtrusive, and as relevant as possible. For example, you won’t see pop-up ads on Google, and we terminate the accounts of hundreds of thousands of publishers and advertisers that violate our policies each year – including ads containing malware, ads for counterfeit goods, or ads that attempt to misuse your personal information.
+Advertising keeps Google and many of the websites and services you use free of charge. Many websites, such as news sites and blogs, partner with Google to show ads to their visitors and understand the effectiveness of advertisements. Working with our partners, we may use the technologies described on this page, including cookies, unique identifiers, IP addresses, or advertising identifiers for a number of purposes, such as to stop you from seeing the same ad over and over again, to measure the effectiveness of advertisements, to detect and stop click fraud, and to show ads that are likely to be more relevant (such as ads based on websites you have visited).
+
+We work hard to make sure that ads are safe, unobtrusive, and as relevant as possible. For example, you won’t see pop-up ads on Google, and we terminate the accounts of hundreds of thousands of publishers and advertisers that violate our policies each year – including ads containing malware, ads for counterfeit goods, or ads that attempt to misuse your personal information.
+
+We store a record of the ads we serve in our logs. These [server logs](https://policies.google.com/privacy/key-terms#toc-terms-server-logs) typically include your web request, IP address, browser or device type, language, the date and time of your request, and one or more cookies or technologies that may uniquely identify your device, browser, or, if you are signed-in, that may uniquely identify you. We store this data for a number of reasons, the most important of which are to improve our services and to maintain the security of our systems. We anonymize this log data by removing part of the IP address (after 9 months) and cookie information (after 18 months).
 
 How Google uses cookies in advertising
 --------------------------------------
 
 Cookies help to make advertising more effective. Without cookies, it’s harder for an advertiser to reach its audience, or to know how many ads were shown and how many clicks they received.
-
-Many websites, such as news sites and blogs, partner with Google to show ads to their visitors. Working with our partners, we may use cookies for a number of purposes, such as to stop you from seeing the same ad over and over again, to detect and stop click fraud, and to show ads that are likely to be more relevant (such as ads based on websites you have visited).
-
-We store a record of the ads we serve in our logs. These [server logs](https://policies.google.com/privacy/key-terms#toc-terms-server-logs) typically include your web request, IP address, browser type, browser language, the date and time of your request, and one or more cookies that may uniquely identify your browser or, if you are signed-in, that may uniquely identify you. We store this data for a number of reasons, the most important of which are to improve our services and to maintain the security of our systems. We anonymize this log data by removing part of the IP address (after 9 months) and cookie information (after 18 months).
 
 ### Our advertising cookies
 
@@ -29,7 +29,7 @@ Note that even if cookies are removed or disabled in your browser, Google may us
 Other technologies used in advertising
 --------------------------------------
 
-Google’s advertising systems may use other technologies, including Flash and HTML5, for functions like display of interactive ad formats. We may use the [IP address](https://policies.google.com/privacy/key-terms#toc-terms-ip), for example, to identify your general location, to measure the effectiveness of ads, and, depending on your settings, to improve the relevance of the ads you see. When using information to measure the effectiveness of ads or to improve the relevance of ads you see, we may infer whether activity from different devices, browsing sessions, or accounts is associated. We may also select advertising based on information about your computer or device, such as the time and date, your device model, browser type, or sensors in your device like the accelerometer.
+Google’s advertising systems may use other technologies, including Flash and HTML5, for functions like display of interactive ad formats. We may use the [IP address](https://policies.google.com/privacy/key-terms#toc-terms-ip), for example, to identify your general location, to measure the effectiveness of ads, and, depending on your settings, to improve the relevance of the ads you see. When using information like IP addresses to measure the effectiveness of ads or to improve the relevance of ads you see, we may infer whether activity from different devices, browsing sessions, or accounts is associated. We may also select advertising based on information about your computer or device, such as the time and date, your device model, browser type, or sensors in your device like the accelerometer.
 
 #### Location
 
@@ -38,6 +38,8 @@ Google’s ad products may receive or infer information about your location from
 ### Advertising identifiers for mobile apps
 
 To serve ads in services where cookie technology may not be available (for example, in mobile applications), we may use technologies that perform similar functions to cookies. Sometimes Google links the identifier used for advertising on mobile applications to an advertising cookie on the same device in order to coordinate ads across your mobile apps and mobile browser. This can happen, for example, when you see an ad within an app that launches a web page in your mobile browser. This also helps us improve the reports we give to our advertisers on the effectiveness of their campaigns.
+
+Subject to your Google Account [Ads Settings](https://myadcenter.google.com/?ref=privacy-policy) and device settings, Google may use data from mobile advertising identifiers alongside your Google Account. For example, if you choose to save [activity from apps that use Google services](https://support.google.com/websearch/answer/54068#zippy=%2Cinfo-about-your-browsing-and-other-activity-on-sites-apps-and-devices-that-use-google-services), we may use this information alongside your Google Account to improve the relevance of ads you see.
 
 Ads you see on your device may be personalized based on its Advertising ID. On Android devices, you can:
 
