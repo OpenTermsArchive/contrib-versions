@@ -114,6 +114,7 @@ Consumer
 *   [### Googlebook](https://support.google.com/googlebook?hl=en-GB)
 *   [### Google Accessibility](https://support.google.com/accessibility?hl=en-GB)
 *   [### Google Messages](https://support.google.com/messages?hl=en-GB)
+*   [### Intelligent eyewear](https://support.google.com/intelligent-eyewear?hl=en-GB)
 *   [### Google Play](https://support.google.com/googleplay?hl=en-GB)
 *   [### Google Tasks](https://support.google.com/tasks?hl=en-GB)
 *   [### Opinion Rewards](https://support.google.com/opinionrewards?hl=en-GB)
