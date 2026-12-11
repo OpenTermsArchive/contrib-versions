@@ -98,7 +98,7 @@ The types of location data that we collect and how long we store it depend in pa
 
 * * *
 
-In some circumstances, Google also collects information about you from [publicly accessible sources](https://policies.google.com/privacy?hl=en-GB#footnote-sources). For example, if your name appears in your local newspaper, Google’s Search engine may index that article and display it to other people if they search for your name. We may also collect information about you from trusted partners, such as directory services which provide us with business information to be displayed on Google’s services, marketing partners who provide us with information about potential customers of our business services, and security partners who provide us with information to [protect against abuse](https://policies.google.com/privacy?hl=en-GB#footnote-against-abuse). We also receive information from partners to provide [advertising and research services on their behalf](https://policies.google.com/privacy?hl=en-GB#footnote-ad-services).
+In some circumstances, Google also collects information about you from [publicly accessible sources](https://policies.google.com/privacy?hl=en-GB#footnote-sources). For example, if your name appears in your local newspaper, Google’s search engine may index that article and display it to other people if they search for your name. We may also collect information about you from trusted partners, such as directory services who provide us with business information to be displayed on Google’s services, marketing partners who provide us with information about potential customers of our business services, and security partners who provide us with information to [protect against abuse](https://policies.google.com/privacy?hl=en-GB#footnote-against-abuse). We also receive information from partners to provide [advertising and research services on their behalf](https://policies.google.com/privacy?hl=en-GB#footnote-ad-services). We may also receive certain information, such as your general age range, about you from third parties to help us provide age-appropriate experiences.
 
 We use various technologies to collect and store information, including [cookies](https://policies.google.com/privacy?hl=en-GB#footnote-cookies), [pixel tags](https://policies.google.com/privacy?hl=en-GB#footnote-pixel), local storage, such as [browser web storage](https://policies.google.com/privacy?hl=en-GB#footnote-browser-storage) or [application data caches](https://policies.google.com/privacy?hl=en-GB#footnote-application-data-cache), databases and [server logs](https://policies.google.com/privacy?hl=en-GB#footnote-server-logs).
 
@@ -116,7 +116,7 @@ We use your information to [deliver our services](https://policies.google.com/pr
 
 ### Maintain & improve our services
 
-We also use your information to [ensure that our services are working as intended](https://policies.google.com/privacy?hl=en-GB#footnote-ensure-working), such as tracking outages or troubleshooting issues that you report to us. And we use your information to [make improvements](https://policies.google.com/privacy?hl=en-GB#footnote-make-improvements) to our services – for example, understanding which search terms are most frequently misspelled helps us improve spell-check features used across our services.
+We also use your information to [ensure that our services are working as intended](https://policies.google.com/privacy?hl=en-GB#footnote-ensure-working), such as tracking outages or troubleshooting issues that you report to us. And we use your information to [make improvements](https://policies.google.com/privacy?hl=en-GB#footnote-make-improvements) to our services – for example, understanding which search terms are most frequently misspelled helps us improve spell-check features used across our services. Where possible, we anonymise your information before using it for these purposes.
 
 ### Develop new services
 
@@ -144,7 +144,7 @@ We use information that we collect, such as your email address, to interact with
 
 ### Protect Google, our users and the public
 
-We use information to help improve the [safety and reliability](https://policies.google.com/privacy?hl=en-GB#footnote-safety-reliability) of our services. This includes detecting, preventing and responding to fraud, abuse, security risks and technical issues that could harm Google, our users or [the public](https://policies.google.com/privacy?hl=en-GB#footnote-the-public).
+We use information to help improve the [safety and reliability](https://policies.google.com/privacy?hl=en-GB#footnote-safety-reliability) of our services. This includes detecting, preventing and responding to fraud, abuse, security risks and technical issues that could harm Google, our [users](https://policies.google.com/privacy?hl=en-GB#footnote-our-users) or [the public](https://policies.google.com/privacy?hl=en-GB#footnote-the-public).
 
 * * *
 
@@ -275,7 +275,7 @@ We do not share your personal information with companies, organisations or indiv
 
 ### With your consent
 
-We’ll share personal information outside of Google when we have your consent. For example, if you [use Google Home to make a reservation](https://support.google.com/googlehome?p=privpol_homedata&hl=en_GB) through a booking service, we’ll get your permission before sharing your name or phone number with the restaurant. We also provide you with controls to [review and manage third-party apps and sites](https://myaccount.google.com/permissions?hl=en_GB) that you have given access to data in your Google Account. We’ll ask for your explicit consent to share any [sensitive personal information](https://policies.google.com/privacy?hl=en-GB#footnote-sensitive-info).
+We’ll share personal information outside of Google when we have your consent. For example, if you [use Google Home to make a reservation](https://support.google.com/googlehome?p=privpol_homedata&hl=en_GB) through a booking service, we’ll get your permission before sharing your name or phone number with the restaurant. Or if you direct us to, we'll share information with partners on certain YouTube content to support content providers and improve the relevance of advertising. We provide you with controls to [review and manage third-party apps and sites](https://myaccount.google.com/permissions?hl=en_GB) that you have given access to data in your Google Account. We’ll ask for your explicit consent to share any [sensitive personal information](https://policies.google.com/privacy?hl=en-GB#footnote-sensitive-info).
 
 ### With domain administrators
 
@@ -297,9 +297,9 @@ We provide personal information to our [affiliates](https://policies.google.com/
 We will share personal information outside of Google if we have a good-faith belief that disclosure of the information is reasonably necessary to:
 
 *   Respond to any applicable law, regulation,[legal process or enforceable governmental request](https://policies.google.com/privacy?hl=en-GB#footnote-legal). We share information about the number and type of requests that we receive from governments in our [Transparency Report](https://transparencyreport.google.com/user-data/overview?hl=en_GB).
-*   Enforce applicable Terms of Service, including investigation of potential violations.
+*   Enforce applicable Terms of Service, including investigation of potential [violations](https://policies.google.com/privacy?hl=en-GB#footnote-violations).
 *   Detect, prevent or otherwise address fraud, security or technical issues.
-*   Protect against harm to the rights, property or safety of Google, our [users](https://policies.google.com/privacy?hl=en-GB#footnote-our-users) or the public.
+*   Protect against harm to the rights, property or safety of Google, our users (including taking measures to ensure age-appropriate experiences) or the public.
 
 We may share [non-personally identifiable information](https://policies.google.com/privacy?hl=en-GB#footnote-info) publicly and with our partners – such as publishers, advertisers, developers or rights holders. For example, we share information publicly to [show trends](https://policies.google.com/privacy?hl=en-GB#footnote-trends) about the general use of our services. We also allow [specific partners](https://policies.google.com/privacy?hl=en-GB#footnote-specific-partners) to collect information from your browser or device for advertising and measurement purposes using their own cookies or similar technologies.
 
@@ -561,7 +561,7 @@ If you use Google’s Location services on Android, we can improve the performan
 
 ### legal process, or enforceable governmental request
 
-As with other technology and communications companies, Google regularly receives requests from governments and courts around the world to disclose user data. Respect for the privacy and security of data that you store with Google underpins our approach to complying with these legal requests. Our legal team reviews each and every request, regardless of type, and we frequently push back when a request appears to be overly broad or doesn’t follow the correct process. Find out more in our [Transparency Report](https://transparencyreport.google.com/user-data/overview?hl=en_GB).
+Like other technology and communications companies, Google regularly receives requests from governments and courts around the world to disclose user data. Respect for the privacy and security of data that you store with Google underpins our approach to complying with these legal requests. For more information about how Google responds to such requests, see our [data disclosure policies](https://policies.google.com/terms/information-requests?hl=en-GB).
 
 ### make improvements
 
@@ -702,6 +702,10 @@ Depending on your available settings, some examples of how we use the informatio
 ### Views and interactions with content and ads
 
 For example, we collect information about views and interactions with ads so that we can provide aggregated reports to advertisers, like telling them whether we served their ad on a page and whether the ad was likely to have been seen by a viewer. We may also measure other interactions, such as how you move your mouse over an ad or if you interact with the page on which the ad appears.
+
+### violations
+
+This includes identifying and addressing illegal activity, such as activity involving child sexual abuse material.
 
 ### your activity on other sites and apps
 
