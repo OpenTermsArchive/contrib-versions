@@ -1,5 +1,5 @@
 *   Last Updated: November 19, 2026
-*   25 min read
+*   26 min read
 
 Contents
 
@@ -134,6 +134,8 @@ When using our apps, we additionally collect the data necessary for functionalit
 ### 6.1 Contact by Email, Contact Form, and Zendesk
 
 If you contact us by email or via a contact form, we process the personal data you provide (in particular your email address and, if applicable, your name and telephone number) to handle your request.
+
+When you send us a message via the contact form on our website, we also receive technical details about your device (device type and model, operating system, and browser with version) and, if you open the form from a Gumb app, the app version. These details help us narrow down technical problems. We do not use them for advertising or analytics.
 
 The processing is carried out:
 
