@@ -35,7 +35,11 @@ Unless applicable law prevents us, we will notify you of any restrictions applie
 
 #### [](#recommender-systems)Recommender systems
 
-Telegram does not use content recommendation algorithms to amplify trending content or suggest more of what you may like. The Global Search feature only shows results that partially or fully match your query, with channels and groups ranked by subscriber count and verified accounts listed first. Search results from your country are prioritized. Upon subscription to a channel or from its info menu, you can view a list of [channels similar](https://telegram.org/blog/similar-channels#similar-channels) to the one you are viewing, based on shared subscribers.
+Telegram is not built around content recommendation algorithms that amplify trending content in infinite loops to maximize user engagement on the app.
+
+The Global Search feature only shows results that partially or fully match your query, with channels and groups ranked by subscriber count and verified accounts listed first. Search results from your country are prioritized. Upon subscription to a channel or from its info menu, you can view a list of [channels similar](https://telegram.org/blog/similar-channels#similar-channels) to the one you are viewing, based on shared subscribers.
+
+An optional section of the Telegram app News Feed and its For you tab suggest channel posts based on the topics of channels you have subscribed to and the feedback you provide on individual posts (e.g., hiding posts by selecting ‘Not Interested’, ‘Don't show posts like this’ or ‘Don’t show posts from’). You can change your selected topics or switch to the Added feed, which shows posts only from channels you've added, in reverse chronological order, i.e., newest first. Telegram does not use the contents of users' private chats or contacts lists for ad targeting or other commercial purposes.
 
 #### [](#how-to-get-in-touch-with-telegram-as-a-user)How to get in touch with Telegram as a user
 
