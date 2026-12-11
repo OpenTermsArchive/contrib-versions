@@ -1,15 +1,15 @@
 User Agreement
 ==============
 
-Updated: March 18 2026, 15:33 GMT  
-Location: [https://www.livejournal.com/legal/tos-en.bml?r=15275](https://www.livejournal.com/legal/tos-en.bml?r=15275)
+Updated: December 10 2026, 14:16 GMT  
+Location: [https://www.livejournal.com/legal/tos-en.bml?r=15276](https://www.livejournal.com/legal/tos-en.bml?r=15276)
 
 1.  #### Subject of the Agreement
     
     1.  SIM Limited Liability Company (the Administration) shall make the Service available to user of the information and telecommunications network Internet (User) under the terms and conditions defined in this User Agreement (the Agreement). The Service may be used only by individuals aged 14 and above.
 2.  #### General Provisions
     
-    1.  This Agreement constitutes a public offer in accordance with Article 437 of the Civil Code of the Russian Federation. By using the Service, including every access to the Website pages by any means, User unconditionally accepts this Agreement in its entirety.
+    1.  This Agreement constitutes a public offer in accordance with Article 437 of the Civil Code of the Russian Federation (CD RF). By using the Service, including every access to the Website pages by any means, User unconditionally accepts this Agreement in its entirety.
     2.  This Agreement governs User’s and the Administration’s rights and obligations as well as their relationships with third parties whose rights and interests may be affected by User’s actions.
     3.  The current version of the Agreement hereof is available online at [http://www.livejournal.com/legal/tos-en.bml](http://www.livejournal.com/legal/tos-en.bml). This Agreement may be amended by the Administration by publishing a new version hereof at the above URL. The new version hereof shall come into force upon its online publishing unless otherwise set forth by such a new version hereof. The Administration notifies the Users about the appropriate changes to the Agreement in accordance with the procedure specified in Russian legislation.
     4.  Any User who does not agree with the terms of the current version hereof in full or in part shall discontinue using the Service in any way.
@@ -126,6 +126,22 @@ Location: [https://www.livejournal.com/legal/tos-en.bml?r=15275](https://www.liv
          1.  The Administration has the right to use special technical solutions and/or other methods of identifying Content that violates the terms of the Agreement and/or Russian legislation to comply with the requirements of Russian legislation. The procedure for using these methods is to be determined either by the Administration or by Russian legislation.
          2.  The Administration has the right, in the case and in the manner prescribed by Russian legislation, to take measures to restrict access to the Content.
          3.  User is obliged to comply with requirements and restrictions provided for by Russian legislation, including those concerning information that is prohibited or restricted for distribution, in particular not to distribute materials with pornographic images of minors and (or) advertisements for engaging minors as performers in entertainment activities of pornographic nature; information on methods and techniques of development, manufacture and use of narcotic drugs, psychotropic substances and their precursors, new potentially dangerous psychoactive substances, places of their acquisition, methods and places of cultivation of narcotic plants; information on methods of committing suicide, as well as exhortation to commit suicide; information that violates the requirements prohibiting activities related to organizing and conducting gambling and lotteries using the Internet and other communication means; information containing offers for retail sales of alcoholic products, spirits-containing food products, ethyl alcohol, and spirits-containing non-food products, the retail sale of which is restricted or prohibited by legislation on state regulation of production and circulation of ethyl alcohol, alcoholic and spirits-containing products, and on limiting the consumption (drinking) of alcoholic products; information aimed at enticing or involving minors in unlawful actions that pose a threat to their life and/or health or to the life and/or health of others; information expressed in an indecent form that insults human dignity and public morality, shows explicit disrespect for society, the state, official state symbols of the Russian Federation, the Constitution of the Russian Federation, or authorities exercising state power in the Russian Federation; information containing calls for mass riots, extremist activities, participation in mass (public) events held in violation of established procedures, false socially significant information disseminated under the guise of reliable messages that create a threat of harm to citizens’ lives and/or health, property, a threat of mass disruption of public order and/or public safety, or a threat of obstruction to the functioning or cessation of functioning of life support objects, transport or social infrastructure, credit institutions, energy, industrial or communication facilities, information materials of foreign or international non-governmental organizations whose activities are deemed undesirable on the territory of the Russian Federation in accordance with Federal Law No. 272-FZ «On Measures of Influence on Persons Involved in Violations of Fundamental Human Rights and Freedoms, Rights and Freedoms of Citizens of the Russian Federation,» information allowing access to such information or materials; information promoting non-traditional sexual relationships and/or preferences, pedophilia, gender reassignment.
+     9.  The Administration shall be entitled to assign all of its rights and obligations under this Agreement to a third party (Publica Limited Liability Company, TIN 7726440251, PSRN 1187746817840; address117105, Moscow, Donskoy Municipal District, Varshavskoe Highway, 9, building 1 (Publica LLC).
+         
+         By accepting (concluding) this Agreement, as well as by continuing to use the Service after the inclusion of this provision in the Agreement, the User, inter alia, grants the Administration their express, explicit and full prior consent to the transfer (assignment) by the Administration of all of its obligations within the meaning of Article 391(2) of the CD RF under the Agreement to a third party (Publica LLC).
+         
+         For the performance of the Agreement and the provision of the Service, the processing of the User’s data by the Administration is necessary, including the provision and subsequent processing of such data by Publica LLC.
+         
+     10.  The User and the Administration hereby agree that proper notification (within the meaning of Article 165.1, Article 385(1), Article 391(2) of the CD RF) of the User regarding the transfer of all rights and obligations under the Agreement (transfer of the Agreement within the meaning of Article 392.3 of the CD RF) to a third party (Publica LLC), in respect of which the User has granted prior consent, shall be effected by publication of a notice of the amendments made to the Agreement on the page www.livejournal.com and in the application.
+          
+          The notice shall be deemed received as of the moment the Administration performs the above actions.
+          
+          A User who continues to use the Service after the Administration has issued the said notice, including by storing their information therein, shall be deemed to have been duly notified.
+          
+          For the purpose of fulfilling the obligation to notify of the transfer of the Agreement, the Administration shall also be entitled to send a notice to the User’s email address.
+          
+          Any of the notification methods set forth above shall be equivalent to a notice sent in writing and shall be recognized by the User and the Administration as proper notification in accordance with the provisions of Chapter 24 of the CD RF.
+          
 11.  #### Liability
      
      1.  User shall be liable for breaching the terms and conditions hereof, including the requirements to Registration and Content posting, as well as for violation of applicable laws committed by User, including the laws of the Russian Federation and the laws of User’s residence;
@@ -147,16 +163,16 @@ Location: [https://www.livejournal.com/legal/tos-en.bml?r=15275](https://www.liv
      6.  If there are obscene or offensive expressions in the request, threats to life, health and property of the Administration or other persons, the Administration will refuse to consider User’s request.
 14.  #### Miscellaneous
      
-     1.  The terms of One Time and Continuing Paid Services provided on a paid basis by the Administration to the User are governed by [the Agreement on Paid Services.](https://www.livejournal.com/legal/psa-en.bml)
-     2.  The following addresses shall be used to send legally significant communications:
+     1.  The following addresses shall be used to send legally significant communications:
          1.  to the Administration:
              1.  [ljlegal@rambler-co.ru](mailto:ljlegal@rambler-co.ru)
              2.  bldg. 1, 9 Varshavskoye Highway, Moscow, 117105.
          2.  to User: the address provided for registration:
-     3.  All disputes arising out of this Agreement and/or related to the Service and Content may be resolved in court after the Parties have taken steps to settle the dispute by negotiation, 30 calendar days upon the date when the claim (request) was sent to the addresses defined in clause 12.1 hereof.
-     4.  If the dispute is not resolved by the time defined in clause 14.2 hereof it may be resolved by the Court in the Administration’s place of incorporation.
-     5.  The Agreement is drawn up in [Russian language](https://www.livejournal.com/legal/tos-ru.bml). The English version is a translation and is provided solely for the convenience of reading the Agreement. In the event of any inconsistency between the [Russian version](https://www.livejournal.com/legal/tos-ru.bml) and its translation, the [Russian version](https://www.livejournal.com/legal/tos-ru.bml) of the Agreement shall prevail.
+     2.  All disputes arising out of this Agreement and/or related to the Service and Content may be resolved in court after the Parties have taken steps to settle the dispute by negotiation, 30 calendar days upon the date when the claim (request) was sent to the addresses defined in clause 12.1 hereof.
+     3.  If the dispute is not resolved by the time defined in clause 14.2 hereof it may be resolved by the Court in the Administration’s place of incorporation.
+     4.  The Agreement is drawn up in [Russian language](https://www.livejournal.com/legal/tos-ru.bml). The English version is a translation and is provided solely for the convenience of reading the Agreement. In the event of any inconsistency between the Russian version and its translation, the Russian version of the Agreement shall prevail.
 
+[Previous version March 18 2026, 15:33 GMT](https://www.livejournal.com/legal/tos-en.bml?r=15275) (archived)  
 [Previous version December 29 2025, 09:44 GMT](https://www.livejournal.com/legal/tos-en.bml?r=15274) (archived)  
 [Previous version June 26 2025, 09:26 GMT](https://www.livejournal.com/legal/tos-en.bml?r=15273) (archived)  
 [Previous version November 23 2023, 08:31 GMT](https://www.livejournal.com/legal/tos-en.bml?r=15272) (archived)  
