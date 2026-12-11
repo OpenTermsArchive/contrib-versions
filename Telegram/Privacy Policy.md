@@ -148,7 +148,7 @@ Unlike other services, we don't use the contents of your private chats or contac
 
 Telegram offers a [tool](https://promote.telegram.org/) for advertisers to promote their messages in [public one-to-many channels](https://telegram.org/tour/channels) (with 1,000 subscribers or more), as well as in bots, stories, and Telegram’s public search. By default, these sponsored messages are based solely on the topic of the public channels or search terms in which they are shown. No contents of private chats or contacts lists are mined or analyzed to display ads or sponsored messages.
 
-> Telegram Premium users don’t see ads and are not affected by the [Telegram Ad Platform](https://ads.telegram.org/).
+> Telegram Premium users don’t see ads and are not affected by the [Telegram Ad Platform](https://ads.telegram.org/). However, they may see ads in the Premium-only News Feed added in December 2026.
 
 ##### [](#5-6-1-additional-advertising-tools)5.6.1. Additional advertising tools
 
@@ -159,6 +159,16 @@ Telegram offers a [tool](https://promote.telegram.org/) for advertisers to promo
 In large public one-to-many channels (with **1,000 subscribers or more**), and public search results, ads may be shown based on the language of the content – however, that language may be common to several different countries. To keep ads relevant, ads can be shown in a **particular country and city**, approximated based on the country and area code of a user's phone number or their IP address. This data is never passed to advertisers, no other geolocation data is used, and no precise location-tracking is involved for these purposes. This makes it possible for advertisers to restrict ad visibility to certain countries or regions – for instance, creating an ad for Spanish-speaking audiences but opting not to display it within Spain.
 
 Users following a sufficient number of large public one-to-many channels (e.g., _Finance, Business & Entrepreneurship, or Humor & Memes_), may see ads from that category in other large public channels or in other bots as well. Users may also see ads selected on the basis of the channels they follow. This data is never passed to advertisers.
+
+> Your rights described in section 9 below remain unaffected.
+
+#### [](#5-7-news-feed)5.7. News feed
+
+The News feed is an optional section of the Telegram app that allows you to browse posts from channels you added or subscribed to (‘Added’) and discover posts from channels you may be interested in (‘For you’). Unlike other apps, Telegram doesn’t open with a feed of recommended posts, and if you elect to never use the News feed, it simply stays out of your way.
+
+To provide this feature, we process information about the channels you added or subscribed to and the feedback you provide on individual posts (e.g., hiding posts by selecting ‘Not Interested’, ‘Don't show posts like this’ or ‘Don’t show posts from’). We process this data on the basis of (1) our legitimate interest in providing you with effective and innovative Services, and (2) the need to provide the feature to you whenever you request it as part of your use of Telegram, in accordance with this Privacy Policy and our Terms of Service.
+
+We don't use the contents of your private chats or your contact lists to recommend posts. You can always change your selection of preferred topics or remove channels from the News feed at any time.
 
 > Your rights described in section 9 below remain unaffected.
 
@@ -346,6 +356,10 @@ We will review and may update this Privacy Policy from time to time. Any changes
 **August 21, 2026**
 
 *   The Privacy Policy was updated to describe geographic limitations and other advertising tools that may affect the ways how ads are displayed.
+
+**11 December, 2026**
+
+*   Added 5.7 and updated 5.6 covering the News feed and your options for controlling it.
 
 Important changes made to this Privacy Policy will be notified to you via Telegram.
 
