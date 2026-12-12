@@ -20,6 +20,7 @@ Other languages:
 *   [eesti](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy/et "Andmekaitsepõhimõtted (85% translated)")
 *   English
 *   [español](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy/es "Política de privacidad (100% translated)")
+*   [español (formal)](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy/es-formal "Policy:Privacy policy/es-formal (0% translated)")
 *   [Esperanto](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy/eo "Regularo pri privateco (54% translated)")
 *   [euskara](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy/eu "Pribatutasun politika (58% translated)")
 *   [français](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy/fr "Politique:Politique de confidentialité (100% translated)")
