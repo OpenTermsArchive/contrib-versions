@@ -1,7 +1,7 @@
 Privacy Policy
 ==============
 
-_Effective: 29 October 2026_
+_Effective: 11 December 2026_
 
 This Privacy Policy ("Privacy Policy") describes the types of Information that IPinfo Inc. ("we" or "us") may collect from you through our software, website ("Site"), documentation, and related services (together, the "Services"), in person, and other means, unless otherwise expressly stated by IPinfo. This Privacy Policy also describes how we collect, store, use, process, and share that Information.
 
@@ -40,16 +40,19 @@ We may use cookies and similar tracking technologies (like web beacons and pixel
 
 We also permit third parties and service providers to use online tracking technologies on our Services for analytics and advertising, including to help manage and display advertisements, to tailor advertisements to your interests, or to send abandoned shopping cart reminders (depending on your communication preferences). The third parties and service providers use their technology to provide advertising about products and services tailored to your interests which may appear either on our Services or on other websites.
 
-If you believe our online tracking technologies qualify as a "sale" or "sharing" of your personal information under applicable US state laws (including targeted advertising), you can opt out of these technologies by submitting a request. This also applies to the processing of your personal data for targeted advertising (or sharing as defined under California law), the sale of personal data, or profiling used to make decisions with legal or similar significant impacts (known as 'profiling').
+If you are located in the EEA, the UK, Switzerland, Canada, Brazil, South Korea or Japan, we only use analytics and advertising technologies after you accept them in our cookie banner. You can change your choice at any time through the cookie settings on our Site.
+
+If you believe our online tracking technologies qualify as a "sale" or "sharing" of your personal information under applicable US state laws (including targeted advertising), you can opt out of these technologies by using the "Your Privacy Choices" link on our Site or by submitting a request to support@ipinfo.io. We also treat a Global Privacy Control (GPC) signal sent by your browser as a request to opt out. This also applies to the processing of your personal data for targeted advertising (or sharing as defined under California law), the sale of personal data, or profiling used to make decisions with legal or similar significant impacts (known as 'profiling').
 
 Specific information about how we use such technologies and how you can refuse certain cookies is set out in our Cookie Notice.
 
 *   _Device information_, including IP address, device identifiers, and details about your web browser.
 *   _Analytical information_, including details about your interaction with our website and electronic newsletters.
-*   _Advertising information_, including special advertising and other unique identifiers that enable us or third parties working on our behalf to target advertisements to you. Please be aware that our advertising Data Processors may collect data about you when you visit third-party website or use third-party apps. They may use that data to better target advertisements to you on our behalf.
+*   _Advertising information_, including special advertising and other unique identifiers that enable us or third parties working on our behalf to target advertisements to you. Please be aware that our advertising partners may collect data about you when you visit third-party websites or use third-party apps, and may use that data to target advertisements to you on our behalf and for their own purposes.
+*   _Hashed contact information_. When you sign up or submit a form on our Site, we may share a hashed (scrambled) version of your email address with our advertising partners so they can measure whether our advertising led to that sign-up. The partner can only match it to people who already have an account with it, and does not receive your email address in readable form.
 *   _Business record information_, including records of your purchases of products and services.
 
-The following is a list of our Data Processors who collect the Information described above. Please follow the links to find out more details about the Data Processors' privacy practices.
+The following is a list of the third parties that collect the Information described above through our Services. Some act as our service providers and process Information only on our instructions. Others, mainly the advertising and analytics platforms, also use the Information for their own purposes as independent controllers under their own privacy policies. Please follow the links to find out more details about their privacy practices.
 
 | Data Processor | Information Type Collected |
 | --- | --- |
@@ -132,7 +135,7 @@ We use this Information for the purpose of administering and improving our Servi
 
 ### Usage and Analytics Information[](#usage-and-analytics-information "Link to this section")
 
-We may use your Usage and Analytics Information in a deidentified, anonymous way to monitor and analyze use of the Services, for the Services' technical administration, to increase the Services' functionality and user-friendliness, and to verify that users have the authorization needed for the Services to process their requests.
+When you create an account, we record as part of your account the page on our Site from which you signed up, so we can understand which parts of our Site lead people to our Services. We may use other Usage and Analytics Information in a deidentified, anonymous way to monitor and analyze use of the Services, for the Services' technical administration, to increase the Services' functionality and user-friendliness, and to verify that users have the authorization needed for the Services to process their requests.
 
 ### Generalized Location Information[](#generalized-location-information "Link to this section")
 
@@ -149,6 +152,7 @@ We may disclose Information that we collect or you provide as described in this 
 
 *   To our subsidiaries and affiliates.
 *   To contractors, service providers, and other third parties we use to support our business, as described further below.
+*   To advertising and analytics partners, as described in the "Cookies, Usage, and Analytics Information" section above.
 *   To fulfill the purpose for which you provide it.
 *   For any other purpose disclosed by us when you provide the Information.
 *   With your consent.
@@ -183,6 +187,7 @@ IPinfo may process your Personal Information on one or more of the following leg
 
 *   as necessary to enter into a contract with you or a legal entity you represent, to perform our contractual obligations, to provide services, to respond to requests from you, or to provide support;
 *   where we have a legitimate interest, as described in this Privacy Policy (see "How IPinfo Uses Information It Collects About You and the Purposes for Collection and Use");
+*   where we have a legitimate interest in understanding how users find and sign up for our Services, so we can improve our Site and content (for example, recording the page on our Site from which you created your account);
 *   as necessary to comply with relevant law and legal obligations, including to respond to lawful requests and orders; or
 *   where we have a legitimate interest in providing accurate IP address, network and venue data, including for fraud prevention and network security, for location and network data collected through our SDK in partner applications and IPinfo apps. Partner applications obtain any consent required to collect this data on your device. You may object to this processing at any time by contacting [support@ipinfo.io](mailto:support@ipinfo.io).
 
@@ -227,6 +232,50 @@ Changes To This Privacy Policy[](#changes-to-this-privacy-policy "Link to this s
 We reserve the right to change this Privacy Policy at any time. If we decide to change this Privacy Policy in the future, we will post or provide appropriate notice, such as on the Site. Any non-material change (such as clarifications) to this Privacy Policy will become effective on the date the change is posted, and any material changes will become effective 30 days from their posting on [http://ipinfo.io/privacy-policy](http://ipinfo.io/privacy-policy) or via email to your listed email address.
 
 Unless stated otherwise, our current Privacy Policy applies to all Information that we have about you and your account. The date on which the latest update was made is indicated at the top of this document.
+
+Residents of California and Other US States[](#residents-of-california-and-other-us-states "Link to this section")
+------------------------------------------------------------------------------------------------------------------
+
+If you are a resident of California or another US state with a comprehensive privacy law, this section applies to you in addition to the rest of this Privacy Policy. In this section, "Personal Information" has the meaning given to it in the applicable state law.
+
+### Personal Information We Collect[](#personal-information-we-collect "Link to this section")
+
+In the past 12 months, we have collected the following categories of Personal Information:
+
+*   Identifiers, such as your name, email address, postal address, phone number, IP address, device identifiers, account identifiers and hashed email addresses.
+*   Customer records, such as your billing name, billing address and payment information.
+*   Commercial information, such as records of the products and services you have purchased.
+*   Internet or other electronic network activity, such as your interaction with our Site, Services and electronic newsletters, and the page on our Site from which you created your account.
+*   Geolocation data, including Generalized Location Information derived from your IP address, and Precise Geolocation Information and Wi-Fi network information collected through our SDK in partner applications and IPinfo apps.
+*   Professional information, such as your company or organization name.
+*   Sensitive Personal Information, namely precise geolocation and your account log-in details.
+
+We collect this Information from you directly, automatically from the devices you use to interact with our Services, and from your device through our SDK when it is integrated into partner applications, as described in "The Types of Information That IPinfo Collects About You and How IPinfo Collects That Information." We use it for the purposes described in "How IPinfo Uses Information It Collects About You and the Purpose for the Collection and Use," and we disclose it to the recipients described in "When IPinfo Shares Your Information."
+
+### Sale and Sharing of Personal Information[](#sale-and-sharing-of-personal-information "Link to this section")
+
+Our use of third-party advertising and analytics technologies, described in "Cookies, Usage, and Analytics Information," may be considered a "sale" or "sharing" of Personal Information, or "targeted advertising," under US state laws. In the past 12 months, the categories of Personal Information involved were identifiers (such as IP address, device and advertising identifiers, and hashed email addresses) and internet or other electronic network activity, and the recipients were the advertising and analytics partners listed in that section. You can opt out as described in that section, including by sending a Global Privacy Control signal. We do not otherwise sell Personal Information, and we do not knowingly sell or share the Personal Information of consumers under 16 years of age.
+
+### Sensitive Personal Information[](#sensitive-personal-information "Link to this section")
+
+We use precise geolocation collected through our SDK and IPinfo apps for the purposes described in "Precise Geolocation and SDK Data" and "IPinfo Apps." You can ask us to limit our use of your sensitive Personal Information to what is necessary to provide the services you have requested by contacting support@ipinfo.io. Because we do not hold your name or contact details for this data, we will ask for your device identifier so that we can act on your request. You can also stop this data being collected at any time by turning off location access for the app in your device settings.
+
+### How Long We Keep Personal Information[](#how-long-we-keep-personal-information "Link to this section")
+
+We keep each category of Personal Information for as long as described in "How Long We Retain Your Personal Information." In particular, we keep account, contact and billing information while your account is open and afterwards for as long as needed to meet our legal, tax and accounting obligations and to resolve disputes, and we keep raw device observations collected through our SDK and IPinfo apps only for as long as needed to build and maintain our data products, after which they are aggregated or deleted.
+
+### Your Rights[](#your-rights-2 "Link to this section")
+
+Subject to applicable law, you may have the right to:
+
+*   know what Personal Information we have collected about you, and access it;
+*   correct inaccurate Personal Information;
+*   delete Personal Information;
+*   opt out of the sale or sharing of Personal Information, targeted advertising, and profiling used to make decisions with legal or similarly significant effects;
+*   limit our use of sensitive Personal Information; and
+*   not be discriminated against for exercising any of these rights.
+
+To exercise these rights, contact us at support@ipinfo.io or use the "Your Privacy Choices" link on our Site. We will respond within 45 days, or tell you if we need more time where the law allows it. We will verify your request by matching the information you give us with the information we hold, for example by asking you to confirm the email address linked to your account. You may use an authorized agent to make a request for you. We may ask the agent for proof that you have authorized them, and ask you to verify your identity with us directly. If we decline your request, you may appeal by replying to our decision or by emailing support@ipinfo.io. If we deny your appeal, you may contact the Attorney General of your state.
 
 California's "Shine the Light" Law[](#californias-shine-the-light-law "Link to this section")
 ---------------------------------------------------------------------------------------------
