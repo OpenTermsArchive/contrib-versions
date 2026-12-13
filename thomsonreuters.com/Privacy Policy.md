@@ -1031,7 +1031,8 @@ We last updated this China Statement on July 31, 2026.
 
 *   About us
     
-    ### About us
+    About us
+    --------
     
     *   [About Thomson Reuters](https://www.thomsonreuters.com/en/about-us)
     *   [Annual report](https://ir.thomsonreuters.com/financial-information/annual-reports)
@@ -1045,7 +1046,8 @@ We last updated this China Statement on July 31, 2026.
 
 *   Learn more
     
-    ### Learn more
+    Learn more
+    ----------
     
     *   [Partnership information](https://www.thomsonreuters.com/en/partners)
     *   [Supplier information](https://www.thomsonreuters.com/en/resources/global-sourcing-procurement)
@@ -1054,7 +1056,8 @@ We last updated this China Statement on July 31, 2026.
 
 *   Contact us
     
-    ### Contact us
+    Contact us
+    ----------
     
     *   [Sales & support](https://www.thomsonreuters.com/en/contact-us)
     *   [Investors support](https://ir.thomsonreuters.com/shareholder-services/investor-contacts)
@@ -1063,7 +1066,8 @@ We last updated this China Statement on July 31, 2026.
 
 *   Reuters
     
-    ### Reuters
+    Reuters
+    -------
     
     *   [Reuters News & Media](https://reutersagency.com/)
     *   [Reuters Best](https://reutersbest.com/)
@@ -1071,13 +1075,15 @@ We last updated this China Statement on July 31, 2026.
 
 *   Core Publishing Solutions
     
-    ### Core Publishing Solutions
+    Core Publishing Solutions
+    -------------------------
     
     *   [Book printing for publishers](https://coreprintsolutions.thomsonreuters.com/)
 
 *   Connect with us
     
-    ### Connect with us
+    Connect with us
+    ---------------
     
     *   [Facebook](https://www.facebook.com/thomsonreuters)
     *   [Instagram](https://www.instagram.com/thomsonreuters/)
