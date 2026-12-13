@@ -49,9 +49,23 @@ In event of dispute, account ownership is determined as follows: If a paid accou
 #### Advertising and Spam
 
 *   LibraryThing is not an advertising medium. Egregious commercial solicitation is forbidden.
-*   No matter how great your novel, this _does_ apply to authors. (See [Tips and Guidelines for Authors](https://www.librarything.com/about_authors.php).)
-*   Authors caught manipulating the system have had all their books permanently marked with a spam and manipulation warning. You don't want that, believe me.
 *   Do not spam member comments or group invitations. Inviting people in your town to a new group is okay; inviting hundreds of members is not.
+
+#### Authors
+
+LibraryThing loves authors—you write the books! But we strive to keep this a community free of unwanted advertising and promotion, where everyone feels free to speak their mind about books without pressure from the authors who wrote them.
+
+[LibraryThing Authors](https://www.librarything.com/librarything_author.php) are members whose accounts are registered as authors of books on LibraryThing. See [How Authors Can Use LibraryThing](https://www.librarything.com/about_authors.php) for instructions on becoming one.
+
+*   To promote or review your own books on LibraryThing, you must first be registered as a LibraryThing Author.
+*   Registered LibraryThing Authors may review their own books. Their reviews display a notice identifying the reviewer as the author.
+*   An author may not comment or respond to another member's Reading Journal entry about a book the author wrote unless that member explicitly says the author may reply.
+*   The ban on egregious commercial solicitation applies to authors, no matter how great your novel. For example:
+    *   Do not send out friend requests to hundreds of people, even if all of them happen to have a copy of your book.
+    *   Do not send unsolicited private messages to everyone who has listed a book similar to your book.
+    *   Do not post messages in Talk advertising your book. You can promote your book in [Hobnob with Authors](https://www.librarything.com/groups/hobnobwithauthors), but posting a blurb about your book and never coming back to discuss it is still seen as overt advertising.
+*   Authors may not use the [Member Recommendations](#member-recommendations) feature—the member-to-member recommendations on work pages—to recommend their own books.
+*   Authors caught manipulating the system have had all their books permanently marked with a spam and manipulation warning. You don't want that, believe me.
 
 #### Your Own Words
 
@@ -108,7 +122,7 @@ LibraryThing encourages members to participate in our book give-away program ([E
 
 ### Member Recommendations
 
-In adding a Member recommendation to any given work page, you are expected to make good-faith, disinterested recommendations. You can only make three recommendations per book, and cannot recommend the same book more than five times overall. **Recommending your own book is strictly forbidden.** Members can rate the validity of other member recommendations from the [Rate Recommendations](https://www.librarything.com/profile_raterecommendations.php) page. You are free to recommend books already listed by others or by LibraryThing itself.
+In adding a Member recommendation to any given work page, you are expected to make good-faith, disinterested recommendations. You can only make three recommendations per book, and cannot recommend the same book more than five times overall. Members can rate the validity of other member recommendations from the [Rate Recommendations](https://www.librarything.com/profile_raterecommendations.php) page. You are free to recommend books already listed by others or by LibraryThing itself.
 
 ### Emergencies
 
