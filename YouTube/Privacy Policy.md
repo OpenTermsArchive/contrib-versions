@@ -728,6 +728,8 @@ This activity might come from your use of Google services, like from syncing you
 
 [Learn more](https://policies.google.com/technologies/partner-sites) about how Google uses data when you use our partners' sites or apps.
 
+_keyboard\_arrow\_up_
+
 _close_
 
 _close_
