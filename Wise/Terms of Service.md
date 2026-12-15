@@ -9,7 +9,7 @@
 *   b) Our **[Cookie Policy](https://wise.com/cookie-policy)**, which sets out information about the “cookies” on our Website;
 *   c) Our **[Acceptable Use Policy](https://wise.com/gb/legal/acceptable-use-policy-eea)**, which sets out the permitted and prohibited uses of our Services.
 
-The definitions of capitalised terms are below in the Glossary (section 2) or defined in parenthesis within this Agreement or the Additional Documents.
+The definitions of capitalised terms are below in the Glossary (Section 2) or defined in parenthesis within this Agreement or the Additional Documents.
 
 **1.3** By visiting our Website or using our Services (including downloading and using our App, or using our Services via the API, a social media or other platform or other authorised third party), you confirm that you accept and agree to this Agreement in its most current form as posted on our Website, App or by an API Partner. If you do not agree, you must not use our Services.
 
@@ -17,7 +17,7 @@ The definitions of capitalised terms are below in the Glossary (section 2) or de
 
 **1.5** In order to receive some of our Services, you may be asked to agree to additional terms and conditions which we will notify you about before you use that service. For the avoidance of doubt, upon your use of any of our Services, you accept the last updated version of the Agreement.
 
-**1.6** If you only use our Services to make Money Transfers or maintain a profile with Wise without a Wise Account, you must agree to this Agreement each time you use our Services. If you hold a balance in your Wise Account, this Agreement applies to that Wise Account as long as the Wise Account is open, unless this Agreement is changed in accordance with section 31.1 below.
+**1.6** If you only use our Services to make Money Transfers or maintain a profile with Wise without a Wise Account, you must agree to this Agreement each time you use our Services. If you hold a balance in your Wise Account, this Agreement applies to that Wise Account as long as the Wise Account is open, unless this Agreement is changed in accordance with Section 31.1 below.
 
 **1.7 Future changes to this Agreement.** We may update this Agreement from time to time as set out in ‘Our right to make changes.’ Any changes made to this Agreement will take effect as soon as the Agreement is on our Website and App or on the date notified to you.
 
@@ -48,13 +48,13 @@ In this Agreement:
     
 *   **Payment Services Law** means the Belgian law of 11 March 2018 on the status and supervision of payment institutions and electronic money institutions.
     
-*   **Negative Currency Accounts** has the meaning given in section 15.7.
+*   **Negative Currency Accounts** has the meaning given in Section 15.7.
     
 *   **Reversal** or **Reversed** means the funds received by you are reversed, returned or clawed back for any reason. For example, due to insufficient funds or account closure.
     
 *   **Services** means all products, services, content, features, technologies, or functions offered by us and all related websites, applications (including the App), and service models (including the Website and via an API Partner), and including the Wise Account, the currency conversion and Money Transfer offerings.
     
-*   **Third Party Materials** has the meaning given in section 28.
+*   **Third Party Materials** has the meaning given in Section 28.
     
 *   **Website** means any Wise webpage, including but not limited to www.wise.com, where we provide the Services to you.
     
@@ -118,7 +118,7 @@ Customers must immediately notify us in writing or through the permitted digital
 
 **6.2** When accessing your Wise Account or profile, you should at the minimum do the following:
 
-*   a) Change your password regularly and ensure that it isn’t reused for other online accounts.
+*   a) Change your password regularly and ensure that it is not reused for other online accounts.
 *   b) Contact [Customer Support](https://wise.com/contact) if anyone asks for your login details, including your password.
 *   c) Always follow recommended password management practice, including by using [strong passwords](https://support.google.com/accounts/answer/32040?hl=en), using a mixture of letters, numbers, and symbols.
 *   d) Set up 2-step authentication where prompted by us.
@@ -187,7 +187,7 @@ We will give you notice of any suspension or restriction and the reasons for suc
 *   q) Harassing, being abusive towards and/or threatening our employees, agents, or other customers; or
 *   r) Abusing a card network dispute resolution process.
 
-**7.4 The actions we may take if you engage in any restricted activities.** If we believe that any of the activities listed in this section have occurred, we may take several actions to protect Wise, its customers and others at any time in our sole discretion. The actions we may take include, but are not limited to, the following:
+**7.4 The actions we may take if you engage in any restricted activities.** If we believe that any of the activities listed in this Section have occurred, we may take several actions to protect Wise, its customers and others at any time in our sole discretion. The actions we may take include, but are not limited to, the following:
 
 *   a) Terminating this Agreement immediately;
 *   b) Suspending your Wise Account or your profile, during which time your Wise Account and profile will remain open but is not able to be operated or may be subject to restrictions until we remove the suspension;
@@ -223,7 +223,7 @@ If we are notified of a court order or other legal process (including garnishmen
 
 If you attempt to do this, we may hold your money for a period of time that is reasonably necessary to protect our or a third party’s interest.
 
-**9.5 You are responsible for your Wise Account after closure.** You agree that you will continue to be responsible for all obligations related to your Wise Account and your use of our Services, even after it is closed or you have stopped using our Services. For example, if you have a negative balance with Wise, you will remain responsible for paying us even after your Wise Account is closed and/or you have deleted your profile. For more information, see “What happens if you owe us money” in section 29.9.
+**9.5 You are responsible for your Wise Account after closure.** You agree that you will continue to be responsible for all obligations related to your Wise Account and your use of our Services, even after it is closed or you have stopped using our Services. For example, if you have a negative balance with Wise, you will remain responsible for paying us even after your Wise Account is closed and/or you have deleted your profile. For more information, see “What happens if you owe us money” in Section 29.9.
 
 **9.6 We may end this Agreement by giving you two months notice.** We may end this Agreement and terminate your Wise Account or any Services associated with it by giving you two months prior notice, where required.
 
@@ -236,7 +236,7 @@ If you attempt to do this, we may hold your money for a period of time that is r
 
 **10.2 You can see our fee structure on the Pricing page.** For clarity, the fees applicable to you as set out on the ["Pricing" page](https://wise.com/pricing) forms part of this Agreement which may be subject to change as set out in “**Our right to make changes**”. We may charge you a variable fee during periods of potential heightened volatility or unpredictability in the foreign exchange market, as determined by Wise. We will let you know if this fee is applicable when you set up your order. It is important that you read and agree to these fees before you use our Services. We may make changes to our fees as set out in “**Our right to make changes**”.
 
-**10.3 We can make deductions for amounts you owe us.** You agree that we are authorised to deduct our fees, any applicable Reversal amounts, or any amounts you owe us from your Wise Account, including a negative Main Account balance in any currency and funds held in a Jar or Group. If you don’t have sufficient funds in your Wise Account to cover these amounts, we may refuse to execute pending or future transactions or provide any Services to you and may deduct funds sent to us for Services in the future.
+**10.3 We can make deductions for amounts you owe us.** You agree that we are authorised to deduct our fees, any applicable Reversal amounts, or any amounts you owe us from your Wise Account, including a negative Main Account balance in any currency and funds held in a Jar or Group. If you do not have sufficient funds in your Wise Account to cover these amounts, we may refuse to execute pending or future transactions or provide any Services to you and may deduct funds sent to us for Services in the future.
 
 **10.4 Taxes.** You are responsible for any taxes which may be due by you resulting from your use of our Services, and it is your responsibility to collect, report and pay the correct tax to the appropriate tax authority.
 
@@ -284,10 +284,10 @@ If you attempt to do this, we may hold your money for a period of time that is r
 *   b) The funds held on your Wise Account do not expire.
 *   c) The funds held on your Wise Account will not earn any interest.
 *   d) You may hold your funds in any currencies that we support from time to time.
-*   e) You may withdraw funds from your Wise Account at any time subject to certain conditions, please see “Withdrawing funds from your Wise Account” in section 23 for more details.
+*   e) You may withdraw funds from your Wise Account at any time subject to certain conditions, please see “Withdrawing funds from your Wise Account” in Section 23 for more details.
 *   f) Certain limits may be placed on your Wise Account depending on your country of residence, verification status or other legal considerations. For more information about these limits, you can contact us.
 *   g) The funds held on your Wise Account belong to the individual which is registered as the Wise Account holder.
-*   h) You need to have sufficient funds on your Wise Account to enable us to execute your transactions. If you don’t have sufficient funds in your Wise Account, we may refuse to execute pending or future transactions. We cannot be responsible for the time it takes for the money to be sent to us by your or a third party’s bank or payment service provider.
+*   h) You need to have sufficient funds on your Wise Account to enable us to execute your transactions. If you do not have sufficient funds in your Wise Account, we may refuse to execute pending or future transactions. We cannot be responsible for the time it takes for the money to be sent to us by your or a third party’s bank or payment service provider.
 *   i) We may at our sole and absolute discretion reject a requested transaction, or refund a payment or other transaction, for any reason whatsoever, including without limitation, where the value of your Wise Account could directly or indirectly exceed any value permitted under the applicable laws and regulations or any other regulatory or risk limit prescribed for that Wise Account.
 
 **12.2** Your money in the Wise Account is issued in accordance with the Law of 11 March 2018 on the status and supervision of payment institutions and electronic money institutions, access to the business of payment service providers and to the activity of issuing electronic money.
@@ -302,7 +302,7 @@ As required by the Payment Services Law, we will make sure that your money is al
 
 **12.5 Funding your Money Transfer and Wise Account with Direct Debit.** If you choose to pay for a Money Transfer or to add funds to your Wise Account by using the Direct Debit feature (including BACs), you will need to provide your bank login details or bank account details to us, including your bank account number and routing number. When you choose to pay using Direct Debit and provide your details, you confirm that your details are correct, that you are authorised to access and transmit funds from your bank account, that your bank account is in good standing with the account-holding financial institution, and that you have the authority to initiate an electronic funds transfer in the amount at issue to or from your bank account.
 
-In the event that your Direct Debit payment results in a Reversal, Wise will try to take the payment from your bank account again. For example, if there isn’t enough money in your account when we try to take the payment, we may attempt to debit it again.
+In the event that your Direct Debit payment results in a Reversal, Wise will try to take the payment from your bank account again. For example, if there is not enough money in your account when we try to take the payment, we may attempt to debit it again.
 
 **12.6 Pay-in Methods.** You may be presented with one or more methods of adding funds to your Wise Account. For example, you may be able to use a bank transfer, authorise Wise to debit the money from your bank or payment account with a third party, or use a credit card or debit card (in this Agreement, we will call these methods “**Pay-in Methods**”). The number of Pay-in Methods made available to you will depend on a number of factors including where you live and your verification status with us. We cannot guarantee the availability of any particular Pay-in Method and we may change or stop offering a Pay-in Method at any time without notice to you.
 
@@ -315,7 +315,7 @@ In the event that your Direct Debit payment results in a Reversal, Wise will try
 
 You agree that you will not exercise your chargeback right for any other reason. If we need to investigate or take any actions in connection with a chargeback caused by or related to you, we may charge you for our costs in doing so and may deduct those costs from your Wise Account or close your Wise Account or limit your access to our Services.
 
-**12.9 When we will credit your Wise Account.** We will credit your Wise Account once we have received your funds. For some Pay-in Methods such as a credit or debit card, we will credit the funds as soon as possible subject to our right of Reversal. This means if we credit your Wise Account for the full amount you intended to add but this amount does not reach us within a reasonable time, and you use that credited amount, for instance to send money or make a purchase, we may deduct that amount from your Wise Account. This could make your Wise Account have a negative balance (see “What happens if you owe us money” in section 29.9).
+**12.9 When we will credit your Wise Account.** We will credit your Wise Account once we have received your funds. For some Pay-in Methods such as a credit or debit card, we will credit the funds as soon as possible subject to our right of Reversal. This means if we credit your Wise Account for the full amount you intended to add but this amount does not reach us within a reasonable time, and you use that credited amount, for instance to send money or make a purchase, we may deduct that amount from your Wise Account. This could make your Wise Account have a negative balance (see “What happens if you owe us money” in Section 29.9).
 
 **12.10 Adding money with your debit or credit card.** If you choose to add money using your debit or credit card, provided we offer this method, you will need to provide your card details to us, including your card number and cardholder name. When you choose to add money via debit or credit card, you confirm that your card details are correct, that you are authorised to access and transmit funds from your card account, that your card account is in good standing with the account-holding financial institution, and that you have the authority to initiate a debit or credit card payment in the amount at issue to or from your card account. You authorise us to initiate credits and debits to your bank account through card payment networks in order to process your transaction, including any applicable fees and charges, and this authorisation shall remain in effect so long as you are able to use our Services, unless cancelled in accordance with this Agreement.
 
@@ -367,11 +367,11 @@ Money added to your Wise Account by Auto Top-Up may be subject to Reversal or ch
 14\. Maintaining your Wise Account
 ----------------------------------
 
-**14.1 Transaction history is displayed on your Wise Account.** All of your transactions (including your current balance, funds you have added, received, sent and/or withdrawn), including related fees and exchange rates, if applicable, are recorded in the statement section of your Wise Account.
+**14.1 Transaction history is displayed on your Wise Account.** All of your transactions (including your current balance, funds you have added, received, sent and/or withdrawn), including related fees and exchange rates, if applicable, are recorded in the statement Section of your Wise Account.
 
 **14.2 Statements.** You have the right to request a physical account statement showing your Wise Account activity. You may view your Wise Account statement by logging into your Wise Account. Please note that it may be possible to view your Wise Account in a way that some of your transactions are hidden. This is to allow you to isolate transactions from particular recipients to determine your spending with those recipients. Be sure to readjust your viewing preferences if you have used this feature to default to see all transactions.
 
-**14.3 Check your Wise Account regularly.** You must check your Wise Account regularly and carefully and contact us immediately (upon the value date of the debit or credit) if you don’t recognise a transaction or think we have made a payment incorrectly. You must tell us about any unauthorised or incorrectly executed transactions immediately.
+**14.3 Check your Wise Account regularly.** You must check your Wise Account regularly and carefully and contact us immediately (upon the value date of the debit or credit) if you do not recognise a transaction or think we have made a payment incorrectly. You must tell us about any unauthorised or incorrectly executed transactions immediately.
 
 **14.4 Auto Conversion.** For certain currencies, you may be able to set one or more conversion orders to be automatically executed once the exchange rate you pick is offered by our Services (an “**auto conversion order**”). There may be limits to the number of auto conversion orders you are able to set up, as well as the amounts of money you can schedule to convert. Wise does not guarantee that it will be able to execute your auto conversion order in all circumstances.
 
@@ -388,11 +388,11 @@ Accordingly, you should not use our Services, including the Wise Account or the 
 
 **15.1** Within your Wise Account, there are several ways to hold and organise your money. These are the Main Account, Jars and Groups.
 
-**15.2 What is a Main Account?** The Main Account is part of the Wise Account. It is where you can add and hold your main currencies that you use most often. All Wise Account customers will have a Main Account by default. It’s also where your physical card will spend from, if you have one.
+**15.2 What is a Main Account?** The Main Account is part of the Wise Account. It is where you can add and hold your main currencies that you use most often. All Wise Account customers will have a Main Account by default. It is also where your physical card will spend from, if you have one.
 
 **15.3 What is a Jar?** A “**Jar**” is a sub account within the Wise Account that can be used to segregate a portion of your funds. You may use Jars to keep funds for a designated purpose in the future, such as paying invoices or to assist with your budgeting. You can only put funds into your Jar by moving money from your Main Account, or another Jar or Group within your Wise Account. You can use the funds directly from a Jar to send or transfer funds out of the Jar to external accounts, or move the money back into your Main Account, or another Jar or Group. You may also have a digital Card linked to a Jar. You should keep enough unrestricted money in your Wise Account to cover all anticipated fees. Wise is not responsible for fees resulting from unfunded transactions due to funds being in a Jar. If you close a Jar, any Card linked to that Jar will automatically be cancelled.
 
-**15.4 Jars are not savings accounts, do not have their own account numbers, and don’t earn interest.** Money held in your Jars does not earn any interest and is not insured by any deposit protection scheme, including the FSCS.
+**15.4 Jars are not savings accounts, do not have their own account numbers, and do not earn interest.** Money held in your Jars does not earn any interest and is not insured by any deposit protection scheme, including the FSCS.
 
 **15.5** “**Group Spending**” or “**Groups**” is a feature designed for Wise customers who wish to share and spend their finances with other Wise customers, such as friends and family.
 
@@ -494,7 +494,7 @@ We reserve the right, in our sole discretion, to limit your use of the Card. We 
 
 **19.1 Your Card has an expiry date.** You can only use your Card up until the expiry date which will be shown on the back of your Card and/or in the App.
 
-**19.2 We’ll aim to notify you 2 months before your current Card will expire.** You then may order a new Card by following the instructions on our Website or App. A replacement Card fee may apply (see [here](https://wise.com/multi-currency-account/pricing)).
+**19.2 We will aim to notify you 2 months before your current Card will expire.** You then may order a new Card by following the instructions on our Website or App. A replacement Card fee may apply (see [here](https://wise.com/multi-currency-account/pricing)).
 
 **19.3** If you do not want your Card to be renewed, you can simply let it expire without ordering a replacement. Your Card will be deactivated and you will not be able to use it after its expiry. You should destroy your expired Card.
 
@@ -749,7 +749,7 @@ The User will not be liable for any loss attributable to transactions carried ou
 30\. Our right to make changes
 ------------------------------
 
-**30.1** We may change this Agreement by giving you at least two (2) months’ prior written notice. This notice will be provided by email and eventually also by displaying a notice in the App or in our Webpage. If we do this, you can terminate this Agreement immediately and without cost by closing your Wise Account or profile and ceasing use of our Services during the notice period (see section 7). If we do not hear from you during the notice period, you will be considered as having accepted the proposed changes and they will apply to you from the effective date specified on the notice.
+**30.1** We may change this Agreement by giving you at least two (2) months’ prior written notice. This notice will be provided by email and eventually also by displaying a notice in the App or in our Webpage. If we do this, you can terminate this Agreement immediately and without cost by closing your Wise Account or profile and ceasing use of our Services during the notice period (see Section 7). If we do not hear from you during the notice period, you will be considered as having accepted the proposed changes and they will apply to you from the effective date specified on the notice.
 
 Changes to this Agreement which are (1) more favourable to you; (2) required by law; or (3) relating to the addition of a new service or extra functionality to the existing Service; or (4) any other change which neither reduces your rights nor increase your responsibilities, will come into effect immediately. We may notify you of these changes but the changes will take effect at the time they are made. Changes to exchange rates shall come into effect immediately without notice and you shall not have the right to object to such a change.
 
@@ -763,14 +763,14 @@ Changes to this Agreement which are (1) more favourable to you; (2) required by 
 32\. Complaints
 ---------------
 
-**32.1** If you have any complaints about us or our Services, you may contact us following our [customer complaint procedure](https://wise.com/help/articles/2235393/how-do-i-make-a-complaint). Make sure to reach out to us first. If you’re not satisfied with our final response, you can escalate your complaint to the Ombudsfin, North Gate II, Boulevard du Roi Albert II, n°8, bte. 2, 1000 Brussels, Belgium, or at ombudsman@ombudsfin.be. You may also contact the Economic Inspectorate of the Federal Public Service Economy, by phone at +32 800 120 33 or e-mail: info.eco@economie.fgov.be.
+**32.1** If you have any complaints about us or our Services, you may contact us following our [customer complaint procedure](https://wise.com/help/articles/2235393/how-do-i-make-a-complaint). Make sure to reach out to us first. If you are not satisfied with our final response, you can escalate your complaint to the Ombudsfin, North Gate II, Boulevard du Roi Albert II, n°8, bte. 2, 1000 Brussels, Belgium, or at ombudsman@ombudsfin.be. You may also contact the Economic Inspectorate of the Federal Public Service Economy, by phone at +32 800 120 33 or e-mail: info.eco@economie.fgov.be.
 
 33\. Other important terms
 --------------------------
 
 **33.1 Third Party rights.** This Agreement is between you and us. Except as expressly provided in this agreement, no other person shall have any rights to enforce any of its terms. Neither of us will need to get the agreement of any other person in order to end or make any changes to this Agreement.
 
-**33.2 Assignment.** You may not transfer, assign, mortgage, charge, subcontract, declare a trust over or deal in any other manner with any or all of your rights and obligations under this Agreement (including the Wise Account) without our prior written consent. We reserve the right to transfer, assign or novate this Agreement (including the Wise Account) or any right or obligation under this Agreement at any time without your consent. This does not affect your rights to close your Wise Account under section 9.
+**33.2 Assignment.** You may not transfer, assign, mortgage, charge, subcontract, declare a trust over or deal in any other manner with any or all of your rights and obligations under this Agreement (including the Wise Account) without our prior written consent. We reserve the right to transfer, assign or novate this Agreement (including the Wise Account) or any right or obligation under this Agreement at any time without your consent. This does not affect your rights to close your Wise Account under Section 9.
 
 **33.3 Severability.** Each of the clauses of this Agreement operates separately. If any court or relevant authority decides that any of them are unlawful or unenforceable, the remaining clauses will remain in full force and effect.
 
