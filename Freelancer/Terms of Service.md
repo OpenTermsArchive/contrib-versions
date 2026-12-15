@@ -209,27 +209,32 @@ This is subject to the following conditions:
 4.  Referees must be referred using the specific promotional links on [https://www.freelancer.com/give](https://www.freelancer.com/give) or [https://www.freelancer.com/no-commission](https://www.freelancer.com/no-commission) or via links in email or other promotional correspondence specific to this promotion.
 5.  Users may be asked to provide verification of payment or other user information before receiving the credit.
 6.  Any site credit that has been given in relation to this promotion may expire at any time determined by the Company.
-7.  Referrers will receive credit when the relevant matching Referee user fully releases a minimum of $50 worth of milestone payments with respect to a new Project, or awards the prize with respect to a new Contest.
-8.  This site credit may only be used for the purpose of establishing a milestone payment, funding a prize for a new Contest, or payment of site Project or Contest fees.
-9.  Freelancer reserves the right to review classifications of Referees as new Buyers for the purpose of this promotion, to ensure fair use of this promotion. To be eligible for this promotion, Referees must not have had any active account on Freelancer from which a payment was made within the six (6) months immediately prior to creating the new account.
-10.  Freelancer may require that both parties fill in and complete their profiles and/or pass identity checks before payments are released.
-11.  This promotion may be withdrawn for a specific user or set of users, if significant reversals, fraud or chargebacks are observed, if Freelancer believes that there is a risk of funds being subject to reversal or chargeback, in cases of disputes between Referee and Referrer, or for any other reason.
-12.  For any specific Referrer user, Freelancer may choose to cap the maximum value of site credit accrued by an individual or collection of users.
-13.  Freelancer reserves the right to disallow use of this promotion in its sole and absolute discretion, with respect to fair use of this promotion, or to prevent any suspected fraud.
-14.  Freelancer reserves the right to require submission of further information from any party applying to make use of this promotion, for investigating fraud and for risk management and related purposes, in particular to request evidence of bona fide work being done in relation to any Project or Contest funded with the site credit.
-15.  Freelancer reserves the right to cancel or amend this promotion at any time.
-16.  Freelancer reserves the right to cancel the promotion in any region if it is deemed or becomes unlawful to offer the promotion to any resident of that region.
-17.  Freelancer reserves the right to cap the total site credit available under the program.
-18.  Any site credit may not be duplicated, sold, traded or transferred in any manner, including but not limited to being withdrawn for cash.
-19.  Freelancer reserves the right to reverse credit earned if it determines that the referrers or referees are not acting as users of the site in good faith.
-20.  Referrals should have unique payment sources in order to qualify the parent for the referral credit.
-21.  Bonus credit is only reserved for referring users who act at all times in good faith and who signed up to the site with actual intent of using the website for its intended purposes.
-22.  Freelancer reserves the right to remove credit or remove users from participating in the program if the company determines the users to be acting in bad faith and are abusing the program.
-23.  The decisions of management are final. No correspondence will be entered into.
-24.  Management, employees of Freelancer and its related companies are not eligible to participate in this program.
-25.  Any term or condition in these terms found to be void, unenforceable or illegal may be severed and the remaining terms and conditions will continue in full force and effect.
-26.  Freelancer reserves the right to set the bonus credits for each individual referrer and individual referral users and to release said bonus credit in any currency the company sees fit.
-27.  Freelancer is not liable for any loss or damage whatsoever which is suffered (including but not limited to, direct or consequential loss) or for any personal injury suffered or sustained in connection with entry into the competition or acceptance of the prize.
+7.  Referrers will receive credit when the relevant matching Referee user fully releases a minimum of $50 worth of milestone payments with respect to a new Project, or awards the prize with respect to a new Contest, and has made at least one qualifying deposit as described below.
+8.  A Referee's credit is released only after the Referee has made a qualifying deposit. A qualifying deposit is a completed deposit of at least US$20 (or the equivalent in another currency) into the Referee's Account. Payment method verification charges, and credit that Freelancer has given as a bonus, do not count as a deposit. A Referee who has already deposited and released a milestone payment or awarded a Contest prize may also receive the credit.
+9.  Users located in Nigeria, Romania, India, Bangladesh, Bulgaria, Vietnam, Italy, Hungary, Nepal, Dominican Republic, Portugal, Angola, Tunisia, Rwanda, Cameroon, Zimbabwe, Argentina, Colombia, Malaysia, Thailand, Ethiopia, Uzbekistan, Tanzania, Sri Lanka, Slovenia, Indonesia, Kenya, Philippines, Brazil, Mexico, Madagascar, Turkey and Morocco, and in countries that are subject to sanctions (currently Cuba, Iran, North Korea, Myanmar, Russia, Sudan, South Sudan and Syria), are not eligible to participate in the Referral Program as Referrers or Referees.
+10.  Freelancer pays credit for a limited number of Referees per Referrer in each calendar month, currently five (5). Referrals beyond that limit in a month do not receive credit.
+11.  Credit is not paid when the Referrer and the Referee have used the same device or the same internet connection (IP address), for example when they live in the same household or share a workplace.
+12.  This site credit may only be used for the purpose of establishing a milestone payment, funding a prize for a new Contest, or payment of site Project or Contest fees.
+13.  Freelancer reserves the right to review classifications of Referees as new Buyers for the purpose of this promotion, to ensure fair use of this promotion. To be eligible for this promotion, Referees must not have had any active account on Freelancer from which a payment was made within the six (6) months immediately prior to creating the new account.
+14.  Freelancer may require that both parties fill in and complete their profiles and/or pass identity checks before payments are released.
+15.  This promotion may be withdrawn for a specific user or set of users, if significant reversals, fraud or chargebacks are observed, if Freelancer believes that there is a risk of funds being subject to reversal or chargeback, in cases of disputes between Referee and Referrer, or for any other reason.
+16.  For any specific Referrer user, Freelancer may choose to cap the maximum value of site credit accrued by an individual or collection of users.
+17.  Freelancer reserves the right to disallow use of this promotion in its sole and absolute discretion, with respect to fair use of this promotion, or to prevent any suspected fraud.
+18.  Freelancer reserves the right to require submission of further information from any party applying to make use of this promotion, for investigating fraud and for risk management and related purposes, in particular to request evidence of bona fide work being done in relation to any Project or Contest funded with the site credit.
+19.  Freelancer reserves the right to cancel or amend this promotion at any time.
+20.  Freelancer reserves the right to cancel the promotion in any region if it is deemed or becomes unlawful to offer the promotion to any resident of that region.
+21.  Freelancer reserves the right to cap the total site credit available under the program.
+22.  Any site credit may not be duplicated, sold, traded or transferred in any manner, including but not limited to being withdrawn for cash.
+23.  Freelancer may withhold any credit, and may claw back credit that has already been paid, where it suspects fraud, abuse of the program or a breach of these terms.
+24.  Freelancer reserves the right to reverse credit earned if it determines that the referrers or referees are not acting as users of the site in good faith.
+25.  Referrals should have unique payment sources in order to qualify the parent for the referral credit.
+26.  Bonus credit is only reserved for referring users who act at all times in good faith and who signed up to the site with actual intent of using the website for its intended purposes.
+27.  Freelancer reserves the right to remove credit or remove users from participating in the program if the company determines the users to be acting in bad faith and are abusing the program.
+28.  The decisions of management are final. No correspondence will be entered into.
+29.  Management, employees of Freelancer and its related companies are not eligible to participate in this program.
+30.  Any term or condition in these terms found to be void, unenforceable or illegal may be severed and the remaining terms and conditions will continue in full force and effect.
+31.  Freelancer reserves the right to set the bonus credits for each individual referrer and individual referral users and to release said bonus credit in any currency the company sees fit.
+32.  Freelancer is not liable for any loss or damage whatsoever which is suffered (including but not limited to, direct or consequential loss) or for any personal injury suffered or sustained in connection with entry into the competition or acceptance of the prize.
 
 ### Credit Promotions
 
