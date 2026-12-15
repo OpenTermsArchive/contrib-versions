@@ -646,7 +646,7 @@ XANDRIE SA undertakes to respect the legislation regarding personal data of the 
 
 In accordance with the French Law on Information Technology and Freedom No. 78-17 of 6 January 1978, this website has been declared to the CNIL, under No. 1263952. 
 
-In this respect, the customer has the right of access, information, modification and removal in relation to personal data concerning him/her, by sending a single e-mail or postal mail to QOBUZ. Any request must include the Customer’s surname, first name, e-mail address and identifier (user ID), must then be sent by e-mail to [support@qobuz.com](about:blank), or by post to: XANDRIE SA legal department, 45 rue de Delizy, 93692 Pantin CEDEX. 
+In this respect, the customer has the right of access, information, modification and removal in relation to personal data concerning him/her, by sending a single e-mail or postal mail to QOBUZ. Any request must include the Customer’s surname, first name, e-mail address and identifier (user ID), must then be sent by e-mail to [support@qobuz.com](about:blank), or by post to: XANDRIE SA legal department, 45 rue Delizy, 93692 Pantin CEDEX. 
 
 The Customer also notes that, in the interest of supporting the commercial relationship with the Customer, XANDRIE SA may choose to use “cookies” in accordance with Article 17 of these GCUS. However, the Customer always has the option to deactivate the “cookies” through the options of his/her Internet browser. In this regard, it is sufficient for him/her to consult the help section of the relevant browser.  
 The “Protection of personal data” section of the Website indicates the data processed, the reason for and duration of the processing, the security measures implemented and the rights that the Customer has over personal data. 
