@@ -34,4 +34,4 @@ We may collect information such as how the Service is used, and how and what tag
 
 Last updated: July 24, 2018
 
-[Prior Updates](https://kstatic.googleusercontent.com/files/63551ffc8bccbfacfddca60de69de6602077ca4590967942f325101d98fffb6ac192f7f0c33bbe74f2977da3629f1ea468d93fcabc620684f8451af9dc7acd2d)
+[Prior Updates](https://www.gstatic.com/marketing-cms/assets/files/marketingplatform/aee155564a0c/gtm_use_policy_prior_versions_page.pdf)
