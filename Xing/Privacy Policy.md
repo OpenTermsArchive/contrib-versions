@@ -4,18 +4,18 @@ Privacy Policy (printable version)
 General information
 -------------------
 
-*   Last updated: 01 October 2026
-*   Here we inform you about data processing in connection with the entire service XING and its applications (XING, onlyfy, etc.).
+*   Last updated: 01 December 2026
+*   Here we inform you about data processing in connection with the entire XING service and its applications.
 *   XING SE & Co. KG is the body responsible for the processing of personal data.
 *   Our Data Protection Officer is Christian Schmidt.
 
 #### XING is a comprehensive service with various applications
 
-[XING](https://privacy.xing.com/en/privacy-policy/glossary/xing) is a service intended through a variety of different applications to improve and simplify users' professional lives. The combination of these applications gives users the best possible user experience and the widest range of functionality. With the boundaries between our professional and private lives becoming ever more intertwined, and correlations occurring between the two, [XING](https://privacy.xing.com/en/privacy-policy/glossary/xing) is focused not only on a professional context but also includes applications in a private context. [XING](https://privacy.xing.com/en/privacy-policy/glossary/xing) is particularly interested in opening up new capabilities for users (primarily in a professional context, but also in their private lives), making it easier for them to form horizontal networks, democratising information, fostering the exchange of information, and supporting lifelong learning. In order to fulfil these aims, [XING](https://privacy.xing.com/en/privacy-policy/glossary/xing) makes offers, recommendations and services available to its users, often on the basis of data it has collected, and encourages interaction – both within and beyond a user’s network. The applications that make up the service [XING](https://privacy.xing.com/de/datenschutzerklaerung/glossar/xing) include, in particular, the [jobs network](https://privacy.xing.com/en/privacy-policy/glossary/social-network) where users can acquire a membership, and a talent acquisition platform. Some of the [XING](https://privacy.xing.com/de/datenschutzerklaerung/glossar/xing) applications may appear online under another brand name or in the form of other [XING Websites](https://privacy.xing.com/en/privacy-policy/glossary/xing-websites) (e.g. onlyfy).  
+[XING](https://privacy.xing.com/en/privacy-policy/glossary/xing) is a service intended through a variety of different applications to improve and simplify users' professional lives. The combination of these applications gives users the best possible user experience and the widest range of functionality. With the boundaries between our professional and private lives becoming ever more intertwined, and correlations occurring between the two, [XING](https://privacy.xing.com/en/privacy-policy/glossary/xing) is focused not only on a professional context but also includes applications in a private context. [XING](https://privacy.xing.com/en/privacy-policy/glossary/xing) is particularly interested in opening up new capabilities for users (primarily in a professional context, but also in their private lives), making it easier for them to form horizontal networks, democratising information, fostering the exchange of information, and supporting lifelong learning. In order to fulfil these aims, [XING](https://privacy.xing.com/en/privacy-policy/glossary/xing) makes offers, recommendations and services available to its users, often on the basis of data it has collected, and encourages interaction – both within and beyond a user’s network. The applications that make up the service [XING](https://privacy.xing.com/de/datenschutzerklaerung/glossar/xing) include, in particular, the [jobs network](https://privacy.xing.com/en/privacy-policy/glossary/social-network) where users can acquire a membership, and applications for companies, recruitment service providers and recruiters. Some of the [XING](https://privacy.xing.com/de/datenschutzerklaerung/glossar/xing) applications may appear online under another brand name or in the form of other [XING Websites](https://privacy.xing.com/en/privacy-policy/glossary/xing-websites).  
   
-Essentially, [XING](https://privacy.xing.com/de/datenschutzerklaerung/glossar/xing) is a jobs network where professionals from all industries and career levels can find jobs and get found by employers and recruiters. [XING](https://privacy.xing.com/de/datenschutzerklaerung/glossar/xing) helps its users navigate the many opportunities to find the job that truly suits them and their individual needs. [XING](https://privacy.xing.com/de/datenschutzerklaerung/glossar/xing) is about more than just CVs, it’s about finding the perfect match between talent and the right employer. [XING](https://privacy.xing.com/de/datenschutzerklaerung/glossar/xing) shows users the career opportunities available to them and empowers them to make informed decisions about their professional job journey.  
+Essentially, [XING](https://privacy.xing.com/de/datenschutzerklaerung/glossar/xing) is a jobs network where professionals from all industries and career levels can find jobs and get found by employers and recruiters. [XING](https://privacy.xing.com/de/datenschutzerklaerung/glossar/xing) helps users choose from the many opportunities available the job that truly suits them and their individual needs. [XING](https://privacy.xing.com/de/datenschutzerklaerung/glossar/xing) is not just about CVs, but about finding the “perfect match” between talent and the right employer. [XING](https://privacy.xing.com/de/datenschutzerklaerung/glossar/xing) shows users the opportunities their professional lives hold and enables them to make informed decisions about their careers.  
   
-XING’s applications also include recruiting solutions that employers and recruiters can use to identify and attract suitable talent for their organisations. [XING](https://privacy.xing.com/de/datenschutzerklaerung/glossar/xing) offers a wide range of solutions, ranging from job postings to active sourcing tools and candidate management systems. [XING](https://privacy.xing.com/de/datenschutzerklaerung/glossar/xing) users, also in the context of this Privacy Policy, are both private individuals (talent) and business users (employers, recruiters). XING’s recruiting solutions are an extension of the [jobs network](https://privacy.xing.com/de/datenschutzerklaerung/glossar/soziales-netzwerk) (making business users members of the [jobs network](https://privacy.xing.com/de/datenschutzerklaerung/glossar/soziales-netzwerk)) or are directly linked to it.  
+XING’s applications also include recruiting solutions that employers and recruiters can use to identify and attract suitable talent for their organisations. [XING](https://privacy.xing.com/de/datenschutzerklaerung/glossar/xing) offers a wide range of solutions, ranging from job postings to active sourcing tools. [XING](https://privacy.xing.com/de/datenschutzerklaerung/glossar/xing) users, also in the context of this Privacy Policy, are both private individuals (talent) and business users (employers, recruiters). XING’s recruiting solutions are an extension of the [jobs network](https://privacy.xing.com/de/datenschutzerklaerung/glossar/soziales-netzwerk) (making business users members of the [jobs network](https://privacy.xing.com/de/datenschutzerklaerung/glossar/soziales-netzwerk)) or are directly linked to it.  
   
 We provide this Privacy Policy to inform you about data processing in connection with the entire service [XING](https://privacy.xing.com/de/datenschutzerklaerung/glossar/xing) (including all applications). We also provide additional information about data processing for the following applications, which you can access on the respective websites of the applications:
 
@@ -349,27 +349,21 @@ We only save copies of identification documents you provide us with for verifica
 
 The legal basis for this processing of [personal data](https://privacy.xing.com/en/privacy-policy/glossary/personal-data) are Article 6 (1) a) (separate consent) of the [EU General Data Protection Regulation (GDPR)](https://privacy.xing.com/en/privacy-policy/glossary/eu-gdpr), Article 6 (1) b) (processing necessary for the performance of a contract) of the [EU General Data Protection Regulation (GDPR)](https://privacy.xing.com/en/privacy-policy/glossary/eu-gdpr), Article 6 (1) f) (processing based on the weighing of interests) of the [EU General Data Protection Regulation (GDPR)](https://privacy.xing.com/en/privacy-policy/glossary/eu-gdpr), and Article 6 (1) c) (processing necessary for compliance with a legal obligation) of the [EU General Data Protection Regulation (GDPR)](https://privacy.xing.com/en/privacy-policy/glossary/eu-gdpr).
 
-#### Applications via XING/onlyfy, "Leverage your application" feature
+#### Applications via XING
 
-You can often apply for jobs directly via XING and onlyfy by entering your contact details and uploading your documents to an application form. We then send your application to the company that posted the job ad.  
-  
-The "Leverage your application" feature also lets you use the data from your application, irrespective of whether or not you are a member of the [jobs network](https://privacy.xing.com/en/privacy-policy/glossary/social-network). If you grant the necessary permission by opting to use this feature, we will save your data from your application and use it to offer you a wide range of professional opportunities and share your data with recruiters. The "Leverage your application" feature also allows us to send you regular job suggestions, while other recruiters/companies can view your CV and contact you about matching vacancies. You also have the option to use your job application data to apply for other jobs. We aim to provide you with the best-possible support for your professional life, which is why we also use the e-mail address you provide to send you information about our other products and services. The "Leverage your application" does not automatically create a visible profile for you on the jobs network.
+We offer you the option of applying for job ads via XING. You can enter your contact details and add application documents to the application form we provide. We then make them available to the company that posted the job ad.
 
 #### Visibility
 
-Other than the companies you applied to, only you can see which vacancies you applied for. Other people are unable to see this information on XING. Only the company you apply to via XING can access the data and documents you provide in your application.  
-  
-If you give your consent to use the "Leverage your application" feature, you allow us to make your application details and documents available to other companies we think may have a matching vacancy for you. The "Leverage your application" does not automatically create a visible profile for you on the [jobs network](https://privacy.xing.com/en/privacy-policy/glossary/social-network).
+Only you and the company you applied to can see which jobs you applied for. Other people cannot see this information on XING. We make the data and application documents you provide via XING available only to the company you applied to.
 
 #### Retention period
 
-We will delete the data and documents you provide in your application via XING after a period of 6 months. Some job application processes can take several months to complete, which is why we want to make sure that companies you apply to via XING have long enough access to your application data and documents.  
-  
-By opting to use the "Leverage your application" feature, we will save your data until you withdraw your consent.
+We delete the data and application documents you provide via XING after six months. Application processes can take several months. We want to ensure that the company you applied to can access your application data during this period.
 
 #### Legal basis
 
-The legal basis for this processing of [personal data](https://privacy.xing.com/en/privacy-policy/glossary/personal-data) is Article 6 (1) b) of the [EU General Data Protection Regulation (GDPR)](https://privacy.xing.com/en/privacy-policy/glossary/eu-gdpr) and Article 6 (1) a) of the [General Data Protection Regulation (GDPR)](https://privacy.xing.com/en/privacy-policy/glossary/eu-gdpr) ("Leverage your application" feature"). You can withdraw your consent to the "Leverage your application" feature at any time by e-mailing datenschutz@new-work.se or via the link provided in notification e-mails.
+The legal basis for processing this personal data is Article 6 (1) (b) GDPR
 
 ### 3\. Information automatically collected through your use of XING
 
@@ -421,12 +415,9 @@ We use the tracking tool Adobe Digital Analytics. Whenever you are logged in as 
 You can opt out of tracking by Adobe Digital Analytics at any time, simply by clicking on the following link and opting to exclude yourself from visitor session aggregation and analysis:  
   
 xing.com: [https://stan.xing.com/adobe.html](https://stan.xing.com/adobe.html)  
-1\. onlyfy.io: [https://stan.onlyfy.io/adobe.html](https://stan.onlyfy.io/adobe.html)  
-2\. onlyfy.jobs: [https://stan.onlyfy.jobs/adobe.html](https://stan.onlyfy.jobs/adobe.html)  
 anschreiben.com: [https://stan.anschreiben.com/adobe.html](https://stan.anschreiben.com/adobe.html)  
 bewerbung.com: [https://stan.bewerbung.com/adobe.html](https://stan.bewerbung.com/adobe.html)  
 lebenslauf.com: [https://stan.lebenslauf.com/adobe.html](https://stan.lebenslauf.com/adobe.html)  
-new-work.se: [https://stan.new-work.se/adobe.html](https://stan.new-work.se/adobe.html)  
   
 Please note that this opt-out option installs a [cookie](https://privacy.xing.com/en/privacy-policy/glossary/cookies) on the end device you’re using when you click on the link. You therefore might not be excluded from tracking if you then delete the [cookie](https://privacy.xing.com/en/privacy-policy/glossary/cookies) in question. When using mobile apps, you need to opt out in the respective app settings.
 
@@ -449,7 +440,7 @@ In addition, an advertising partner can also send us their randomly generated us
 When remarketing on third-party-provider platforms such as Google, we also create custom audiences on these third-party platforms (e.g. Google Customer Match or Facebook Custom Audiences). These custom audience features (e.g. from Meta Platforms Ireland Limited, Facebook) are designed to serve users with targeted advertising based on their interests when visiting the respective third-party platform (e.g. Facebook or some other Meta platform). In addition to cookies and technical IDs, we use hashed information such as your e-mail address or phone number along with the aforementioned encoded user attributes and other technical IDs to create custom audiences. Custom audience data is only supplied to respective third-party providers such as Meta in highly hashed form. To recognise repeat visitors to their platform, third-party providers apply the same method to hash their users' e-mail addresses and phone numbers. Better user identification means better use of targeting technologies and matching job offers for you in ads.  
 Third-party providers are solely responsible for operating their IT systems in line with applicable data-protection practices and law. Third-party providers are responsible for deciding how long data is stored for. If we use third-party providers, data may be processed outside of the EU in so-called third countries where the level of data protection applied may not match EU standards. This means there is a risk that authorities in third countries may be able to access third-party provider data, possibly without any means of redress, for monitoring or surveillance purposes. To ensure an appropriate level of protection, we use the EU Standard Contract Clauses (SCCs) on a regular basis.  
   
-Tracking and processing of your data as described here are based on your consent, see Section 25 (1) of the New German Telecommunications and Telemedia Data Protection Act (TTDSG) and Article 6 (1) a) of the EU General Data Protection Regulation (GDPR). Along with our protective measures, data processing in third countries is based on your consent, see Article 49 (1) of the EU General Data Protection Regulation (GDPR). You can withdraw your consent at any time.
+Tracking and processing of your data as described here are based on your consent, see Section 25 (1) of the Telecommunications Digital Services Data Protection Act (TDDDG) and Article 6 (1) a) of the EU General Data Protection Regulation (GDPR). Along with our protective measures, data processing in third countries is based on your consent, see Article 49 (1) of the EU General Data Protection Regulation (GDPR). You can withdraw your consent at any time.
 
 #### Third-party providers we use and opting out of tracking for the measurement and optimisation of advertising in our applications
 
@@ -464,7 +455,6 @@ When using mobile apps, you need to opt out in the respective app settings.
 Your changes only apply in the browser you’re currently using.
 
 *   Tracking on XING [Adapt Opt-In](https://www.xing.com/?showUserConsentBanner=1)
-*   Tracking on New Work [Adapt Opt-In](https://www.new-work.se/?showUserConsentBanner=1)
 *   Tracking on Bewerbung.com [Adapt Opt-In](https://www.bewerbung.com/?showUserConsentBanner=1)
 *   Tracking on Lebenslauf.com [Adapt Opt-In](https://www.lebenslauf.com/?showUserConsentBanner=1)
 *   Tracking on Anschreiben.com [Adapt Opt-In](https://www.anschreiben.com/?showUserConsentBanner=1)
@@ -627,7 +617,7 @@ In cases where we work together with external service providers for our data pro
 
 #### Other users
 
-Other users means any users of the comprehensive XING service and all its applications (XING, onlyfy, etc.). Other users can also include companies and their authorised users that use an application which is part of the XING service (business user). Information about what is visible to other users can be found under [“Information you provide to us”](https://privacy.xing.com/en/privacy-policy/information-we-automatically-receive-through-your-use-of-xing/provision-of-our-service/examples) under [“Information we receive about you from other sources,”](https://privacy.xing.com/en/privacy-policy/information-we-receive-about-you-from-other-sources) and in the examples of how we use your usage data to fulfil our contractual obligations to you or to provide the service you are using.
+Other users means any users of the comprehensive XING service and all its applications. Other users can also include companies and their authorised users that use an application which is part of the XING service (business user). Information about what is visible to other users can be found under [“Information you provide to us”](https://privacy.xing.com/en/privacy-policy/information-we-automatically-receive-through-your-use-of-xing/provision-of-our-service/examples) under [“Information we receive about you from other sources,”](https://privacy.xing.com/en/privacy-policy/information-we-receive-about-you-from-other-sources) and in the examples of how we use your usage data to fulfil our contractual obligations to you or to provide the service you are using.
 
 #### Non-users
 
@@ -693,9 +683,9 @@ Providers of tools for website use analysis
 
 Cooperation partners
 
-#### Companies you apply to via XING/onlyfy, "Leverage your application" feature
+#### Companies you apply to via XING
 
-XING and onlyfy offer multiple ways for you to apply for jobs directly by entering your contact details and uploading your documents to an application form. We then send your application to the company that posted the job ad. If you're logged in to XING, we'll also send your XING profile as a link and PDF overview. Companies you apply to via XING receive your application via the e-mail address used in the job ad or via the company's applicant tracking system. If you give your consent to use the "Leverage your application" feature, you allow us to make your application details and documents available to other companies we think may have a matching vacancy for you.
+We offer you the option of applying directly via XING for job ads posted by companies. We send the data and application documents you provide to the company that posted the job ad. If you are logged in to XING, we also send a link to your XING profile and a PDF overview of it. The company receives your application at the email address listed in the job ad or through a direct connection to its applicant tracking system.
 
 #### Google
 
@@ -742,7 +732,7 @@ Use the following e-mail address to request the data we saved about you in XING 
 
 #### Applications via XING
 
-Use the following e-mail address to request the data we saved about your applications via XING: [xing-exchange@xing.com](mailto:xing-exchange@xing.com)
+Use the following e-mail address to request the data we saved about your applications via XING: [applications@xing.com](mailto:applications@xing.com)
 
 You also have a right to access the following information:
 
@@ -785,7 +775,7 @@ If you feel that the processing of your [personal data](https://privacy.xing.com
 Terms used in our Privacy Policy
 --------------------------------
 
-**XING:** The service XING and the applications belonging to the service XING (XING, onlyfy, etc.).  
+**XING:** The service XING and the applications belonging to the service XING.  
   
 **XING Websites:** All websites, subdomains, aliases, mobile applications, background applications, web services and embedding in third-party websites where the service XING is available.  
   
