@@ -8,7 +8,7 @@ This accessibility statement applies to the Oura online store and was published 
 
 This online store allows consumers to browse and purchase Oura rings, accessories, and Oura Membership plans online. The service is intended for private customers and supports the main steps of the purchase journey, including exploring products, selecting a ring and size, adding items to the cart, completing checkout, and managing membership-related purchases and account actions.
 
-We strive to ensure that our services are accessible in accordance with the Act on the Provision of Digital Services (306/2019) and the EU Web Accessibility Directive. This accessibility statement outlines the known issues in the accessibility of the service and provides instructions on how to send us feedback or improvement suggestions regarding accessibility.
+We strive to ensure that our services are accessible in accordance with the Act on the Provision of Digital Services (306/2019) and the European Accessibility Act. This accessibility statement outlines the known issues in the accessibility of the service and provides instructions on how to send us feedback or improvement suggestions regarding accessibility.
 
 Accessibility status of the digital service
 -------------------------------------------
@@ -58,9 +58,9 @@ The following content and functions do not yet meet the requirements of WCAG lev
 Did you notice an accessibility issue in our digital service?
 -------------------------------------------------------------
 
-You can provide us with accessibility feedback via our [feedback channel](https://support.ouraring.com/hc/). Please describe the issue as clearly as possible.
+You can provide us with accessibility feedback via our [feedback channel opens in new tab](https://support.ouraring.com/hc/). Please describe the issue as clearly as possible.
 
-If you encounter any accessibility issues on the website, we recommend that you first provide feedback to us as the administrators of the service. We will respond within 14 days. If you are not satisfied with the response you receive, or do not receive a response within two weeks, [you can escalate the issue to the Traficom](https://www.saavutettavuusvaatimukset.fi/en/user-rights/submit-complaint-web-accessibility-or-request-clarification).
+If you encounter any accessibility issues on the website, we recommend that you first provide feedback to us as the administrators of the service. We will respond within 14 days. If you are not satisfied with the response you receive, or do not receive a response within two weeks, [you can escalate the issue to the Traficom opens in new tab](https://www.saavutettavuusvaatimukset.fi/en/user-rights/submit-complaint-web-accessibility-or-request-clarification).
 
 ### Contact information for the supervisory authority
 
@@ -68,7 +68,7 @@ Finnish Transport and Communications Agency Traficom
 
 Digital Accessibility Supervision Unit
 
-[www.webaccessibility.fi](https://www.webaccessibility.fi/)
+[www.webaccessibility.fi opens in new tab](https://www.webaccessibility.fi/)
 
 [saavutettavuus@traficom.fi](mailto:saavutettavuus@traficom.fi)
 
