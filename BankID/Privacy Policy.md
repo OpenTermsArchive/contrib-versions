@@ -1,18 +1,22 @@
 Privacy policy, BankID service
 ==============================
 
-Version 1.7, 09-08-2025
+Version 1.7, 15-12-2026
 
 [Easy-to-read version](https://www.bankid.com/en/legal/privacy-policy-bankid/easy-to-read-privacy-policy)
 
 General
 -------
 
-BankID is an e-identification and signature service (“BankID”) issued by one of the banks involved in the BankID partnership and it is, as a general rule, the bank (the “Bank”) that issued your BankID that, alone or jointly with the other banks in the BankID partnership, is the data controller for your personal data. Finansiell ID-Teknik BID AB ("we" or "our") is a personal data processor to the Bank regarding the processing of your personal data within the framework of BankID. We also provide other services within the framework of the BankID partnership, such as digital ID card. We exclusively process your personal data on behalf of the Bank and in accordance with the Bank's instructions, with the exception of the processing we carry out as a data controller which is further described below in the section "Our processing as a data controller".
+BankID is an e-identification and signature service (“BankID”) issued by one of the banks involved in the BankID partnership and it is, as a general rule, the bank (the “Bank”) that issued your BankID that, alone or jointly with the other banks in the BankID partnership, is the data controller for your personal data. Finansiell ID-Teknik BID AB ("we" or "our") is a personal data processor to the Bank regarding the processing of your personal data within the framework of BankID. 
+
+We also provide other services that use the BankID app without using your BankID or BankID certificate, including identity verification by means of document checks and biometric verification (the “IDV Service”). Where you use the IDV Service with an organization that uses the service to verify your identity (the “IDV Provider”), the IDV Provider acts as controller in respect of the processing of personal data carried out in connection with its use of the IDV Service. In such cases, we process your personal data as a processor on behalf of the IDV Provider. 
+
+For both BankID and the IDV Service, we also process certain personal data for our own purposes in our capacity as controller. This processing is described below in the section “Our processing as a controller”.  
 
 We protect your privacy and strive to always protect your personal data in the best possible way. This privacy policy (the "Privacy Policy") describes what kind of information about you is processed, how we receive it, how it is used, how it is shared and what measures have been taken to protect your personal data. We also describe your rights regarding your personal data.
 
-When you use BankID, a number of parties may be involved, such as the Bank or the party providing the e-service you choose to use your BankID with. We therefore recommend that you also read other parties' privacy policies that you may be affected by when you use BankID, such as the Bank and the party providing the e-service, for example, companies, banks, authorities or other organisations with which you choose to use your BankID.
+When you use BankID or the IDV Service, a number of different parties may be involved, such as the Bank, the ID&V Provider or the organisation providing the e-service with which you choose to use your BankID. We therefore recommend that you also read the privacy notices of the other parties that apply when you use the respective services.  
 
 For information about how we process personal data as a data controller for our other operations, see our [privacy policy for our organization](https://www.bankid.com/en/legal/privacy-policy-finansiell-id-teknik).
 
@@ -37,6 +41,8 @@ How your personal data is gathered
 ----------------------------------
 
 The Bank carries out a thorough physical identification of you and records your data when you become a customer of the Bank and checks this information against the population register. On behalf of the Bank, we process personal data that you have provided to the Bank or that we collect when you use BankID. For example, when issuing your BankID, it is the Bank that transfers your personal data to us so that your BankID can be created.
+
+When you use the IDV Service, we collect certain personal data from the ID&V Provider in order to provide the IDV Service on its behalf. We may also collect personal data directly from you and from your device in connection with your use of the service. 
 
 We also receive updates from the Swedish National Personal Address Register (SPAR) with information about changes in the population register in order to be able to carry out the register maintenance described in the section "Our processing as data controller - Maintenance of the register”.
 
@@ -484,6 +490,152 @@ The processing is necessary to fulfil the agreement on the provision of the Bank
 Retention period
 
 The personal data is processed and saved only as long as the scan view is active. 
+
+**Troubleshooting of the IDV Service**
+
+If you use the IDV service, we process your personal data in order to troubleshoot the service. 
+
+Specification
+
+Purpose of the data processing
+
+Troubleshooting
+
+Categories of personal data
+
+Essential data 
+
+Device information 
+
+ID card data 
+
+Legal basis
+
+The processing is necessary for the purposes of our legitimate interest in troubleshooting the service.
+
+Retention period
+
+The personal data is processed for a maximum of 4 months.
+
+**Blocklist for the IDV Service**
+
+If you use the IDV service, we process your personal data in order to establish and provide a shared blocklist for the purpose of preventing misuse of the service. 
+
+Specification
+
+Purpose of the data processing
+
+Establishing and providing the blocklist
+
+Categories of personal data
+
+Essential data 
+
+ID card data 
+
+Legal basis
+
+The processing is necessary for the purposes of our legitimate interest in preventing BankID from being used in another person’s name.
+
+Retention period
+
+The personal data is processed for a maximum of 331 days.
+
+**Development and improvement of our services**
+
+If you use the IDV service, we process your personal data in order to develop and improve our services. 
+
+Specification
+
+Purpose of the data processing
+
+Development and improvement of the services
+
+Categories of personal data
+
+Essential data 
+
+ID card data 
+
+Legal basis
+
+The processing is necessary for the purposes of our legitimate interest in developing and improving our services.
+
+Retention period
+
+The personal data is processed for a maximum of 4 months.
+
+**Manual image review and fraud prevention in the IDV Service**
+
+If you use the IDV service, we process your personal data for manual image review in order to detect and prevent fraud. 
+
+Specification
+
+Purpose of the data processing
+
+Manual image review and fraud prevention
+
+Categories of personal data
+
+ID card data 
+
+Facial recognition data 
+
+Legal basis
+
+The processing is necessary for the purposes of our legitimate interest in preventing BankID from being used in another person’s name.
+
+Retention period
+
+The personal data is processed for a maximum of 3 days.
+
+**Statistics and analysis of the IDV Service**
+
+If you use the IDV service, we process your personal data for statistical and analytical purposes. 
+
+Specification
+
+Purpose of the data processing
+
+Statistics and analysis
+
+Categories of personal data
+
+ID card data 
+
+Device information 
+
+Legal basis
+
+The processing is necessary for the purposes of our legitimate interest in compiling statistics and carrying out analyses relating to our service.
+
+Retention period
+
+The personal data is processed for a maximum of 4 months.
+
+**Invoicing**
+
+If you use the IDV service , we process your personal data in order to prepare invoicing data for our subcontractor. 
+
+Specification
+
+Purpose of the data processing
+
+ Invoicing
+
+Categories of personal data
+
+Essential data 
+
+ID card data 
+
+Legal basis
+
+The processing is necessary for the purposes of our legitimate interest in preparing reliable invoicing data for our subcontractor.
+
+Retention period
+
+The personal data is processed for a maximum of 15 months. 
 
 Recipients of personal data
 ---------------------------
