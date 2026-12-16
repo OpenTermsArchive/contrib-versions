@@ -3,9 +3,9 @@ Privacy notice
 
 ==================
 
-Here we have gathered information about how we process your personal data. This data protection information is effective from 2026-11-27.
+Here we have gathered information about how we process your personal data. This data protection information is effective from 2026-12-15.
 
-_Kivra is updating its data protection information, among other things, on the following points: Kivra retrieves information about you directly from the Swedish State Personal Address Register (SPAR)—for purposes including ensuring the accuracy of the data in your account and guaranteeing that items reach the correct recipient—as described in section 3.1.1. At the request of government authorities or other public-sector entities, Kivra may also relay information of public importance to users in a specific geographic area; see section 3.1.3. Data used by Kivra to analyze and develop the Service is stored in a pseudonymized format—with no direct link to you—until you terminate your use of the Service; see section 3.1.4. To identify security vulnerabilities within its systems, Kivra now utilizes a broader range of data than before; the service provider tasked with detecting such vulnerabilities may access this data from locations outside the EU/EEA, subject to safeguards in accordance with the European Commission’s Standard Contractual Clauses. Other changes serve to clarify how Kivra operates._
+_Kivra is updating the data protection information in section 3.1.6. The "Your Data Online" service within Kivra Extra now also covers search engines, which means that Kivra can identify links concerning you in search engines and, with your authorization, request their removal._
 
 **We protect your privacy**
 ---------------------------
