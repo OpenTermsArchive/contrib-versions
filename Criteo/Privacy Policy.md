@@ -7,7 +7,7 @@ Table of Contents
 *   [Disable Criteo services on Internet browsers](https://www.criteo.com/privacy/disable-criteo-services-on-internet-browsers/)
 *   [Disable Criteo services on mobile applications](https://www.criteo.com/privacy/disable-criteo-services-on-mobile-applications/)
 
-**Effective Date July 17, 2026**
+**Effective Date December 15, 2026**
 
 Table of Contents
 -----------------
@@ -46,7 +46,7 @@ This Notice only applies to data collected through Criteo’s ad technologies. I
 Who is the controller of your data?
 -----------------------------------
 
-Criteo, advertisers, and/or publishers act as joint data controllers (or “businesses”) for the processing activity consisting in storing or reading information (e.g., cookies, device identifiers) on your device when our technology is used on their properties. Criteo acts as a sole data controller (or “business”) for processing carried out for the purpose of performing its online advertising activities.
+Criteo Technology (“Criteo”), advertisers, and/or publishers act as joint data controllers (or “businesses”) for the processing activity consisting in storing or reading information (e.g., cookies, device identifiers) on your device when our technology is used on their properties. Criteo acts as a sole data controller (or “business”) for processing carried out for the purpose of performing its online advertising activities.
 
 Criteo also works with partners when providing its ads services. These partners act as data controllers (or “businesses”) in their own right and process personal data according to their own terms and under their own responsibility.
 
