@@ -1,6 +1,6 @@
-Last Updated Date: May 20, 2026
+Last Updated Date: December 14, 2026
 
-Academia, Inc. ("**Academia.edu**" or "**we**") offers a solution which enables its users, including graduate students and academics, to create academic profile pages, to accelerate research by creating and sharing research content, to connect with other users around the world including to those with the same or similar research interests and to use and leverage other features and functionality made available via Academia.edu, including, but not limited to, generating adaptations of Member Content in various media formats including by way of example, a podcast (collectively the "**Services**") through our website, accessible at academia.edu (the "**Site**"). Please read carefully the following terms and conditions ("**Terms**") and our Privacy Policy, which may be found at academia.edu/privacy and which is incorporated by reference into these Terms. These Terms govern your access to and use of the Site, Services and Collective Content (defined below), and constitute a binding legal agreement between you and Academia.edu.
+Academia, Inc. ("**Academia.edu**" or "**we**") offers a solution which is designed to enable its users, including graduate students and academics, to create academic profile pages, to accelerate research by creating and sharing research content, to connect with other users around the world including to those with the same or similar research interests and to use and leverage other features and functionality made available via Academia.edu, including, but not limited to, using the Library (as defined below) and generating adaptations of Member Content in various media formats including by way of example, a podcast through our website, accessible at academia.edu (the "**Site**"; and the foregoing features and services, the Library, and the Site collectively, the "**Services**"). Please read carefully the following terms and conditions ("**Terms**") and our Privacy Policy, which may be found at academia.edu/privacy and which is incorporated by reference into these Terms. These Terms govern your access to and use of the Services, the Collective Content and the Library Content (defined below), and constitute a binding legal agreement between you and Academia.edu.
 
   
 
@@ -10,15 +10,15 @@ Academia, Inc. ("**Academia.edu**" or "**we**") offers a solution which enables 
 
 **Key Content-related Terms**
 
-“**Content**” means text, graphics, images, music, software, audio, video, information or other works of authorship.
-
 “**Academia.edu Content**” means Content that Academia.edu makes available through the Site or Services, including any Content licensed from a third party, but excluding Member Content.
+
+“**Collective Content**” means, collectively, Academia.edu Content and Member Content.
+
+“**Content**” means text, graphics, images, music, software, audio, video, information or other works of authorship.
 
 “**Member**” means a person who completes Academia.edu’s account registration process, as described under the “Account Registration” section below.
 
-“**Member Content**” means Content that a Member posts, uploads, publishes, submits or transmits to be made available through the Site or Services.
-
-“**Collective Content**” means, collectively, Academia.edu Content and Member Content.
+“**Member Content**” means Content that a Member posts, uploads, publishes, submits or transmits to be made available through the Site or Services, but for clarity excludes Library Content.
 
 Certain areas of the Site (and your access to or use of certain Services or Collective Content) may have different terms and conditions posted or may require you to agree with and accept additional terms and conditions. If there is a conflict between these Terms and terms and conditions posted for a specific area of the Site, Services or Collective Content, the latter terms and conditions will take precedence with respect to your use of or access to that area of the Site, Services or Collective Content, as applicable.
 
@@ -108,6 +108,28 @@ You acknowledge and agree that you are solely responsible for all Member Content
 
   
 
+**Library**
+
+THIS SECTION APPLIES IF YOU USE THE LIBRARY FEATURE OF THE SERVICES.
+
+The Library is desktop software that lets you import, store, organize and search PDFs in your own personal library (the "**_Library_**"). The PDFs you add to your Library are referred to as "**_Library Content_**". Library Content is not Member Content, and the license you grant us for Member Content elsewhere in these Terms does not apply to your Library Content. If you separately publish or share a PDF through another part of the Services other than your Library, the Member Content terms apply to that separate publication or sharing.
+
+Subject to these Terms, we grant you a limited, non-exclusive, non-transferable license to download, install and use the Library for your own research, academic or internal professional purposes (including in the course of your employment or engagement, but excluding resale or making the Library or Library Content available to third parties). You may not sublicense your license to any third party.
+
+When you add Library Content to your Library, we store a private copy of that Library Content on our servers so that you can access your Library from your other devices. Those private copies are not published on the Site and are not visible to other users. You understand and agree that a paper which is in your Library may separately be available on the Site from another legitimate source, for example, because its author uploaded it, and that such separate availability would not constitute a breach of this provision. We extract text and other data from your Library Content only for the purpose of:
+
+*   indexing your Library so that you can search it;
+*   recognizing which published papers are in your Library, and improving that recognition for all users; and
+*   indexing those published papers and making them searchable for you and for other users of our search and AI research tools, including, without limitation, Co-Scientist.
+
+Your Library is private. Other users cannot view, access or download your Library Content, and we will not reveal which papers you have saved. Unpublished work in your Library is used only in your own searches. We will not use your Library Content to train any AI models.
+
+To enable the above, you grant us and our service providers a limited, non-exclusive, worldwide, royalty-free license to store, copy, index, analyze and otherwise process Library Content solely for the purposes expressly described in this "Library" Section. We do not claim any ownership rights in your Library Content and, as between you and Academia.edu, you retain all rights in and to it.
+
+You may only import a PDF into your Library if you own the copyright, have the copyright owner's permission, or have lawful access to it, for example under your institution's license agreement or an open access license.
+
+  
+
 **Content from Social Media and Networking Sites**
 
 As part of the functionality of the Site and Services, you may link your Account with online accounts you may have with third party service providers (each such account, a "**Third Party Account**") by either: (i) providing your Third Party Account login information to Academia.edu through the Site or Services; or (ii) allowing Academia.edu to access your Third Party Account, as is permitted under the applicable terms and conditions that govern your use of each Third Party Account. You represent that you are entitled to disclose your Third Party Account login information to Academia.edu and/or to grant Academia.edu access to your Third Party Account (including, but not limited to, for the purposes described herein), without breach by you of any of the terms and conditions that govern your use of the applicable Third Party Account and without obligating Academia.edu to pay any fees or making Academia.edu subject to any usage limitations imposed by such third party service providers.
@@ -126,7 +148,7 @@ We welcome and encourage you to provide feedback, comments and suggestions for i
 
 You agree not to do any of the following:
 
-*   Post, upload, publish, submit or transmit any Content or submit any input that: (i) infringes, misappropriates or violates a third party's patent, copyright, trademark, trade secret, moral rights or other intellectual property rights, or rights of publicity or privacy; (ii) violates, or encourages any conduct that would violate, any applicable law or regulation or would give rise to civil liability; (iii) is fraudulent, knowingly false, misleading or deceptive; (iv) is defamatory, obscene, pornographic, vulgar or offensive; (v) promotes discrimination, bigotry, racism, hatred, harassment or harm against any individual or group; (vi) is violent or threatening or promotes violence or actions that are threatening to any person or entity; or (vii) promotes illegal or harmful activities or substances;
+*   Post, upload, publish, submit or transmit any Content or Library Content or submit any input that: (i) infringes, misappropriates or violates a third party's patent, copyright, trademark, trade secret, moral rights or other intellectual property rights, or rights of publicity or privacy; (ii) violates, or encourages any conduct that would violate, any applicable law or regulation or would give rise to civil liability; (iii) is fraudulent, knowingly false, misleading or deceptive; (iv) is defamatory, obscene, pornographic, vulgar or offensive; (v) promotes discrimination, bigotry, racism, hatred, harassment or harm against any individual or group; (vi) is violent or threatening or promotes violence or actions that are threatening to any person or entity; or (vii) promotes illegal or harmful activities or substances;
 *   Use the Services or any Output in a manner that violates the usage policies of any third party services providers to Academia.edu's whose services are used by Academia.edu to facilitate AI functionality applicable providers;
 *   Utilize the Services (including any AI functionality), documentation, input or Output to train, improve or have trained or improved an AI model (e.g., engage in "model scraping");
 *   Utilize Outputs to create datasets for benchmarks for any commercial purpose;
@@ -137,14 +159,14 @@ You agree not to do any of the following:
 *   Avoid, bypass, remove, deactivate, impair, descramble or otherwise circumvent any technological measure implemented by Academia.edu or any of Academia.edu's providers or any other third party (including another user) to protect the Site, Services or Collective Content (including any AI systems);
 *   Scrape or copy profiles and information of others through any means (including crawlers, browser plugins and add-ons, and any other technology or manual work);
 *   Sell, sponsor, or otherwise monetize any feature of the Services, without Academia.edu's consent;
-*   Attempt to access or search the Site, Services or Collective Content or download Collective Content from the Site or Services through the use of any engine, software, tool, agent, device or mechanism (including spiders, robots, crawlers, data mining tools or the like) other than the software and/or search agents provided by Academia.edu or other generally available third party web browsers;
+*   Attempt to access or search the Site, Services, Collective Content, Library Content or download Library Content or Collective Content from the Site or Services through the use of any engine, software, tool, agent, device or mechanism (including spiders, robots, crawlers, data mining tools or the like) other than the software and/or search agents provided by Academia.edu or other generally available third party web browsers;
 *   Use bots or other automated methods to access the Services, add or download contacts or profile information;
 *   Send any unsolicited or unauthorized advertising, promotional materials, email, junk mail, spam, chain letters or other form of solicitation;
 *   Use any meta tags or other hidden text or metadata utilizing a Academia.edu trademark, logo URL or product name without Academia.edu's express written consent;
-*   Use the Site, Services or Collective Content for any commercial purpose or the benefit of any third party or in any manner not permitted by these Terms;
+*   Use the Site, Services, Collective Content or Library Content for any commercial purpose or the benefit of any third party (other than internal professional use of the Library as permitted in the "Library" Section) or in any manner not permitted by these Terms;
 *   Access the Services except through the interfaces expressly provided by Academia.edu;
-*   Forge any TCP/IP packet header or any part of the header information in any email or newsgroup posting, or in any way use the Site, Services or Collective Content to send altered, deceptive or false source-identifying information;
-*   Attempt to decipher, decompile, disassemble or reverse engineer, engage in any of the adversarial attacks set forth in the NIST AI 100-2 E 2023 publication available at [https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf), or otherwise attempt to derive or gain improper access to any of the software, components, models, algorithms or systems used to provide the Site, Services or Collective Content;
+*   Forge any TCP/IP packet header or any part of the header information in any email or newsgroup posting, or in any way use the Site, Services, Collective Content or Library Content to send altered, deceptive or false source-identifying information;
+*   Attempt to decipher, decompile, disassemble or reverse engineer, engage in any of the adversarial attacks set forth in the NIST AI 100-2 E 2023 publication available at [https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf), or otherwise attempt to derive or gain improper access to any of the software, components, models, algorithms or systems used to provide the Site, Services, Collective Content or Library Content;
 *   Interfere with, or attempt to interfere with, the access of any user, host or network, including, without limitation, sending a virus, overloading, flooding, spamming, or mail-bombing the Site or Services;
 *   Collect or store any personally identifiable information from the Site or Services from other users of the Site or Services without their express permission;
 *   Impersonate or misrepresent your affiliation with or endorsement by any person or entity, including Academia.edu;
@@ -153,7 +175,7 @@ You agree not to do any of the following:
 
   
 
-Academia.edu will have the right to investigate and prosecute violations of any of the above to the fullest extent of the law. Academia.edu may involve and cooperate with law enforcement authorities in prosecuting users who violate these Terms. You acknowledge that Academia.edu has no obligation to monitor your access to or use of the Site, Services or Collective Content or to review or edit any Collective Content, but has the right to do so for the purpose of operating the Site and Services, to ensure your compliance with these Terms, or to comply with applicable law or the order or requirement of a court, administrative agency or other governmental body. Academia.edu reserves the right, at any time and without prior notice, to remove or disable access to any Content, including, but not limited to, Collective Content that Academia.edu, at its sole discretion, considers to be in violation of these Terms or otherwise harmful to the Site or Services.
+Academia.edu will have the right to investigate and prosecute violations of any of the above to the fullest extent of the law. Academia.edu may involve and cooperate with law enforcement authorities in prosecuting users who violate these Terms. You acknowledge that Academia.edu has no obligation to monitor your access to or use of the Site, Services, Collective Content, Library Content or to review or edit any Collective Content or Library Content, but has the right to do so for the purpose of operating the Site and Services, to ensure your compliance with these Terms, or to comply with applicable law or the order or requirement of a court, administrative agency or other governmental body. Academia.edu reserves the right, at any time and without prior notice, to remove or disable access to any Content, including, but not limited to, Collective Content or Library Content that Academia.edu, at its sole discretion, considers to be in violation of these Terms or otherwise harmful to the Site or Services.
 
   
 
@@ -171,13 +193,13 @@ The Site or Services may contain links to third-party websites or resources. You
 
 **Termination and Account Cancellation**
 
-Academia.edu reserves the right, at its sole discretion, to discontinue or terminate the Site and Services and to terminate these Terms, at any time and without prior notice. Academia.edu will have the right to suspend or disable your Account or terminate these Terms, at its sole discretion and without prior notice to you. Academia.edu reserves the right to revoke your access to and use of the Site, Services, Content and Collective Content at any time, with or without cause. You may cancel your Account at any time by visiting your [Account Settings](https://www.academia.edu/settings) page and clicking on "Delete My Account" or by sending an email to [feedback@academia.edu](mailto:feedback@academia.edu).
+Academia.edu reserves the right, at its sole discretion, to discontinue or terminate the Site and Services and to terminate these Terms, at any time and without prior notice. Academia.edu will have the right to suspend or disable your Account or terminate these Terms, at its sole discretion and without prior notice to you. Academia.edu reserves the right to revoke your access to and use of the Site, Services, Content, Collective Content, Library or Library Content at any time, with or without cause. You may cancel your Account at any time by visiting your [Account Settings](https://www.academia.edu/settings) page and clicking on "Delete My Account" or by sending an email to [feedback@academia.edu](mailto:feedback@academia.edu).
 
   
 
 **Disclaimers**
 
-THE SITE, SERVICES, OUTPUT AND COLLECTIVE CONTENT ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED. WITHOUT LIMITING THE FOREGOING, ACADEMIA.EDU EXPLICITLY DISCLAIMS ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, QUIET ENJOYMENT OR NON-INFRINGEMENT, AND ANY WARRANTIES ARISING OUT OF COURSE OF DEALING OR USAGE OF TRADE. ACADEMIA.EDU MAKES NO WARRANTY THAT THE SITE, SERVICES, OUTPUT OR COLLECTIVE CONTENT WILL MEET YOUR REQUIREMENTS OR BE AVAILABLE ON AN UNINTERRUPTED, SECURE, OR ERROR-FREE BASIS. ACADEMIA.EDU MAKES NO WARRANTY REGARDING THE QUALITY OF ANY PRODUCTS, SERVICES, OUTPUT OR COLLECTIVE CONTENT PURCHASED OR OBTAINED THROUGH THE SITE OR SERVICES OR THE ACCURACY, TIMELINESS, TRUTHFULNESS, COMPLETENESS OR RELIABILITY OF ANY CONTENT OBTAINED THROUGH THE SITE, SERVICES OR OUTPUT.
+THE SITE, SERVICES INCLUDING THE LIBRARY, OUTPUT AND COLLECTIVE CONTENT ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED. WITHOUT LIMITING THE FOREGOING, ACADEMIA.EDU EXPLICITLY DISCLAIMS ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, QUIET ENJOYMENT OR NON-INFRINGEMENT, AND ANY WARRANTIES ARISING OUT OF COURSE OF DEALING OR USAGE OF TRADE. ACADEMIA.EDU MAKES NO WARRANTY THAT THE SITE, SERVICES INCLUDING THE LIBRARY, OUTPUT OR COLLECTIVE CONTENT WILL MEET YOUR REQUIREMENTS OR BE AVAILABLE ON AN UNINTERRUPTED, SECURE, OR ERROR-FREE BASIS. ACADEMIA.EDU MAKES NO WARRANTY REGARDING THE QUALITY OF ANY PRODUCTS, SERVICES INCLUDING THE LIBRARY, OUTPUT OR COLLECTIVE CONTENT PURCHASED OR OBTAINED THROUGH THE SITE OR SERVICES OR THE ACCURACY, TIMELINESS, TRUTHFULNESS, COMPLETENESS OR RELIABILITY OF ANY CONTENT OBTAINED THROUGH THE SITE, SERVICES OR OUTPUT.
 
 NO ADVICE OR INFORMATION, WHETHER ORAL OR WRITTEN, OBTAINED FROM ACADEMIA.EDU OR THROUGH THE SITE, SERVICES, OUTPUT OR COLLECTIVE CONTENT, WILL CREATE ANY WARRANTY NOT EXPRESSLY MADE HEREIN.
 
@@ -189,15 +211,15 @@ Due to the nature of machine learning, the Output may not be unique and the Serv
 
 **Indemnity**
 
-You agree to defend, indemnify, and hold Academia.edu, its officers, directors, employees and agents, harmless from and against any claims, liabilities, damages, losses, and expenses, including, without limitation, reasonable legal and accounting fees, arising out of or in any way connected with your access to or use or misuse of the Site, Services, Collective Content, your Output or their processing or use by Academia.edu, or your violation of these Terms.
+You agree to defend, indemnify, and hold Academia.edu, its officers, directors, employees and agents, harmless from and against any claims, liabilities, damages, losses, and expenses, including, without limitation, reasonable legal and accounting fees, arising out of or in any way connected with your access to or use or misuse of the Site, Services, Collective Content, Library Content, your Output or their processing or use by Academia.edu, or your violation of these Terms.
 
   
 
 **Limitation of Liability**
 
-YOU ACKNOWLEDGE AND AGREE THAT, TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE ENTIRE RISK ARISING OUT OF YOUR ACCESS TO AND USE OF THE SITE, SERVICES, COLLECTIVE CONTENT AND OUTPUT REMAINS WITH YOU. NEITHER ACADEMIA.EDU NOR ANY OTHER PERSON OR ENTITY INVOLVED IN CREATING, PRODUCING, OR DELIVERING THE SITE, SERVICES, COLLECTIVE CONTENT OR OUTPUT WILL BE LIABLE FOR ANY INCIDENTAL, SPECIAL, EXEMPLARY OR CONSEQUENTIAL DAMAGES, OR LOST PROFITS, LOSS OF DATA OR LOSS OF GOODWILL, SERVICE INTERRUPTION, COMPUTER DAMAGE OR SYSTEM FAILURE OR THE COST OF SUBSTITUTE PRODUCTS OR SERVICES, OR FOR ANY DAMAGES FOR PERSONAL OR BODILY INJURY OR EMOTIONAL DISTRESS ARISING OUT OF OR IN CONNECTION WITH THESE TERMS OR FROM THE USE OF OR INABILITY TO USE THE SITE, SERVICES, COLLECTIVE CONTENT OR OUTPUT, OR FROM ANY COMMUNICATIONS, INTERACTIONS OR MEETINGS WITH OTHER USERS OF THE SITE OR SERVICES OR OTHER PERSONS WITH WHOM YOU COMMUNICATE OR INTERACT AS A RESULT OF YOUR USE OF THE SITE OR SERVICES, WHETHER BASED ON WARRANTY, CONTRACT, TORT (INCLUDING NEGLIGENCE), PRODUCT LIABILITY OR ANY OTHER LEGAL THEORY, WHETHER OR NOT ACADEMIA.EDU HAS BEEN INFORMED OF THE POSSIBILITY OF SUCH DAMAGE, AND WHETHER OR NOT FORESEEABLE, EVEN IF A LIMITED REMEDY SET FORTH HEREIN IS FOUND TO HAVE FAILED OF ITS ESSENTIAL PURPOSE.
+YOU ACKNOWLEDGE AND AGREE THAT, TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE ENTIRE RISK ARISING OUT OF YOUR ACCESS TO AND USE OF THE SITE, SERVICES, COLLECTIVE CONTENT, LIBRARY CONTENT AND OUTPUT REMAINS WITH YOU. NEITHER ACADEMIA.EDU NOR ANY OTHER PERSON OR ENTITY INVOLVED IN CREATING, PRODUCING, OR DELIVERING THE SITE, SERVICES, COLLECTIVE CONTENT OR OUTPUT WILL BE LIABLE FOR ANY INCIDENTAL, SPECIAL, EXEMPLARY OR CONSEQUENTIAL DAMAGES, OR LOST PROFITS, LOSS OF DATA OR LOSS OF GOODWILL, SERVICE INTERRUPTION, COMPUTER DAMAGE OR SYSTEM FAILURE OR THE COST OF SUBSTITUTE PRODUCTS OR SERVICES, OR FOR ANY DAMAGES FOR PERSONAL OR BODILY INJURY OR EMOTIONAL DISTRESS ARISING OUT OF OR IN CONNECTION WITH THESE TERMS OR FROM THE USE OF OR INABILITY TO USE THE SITE, SERVICES, COLLECTIVE CONTENT, LIBRARY CONTENT, OR OUTPUT, OR FROM ANY COMMUNICATIONS, INTERACTIONS OR MEETINGS WITH OTHER USERS OF THE SITE OR SERVICES OR OTHER PERSONS WITH WHOM YOU COMMUNICATE OR INTERACT AS A RESULT OF YOUR USE OF THE SITE OR SERVICES, WHETHER BASED ON WARRANTY, CONTRACT, TORT (INCLUDING NEGLIGENCE), PRODUCT LIABILITY OR ANY OTHER LEGAL THEORY, WHETHER OR NOT ACADEMIA.EDU HAS BEEN INFORMED OF THE POSSIBILITY OF SUCH DAMAGE, AND WHETHER OR NOT FORESEEABLE, EVEN IF A LIMITED REMEDY SET FORTH HEREIN IS FOUND TO HAVE FAILED OF ITS ESSENTIAL PURPOSE.
 
-IN NO EVENT WILL ACADEMIA.EDU'S AGGREGATE LIABILITY ARISING OUT OF OR IN CONNECTION WITH THESE TERMS OR FROM THE USE OF OR INABILITY TO USE THE SITE, SERVICES, COLLECTIVE CONTENT OR OUTPUT EXCEED THE GREATER OF FIFTY DOLLARS ($50) AND SUBSCRIPTION FEES PAID BY YOU DURING THE 12 MONTH PERIOD BEFORE THE ACT GIVING RISE TO THE LIABILITY. THE LIMITATIONS OF DAMAGES SET FORTH ABOVE ARE FUNDAMENTAL ELEMENTS OF THE BASIS OF THE BARGAIN BETWEEN ACADEMIA.EDU AND YOU. SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF LIABILITY FOR CONSEQUENTIAL OR INCIDENTAL DAMAGES, SO THE ABOVE LIMITATION MAY NOT APPLY TO YOU.
+IN NO EVENT WILL ACADEMIA.EDU'S AGGREGATE LIABILITY ARISING OUT OF OR IN CONNECTION WITH THESE TERMS OR FROM THE USE OF OR INABILITY TO USE THE SITE, SERVICES, COLLECTIVE CONTENT, LIBRARY CONTENT OR OUTPUT EXCEED THE GREATER OF FIFTY DOLLARS ($50) AND SUBSCRIPTION FEES PAID BY YOU DURING THE 12 MONTH PERIOD BEFORE THE ACT GIVING RISE TO THE LIABILITY. THE LIMITATIONS OF DAMAGES SET FORTH ABOVE ARE FUNDAMENTAL ELEMENTS OF THE BASIS OF THE BARGAIN BETWEEN ACADEMIA.EDU AND YOU. SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF LIABILITY FOR CONSEQUENTIAL OR INCIDENTAL DAMAGES, SO THE ABOVE LIMITATION MAY NOT APPLY TO YOU.
 
   
 
