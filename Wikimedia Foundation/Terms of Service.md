@@ -58,7 +58,7 @@ From Wikimedia Foundation Governance Wiki
 
 Other languages:
 
-*   [Afrikaans](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/af "BRN+ (6% translated)")
+*   [Afrikaans](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/af "BRN+ (7% translated)")
 *   [Alemannisch](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/gsw "Policy:Terms of Use/gsw (2% translated)")
 *   [asturianu](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/ast "Términos d'usu (39% translated)")
 *   [azərbaycanca](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/az "İstifadə Şərtləri (42% translated)")
@@ -132,7 +132,6 @@ Other languages:
 *   [кыргызча](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/ky "Колдонуу шарттары (94% translated)")
 *   [македонски](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/mk "Услови на употреба (61% translated)")
 *   [нохчийн](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/ce "Лелоран хьал (1% translated)")
-*   [олык марий](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/mhr "Policy:Terms of Use/mhr (0% translated)")
 *   [русский](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/ru "Условия использования (100% translated)")
 *   [српски / srpski](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/sr "Услови коришћења (22% translated)")
 *   [тоҷикӣ](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/tg "Қоидаҳои истифода (3% translated)")
