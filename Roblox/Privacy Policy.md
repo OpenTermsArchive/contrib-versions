@@ -1,4 +1,4 @@
-Effective Date: November 1, 2026
+Effective Date: December 16, 2026
 
 You can also find the full Privacy Policy [here](https://en.help.roblox.com/hc/article_attachments/38873040764180).
 
@@ -179,6 +179,8 @@ You can also find the full Privacy Policy [here](https://en.help.roblox.com/hc/a
     To learn more about COPPA, you can visit the US Federal Trade Commission’s COPPA website: [https://www.ftc.gov/news-events/topics/protecting-consumer-privacy-security/kids-privacy-coppa](https://www.ftc.gov/news-events/topics/protecting-consumer-privacy-security/kids-privacy-coppa)
     
     You can also learn more about COPPA by looking at this simple guide from the kidSAFE Seal Program – [A Parent’s Guide to COPPA](https://kidsafe.com/pdfs/Parent%27s%20Guide%20to%20COPPA_October%202026.pdf)
+    
+    _The kidSAFE+ COPPA Certification shown on this page (including the +COPPA CERTIFIED and SAFE CERTIFIED Seals) covers the Roblox-operated features and controls available to child users under the age of 13 on the Roblox Platform, including the Roblox-controlled account registration, user profile settings, chat features with filtering, and parental controls. This certification does not cover features and controls available to users 13 and older, and does not cover individual games or experiences on the Roblox platform, including any content or custom features within those games or experiences. It also does not cover developer or creator tools, such as Roblox Studio._
     
     [](https://kidsafe.com/member/roblox_platform_features_and_controls_for_under-13_users_web_web)
     
@@ -850,5 +852,5 @@ You can also find the full Privacy Policy [here](https://en.help.roblox.com/hc/a
     Please also note that these rights are not absolute and may not apply in certain circumstances. For example, we may continue to process and retain Personal Information regardless of your request to delete, object, block or anonymize it, to comply with legal, contractual and/or regulatory obligations, and to protect and exercise rights, including in judicial, administrative and arbitration proceedings, and as otherwise required by law. To exercise your rights or ask questions, you can contact us by completing this [Customer Support Form](https://www.roblox.com/support). To appeal a decision about your privacy rights, please contact our Brazilian Data Protection Officer by emailing [dpo.roblox@leonardi.adv.br](mailto:dpo.roblox@leonardi.adv.br), or otherwise reaching out to us as described in Section 1.
     
 
-Effective Date: November 1, 2026  
-Last Updated: November 1, 2026
+Effective Date: December 16, 2026  
+Last Updated: December 16, 2026
