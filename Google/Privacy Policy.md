@@ -369,9 +369,7 @@ We maintain [servers around the world](https://policies.google.com/privacy?hl=en
 When we receive formal written complaints, we respond by contacting the person who made the complaint. We work with the appropriate regulatory authorities, including local data protection authorities, to resolve any complaints regarding the transfer of your data that we cannot resolve with you directly.
 
 European requirements
-
-
------------------------
+---------------------
 
 ### How to exercise your rights and contact Google
 
