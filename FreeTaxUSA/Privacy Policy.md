@@ -1,8 +1,8 @@
 Privacy Policy
 ==============
 
-_Updated: 8/27/2026_
---------------------
+_Updated: 12/17/2026_
+---------------------
 
 This privacy policy applies to www.FreeTaxUSA.com, which is owned and operated by TaxHawk, Inc. ("TaxHawk") and describes how TaxHawk collects and uses the personal information you provide on this website. It also describes the choices available to you regarding our use of your personal information and how you can access and update this information. TaxHawk treats your financial and personal information as confidential. We do not sell your personal information for money. Some state privacy laws define "sale" and "sharing" more broadly than that - see the Retargeting and personalized advertising, and the State Privacy Laws sections below for the details and your opt-out rights.
 
@@ -21,7 +21,7 @@ TaxHawk, Inc. manages the information collected on www.FreeTaxUSA.com. Informati
 
 In addition, we collect information about your internet connection, IP address and usage details through automatic tracking technologies (your "browsing activity") as discussed below.
 
-We do not use your tax return information, in identifiable form, to develop, improve, or train artificial intelligence models. We may use de-identified and aggregated tax return information to improve our models, as described in the Sharing With Service Providers and AI Vendors section below. We may also use your tax return information to test and ensure the technical capabilities of our software - including confirming that AI-assisted features such as document extraction are working correctly.
+We do not use your tax return information, in identifiable form, to develop, improve, or train third-party artificial intelligence models. We may use de-identified and aggregated tax return information to improve our models, as described in the Sharing With Service Providers and AI Vendors section below. We may also use your tax return information to test and ensure the technical capabilities of our software - including confirming that AI-assisted features such as document extraction and fraud detection are working correctly.
 
 For a breakdown of what information is collected and used, please [click here.](https://static.freetaxusa.com/forms/FreeTaxUSA_CCPA_Chart.pdf)
 
@@ -132,6 +132,7 @@ We may use AI and automated processing to:
 *   Provide customer support, including triaging requests and generating draft explanations.
 *   Support compliance, audit, and reporting obligations.
 *   Digital Media Import.
+*   Detect, authenticate, and manage automated access to our website, including by AI Tools you authorize.
 
 Some features generate suggested answers or explanations based on your inputs. You decide whether to use these suggestions.
 
@@ -160,14 +161,26 @@ Access, Deletion, and Other Rights: Depending on your location, you may have the
 
 We use service providers, including cloud and AI providers, to help operate, secure, and improve our services. These providers are bound by contractual obligations to protect your information and use it only for our business purposes, and may perform programming, maintenance, repair, testing, or procurement of equipment or software used for tax return preparation. We do not sell your personal information.
 
-We may use de-identified and/or aggregated information to improve our models and services. We take steps so that this information cannot reasonably be linked back to you. We do not use your Tax Return Information, in identifiable form, to train AI models, as described in the Information collection and use section above.
+We may use de-identified and/or aggregated information to improve our models and services. We take steps so that this information cannot reasonably be linked back to you. We do not use your Tax Return Information, in identifiable form, to train third-party AI models, as described in the Information collection and use section above.
 
-We may also share information as required by law, to protect our users and services, or with your direction or consent.
+We may also share information as required by law, to protect our users and services, or with your direction or consent, including when you direct us to make information available to an AI Tool you choose to use, as described in the AI Tools You Choose to Use section.
+
+### AI Tools You Choose to Use
+
+You may choose to use an AI assistant, agent, AI-enabled browser, or similar tool (an "AI Tool") to access your FreeTaxUSA account by letting it act in a browser session you have signed in to. When you do, the AI Tool can see, and may transmit to its provider, the information it accesses in your account, which can include your tax return information.
+
+Information you direct an AI Tool to access is collected, used, stored, and shared by the AI Tool's provider under that provider's terms and privacy policy, not this Privacy Policy. We do not control, and are not responsible for, the AI Tool provider's practices, including whether it retains your information or uses it to train its models. We encourage you to review those policies and any available privacy settings before using an AI Tool with your tax information. Unless we tell you otherwise, AI Tool providers are not our service providers.
+
+When an AI Tool accesses our website, we collect information as described in the Information collection and use and Usage information sections of this Privacy Policy. We may also collect information that identifies the AI Tool, such as its name, version, user agent, and the actions it took, so that we can operate our services, prevent fraud and abuse, and keep a record of activity in your account.
+
+If we offer a way to connect an AI Tool directly to your account, we will attempt to show you what the connection allows before you approve it, and we will ask for your written consent before disclosing your tax return information to the AI Tool provider where Internal Revenue Code Section 7216 requires it. Your consent will be optional and will not be a condition of using FreeTaxUSA.
+
+Never give an AI Tool your password, passkey, or verification codes.
 
 Cloudflare Turnstile
 --------------------
 
-We use the Cloudflare Turnstile anti-bot service (hereinafter "Turnstile") on our website. This service is provided by Cloudflare, Inc., a Delaware US Corporation ("Cloudflare"). Turnstile is used to check whether the data entered on our website (such as on a login page or contact form) has been entered by a human or by an automated program. To do this, Turnstile runs a series of checks in the website visitor's browser when a protected form is submitted. For the analysis, Turnstile evaluates various information (e.g. IP address, browser and device characteristics, and the results of the checks run in the browser). The data collected during the analysis will be forwarded to Cloudflare. Turnstile analysis may take place completely in the background. Website visitors are not advised that such an analysis is taking place if the visitor is not shown a challenge. Cloudflare acts as a "service provider" for the purposes of State Privacy Acts. We may also use Turnstile and other bot-detection and rate-limiting tools to identify automated traffic, including AI Tools, and to challenge, limit, or block automated access that does not comply with our Terms of Use. For more information about Turnstile and Cloudflare's privacy policy and terms of use, please visit the following links: [https://www.cloudflare.com/turnstile-privacy-policy/](https://www.cloudflare.com/turnstile-privacy-policy/) and [https://www.cloudflare.com/website-terms/](https://www.cloudflare.com/website-terms/).
+We use an anti-bot service on our website. This service is provided by Cloudflare, Inc., a Delaware US Corporation ("Cloudflare"). This service is used to check whether the data entered on our website (such as on a login page or contact form) has been entered by a human or by an automated program. To do this, the service runs a series of checks in the website visitor's browser when a protected form is submitted. For the analysis, this service evaluates various information (e.g. IP address, browser and device characteristics, and the results of the checks run in the browser). The data collected during the analysis will be forwarded to Cloudflare. This analysis may take place completely in the background. Website visitors are not advised that such an analysis is taking place if the visitor is not shown a challenge. Cloudflare acts as a "service provider" for the purposes of State Privacy Acts. We may also use this service and other bot-detection and rate-limiting tools to identify automated traffic, including AI Tools, and to challenge, limit, or block automated access that does not comply with our Terms of Use. For more information about this service and Cloudflare's privacy policy and terms of use, please visit the following links: [https://www.cloudflare.com/turnstile-privacy-policy/](https://www.cloudflare.com/turnstile-privacy-policy/) and [https://www.cloudflare.com/website-terms/](https://www.cloudflare.com/website-terms/).
 
 Contests and sweepstakes
 ------------------------
@@ -180,6 +193,8 @@ Communications from TaxHawk
 Your contact information (email address and/or SMS information) may be used to keep you updated on the status of your return, remind you of important dates on the tax calendar, resolve any problems with transmission of your tax return, request customer feedback, provide product and fulfillment information, and confirmation of credit card or direct-debit payments. Please ensure your contact information is up-to-date and correct. If you e-file your tax return, an email and/or SMS text will be sent to you stating whether the IRS has accepted or rejected your e-filed tax return. If problems occur with the transmission of your tax return, a customer support email may be sent out to explain the problem. We'll also send you a confirmation email as a receipt when you pay for any TaxHawk services.
 
 Occasionally, TaxHawk will send out tax information or promotional material dealing with our products. These are considered optional communications and you, as the recipient, can specify whether or not you wish to receive this type of communication. This can be done while creating your account, by using the Edit User Profile portion of the application after signing in, by clicking on the "Unsubscribe" link in the footer of every optional email or by following the instructions found at the following link: [https://www.freetaxusa.com/unsubscribe](https://www.freetaxusa.com/unsubscribe/).
+
+Marketing text messages. If you separately opt in to receive marketing text messages, we may also send you promotional text messages about FreeTaxUSA tax return preparation services, such as reminders to file with FreeTaxUSA in future years. We will not send you marketing text messages unless you opt in to them, and opting in is not required to purchase anything. You can stop marketing text messages at any time by replying STOP; doing so does not stop account authentication messages. We do not sell or share your mobile phone number or your text message opt-in information with third parties for their own marketing purposes. We share it only with service providers that send text messages on our behalf, and only for that purpose.
 
 We may occasionally send strictly service-related announcements - for example, notice of scheduled maintenance.
 
@@ -230,7 +245,7 @@ To comply with European Union (EU) and European Economic Area (EEA) regulatory r
 Service providers
 -----------------
 
-We may provide necessary personal information to companies that provide services, such as shipping your order, SMS authentication, customer support inquiries, fraud detection, credit card processing, extracting and processing documents, cloud hosting, AI providers, sending emails, etc. These companies are only authorized to use this information to provide these services.
+We may provide necessary personal information to companies that provide services, such as shipping your order, SMS authentication, sending text messages on our behalf, customer support inquiries, fraud detection, credit card processing, extracting and processing documents, cloud hosting, AI providers, sending emails, etc. These companies are only authorized to use this information to provide these services.
 
 Customer reviews and information provided as part of the review are collected, stored, and managed using a service provider. Submitting a review is optional. If you choose to provide a review, you consent to its publication. We may use AI to assist in categorizing and analyzing customer review data. We take steps to exclude sensitive information from this analysis. The review and some details provided by you may be shared with the public for marketing use on our website.
 
@@ -253,7 +268,7 @@ User responsibility for secure browser use
 
 It is your responsibility to use a secure, up-to-date, and trusted browser when accessing FreeTaxUSA.com. Ensuring that your browser is safe to use helps protect your personal and financial information from potential security risks.
 
-If you or an agent under your direction access FreeTaxUSA.com through an in-app or embedded browser provided by third-party platforms, you acknowledge that your use is also subject to the terms, privacy policies, and data collection practices of those third parties.
+If you or an AI Tool under your direction access FreeTaxUSA.com through an in-app or embedded browser provided by third-party platforms, or through an AI-enabled browser, browser extension, or AI agent, you acknowledge that your use is also subject to the terms, privacy policies, and data collection practices of those third parties. Never give an AI Tool your password or verification codes.
 
 Notification of changes
 -----------------------
