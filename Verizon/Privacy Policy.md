@@ -19,7 +19,7 @@ Open all
     
     Verizon
     
-    This policy applies to Verizon Wireless and Verizon Value customers, and to the visitors of websites where this policy is posted, including for example, within mobile apps we offer. Verizon Value includes Clearway Wireless for Business, GoSmart Mobile, Net10 Wireless, Page Plus, SafeLink Wireless, Simple Mobile, Straight Talk, Total Wireless, Tracfone, Visible and Walmart Family Mobile.
+    This policy applies to Verizon Wireless and Verizon Value customers, users of our mobile apps and visitors of websites where this policy is posted. Verizon Value includes Clearway Wireless for Business, GoSmart Mobile, Net10 Wireless, Page Plus, SafeLink Wireless, Simple Mobile, Straight Talk, Total Wireless, Tracfone, Visible and Walmart Family Mobile.
     
     the ways that you interact with us
     
@@ -384,7 +384,7 @@ Open all
     | --- | --- | --- |Types of advertising programs
     |     | Relevant Online Advertising | Relevant TV Advertising |
     | --- | --- | --- |
-    | Who can participate? | Verizon Fios and Frontier Internet customers | Verizon Fios TV customers |
+    | Who can participate? | Verizon Fios and Frontier Internet customers | Verizon Fios TV customers  <br>(including former Frontier customers migrated to Fios TV) |
     | Where will I see ads? | On websites you visit | [When you view Fios TV](#)<br><br>When you view Fios TV<br><br>This may include when you view Fios TV on your TV, on the Fios TV website or on the Fios TV apps. |
     | What information is used? | [Verizon, third party and advertiser information](#)<br><br>Verizon, third party and advertiser Information<br><br>This includes information we have about your postal address and use of Verizon or Frontier products and services (such as service packages, Fios or Frontier TV purchases and viewership categories); and demographic and interest information you provide or we obtain from other companies, such as your gender, age range and interests (e.g. sports fan, frequent diner or pet owner). The program may also use information provided to us by or on behalf of advertisers. | [Verizon, third party and advertiser information](#)<br><br>Verizon, third party and advertiser information<br><br>This includes information we have about your postal address and use of Verizon products and services (such as service packages, connected devices, TV and video purchases and viewing data); and demographic and interest information you provide or we obtain from other companies, such as your gender, age range and interests (e.g. sports fan, frequent diner or pet owner). The program may also use information provided to us by or on behalf of advertisers. |
     | Information that identifies me will not be disclosed outside of Verizon, its service providers and advertising partners | Yes | Yes |
@@ -425,7 +425,8 @@ Open all
     
     Who can participate?
     
-    Verizon Fios TV customers
+    Verizon Fios TV customers  
+    (including former Frontier customers migrated to Fios TV)
     
     Where will I see ads?
     
@@ -705,7 +706,7 @@ Open all
 *   [Do I have specific rights under state privacy laws?
     ---------------------------------------------------
     
-    You have specific rights under state laws, including California, Colorado, Connecticut, Delaware, Illinois, Indiana, Iowa, Kentucky, Maine, Maryland, Minnesota, Montana, Nebraska, Nevada, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, Utah, Virginia and Washington privacy laws.](#acc-item-55)
+    You have specific rights under state laws, including California, Colorado, Connecticut, Delaware, Illinois, Indiana, Iowa, Kentucky, Louisiana, Maine, Maryland, Minnesota, Montana, Nebraska, Nevada, New Hampshire, New Jersey, Oklahoma, Oregon, Rhode Island, Tennessee, Texas, Utah, Virginia and Washington privacy laws.](#acc-item-55)
     
     ### California Consumer Privacy Act
     
@@ -734,7 +735,7 @@ Open all
     *   Commercial information, including products and services you purchase and consider, how you use them, and reward program activity. We use this information to provide you with products and services, operate our business, communicate with you and provide customer service, personalize your experience, improve our services, provide marketing and advertising, create business insights, debug and audit our processes and services, short term transient uses, research, security, fraud and legal reasons.
     *   Internet information, including browsing history, search and other activity on our sites, and information about your interaction with our sites, apps, advertisements and social media; and device information, usage and activity. We use this information for purposes including business operations; security and fraud protection and prevention; to personalize your experiences and our marketing; and for the specific purposes we describe to you when you opt in.
     *   Geolocation data from our network and, when you permit it, our apps. We use this information for purposes including business operations; security and fraud protection and prevention; to personalize your experiences and our marketing; and for the specific purposes we describe to you when you opt in.
-    *   Audio, electronic, visual, or similar information, including voice recordings of customer service calls, images and message content that you provide for scam detection, and photographs of customer equipment or that you use within our apps. We use this information to troubleshoot service, improve our service and for quality assurance, help us better understand our customers and our markets, personalize your experiences, authenticate you, provide marketing and advertising, test for bias, create business insights and for security and fraud prevention.
+    *   Audio, electronic, visual, or similar information, including voice recordings of customer service calls, images and videos you upload, message content that you provide for scam detection, and photographs of customer equipment. We use this information to provide and troubleshoot service, improve our service and for quality assurance, help us better understand our customers and our markets, personalize your experiences, authenticate you, provide marketing and advertising, test for bias, create business insights and for security and fraud prevention.
     *   Professional or employment-related information. We use this information for business operations; security and fraud prevention; and for the purposes described to you when you provided it.
     *   Education information. We use this information for business operations; security and fraud prevention; and for the purposes described to you when you provided it.
     *   Inferences we create from the information we collect that create a profile reflecting your preferences, characteristics, predispositions, and behavior is used to help us understand our customers and our markets, better personalize your experiences, provide marketing and advertising; test for bias; and create inferences and business insights. 
@@ -765,7 +766,7 @@ Open all
     
     **You have the right to access, delete and correct information.** You can request access to specific pieces and categories of personal information we collect.
     
-    Verizon and Verizon Value customers can submit requests by using our [Privacy Dashboard](https://www.verizon.com/privacy/your-data) and following the instructions there. Customers may also submit requests the following ways:
+    You can submit requests by using our [Privacy Dashboard](https://www.verizon.com/privacy/your-data) and following the instructions there. Customers may also submit requests the following ways:
     
     *   Verizon Wireless or Home  
         call 1-800-333-3972
@@ -855,7 +856,7 @@ Open all
     
     You may designate a business or individual as your agent. Verizon Wireless or Home Services, and Verizon Value customers can appoint an authorized agent using our [Privacy Dashboard](https://www.verizon.com/privacy/your-data) to “Assign and manage your authorized agent.” Visible Merch customers can assign an authorized agent by contacting us at [VisibleMerch@Halo.com](mailto:VisibleMerch@Halo.com) with your name, email address and mailing address, and the name, address and email of your authorized agent. Frontier customers may appoint an authorized agent by completing our [Frontier Privacy Webform](https://frontier.com/california-privacy-law) or by calling 1-866-403-3606.
     
-    Verizon and Verizon Value customers can submit requests using our [Privacy Dashboard](https://www.verizon.com/privacy/your-data) and following the instructions there. Customers may also submit requests the following ways.
+    You can submit requests using our [Privacy Dashboard](https://www.verizon.com/privacy/your-data) and following the instructions there. Customers may also submit requests the following ways.
     
     *   Verizon Wireless or Home  
         call 1-800-333-3972
@@ -934,9 +935,9 @@ Open all
     
       
     
-    ### Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, Utah and Virginia Privacy Laws
+    ### Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Louisiana, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oklahoma, Oregon, Rhode Island, Tennessee, Texas, Utah and Virginia Privacy Laws
     
-    Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, Utah and Virginia have comprehensive privacy laws that provide residents with additional specific rights. 
+    Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Louisiana, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oklahoma, Oregon, Rhode Island, Tennessee, Texas, Utah and Virginia have comprehensive privacy laws that provide residents with additional specific rights. 
     
     **Your right to know what personal information we collect, how we use** **and disclose it, and how long we keep it.** This [privacy policy](https://www.verizon.com/about/privacy/full-privacy-policy) provides details about our collection and use practices. The state laws generally require that we provide you information about the [categories of personal information we collect and the purposes for which we collect each category](#). 
     
@@ -947,7 +948,7 @@ Open all
     *   Geolocation information from our network and, when you permit it, in our apps; information about how you use our products and services; web browsing across unaffiliated sites and apps; voice recordings of customer service calls; and photographs of customer equipment. We use this information for purposes including business operations; security and fraud protection and prevention; to personalize your experiences and our marketing; and for the specific purposes we describe to you when you opt in. 
     *   Secure account information including your account log-in credentials; financial account information; Social Security Number or tax identifier; identification and identification numbers including driver’s license, state identification card, or passport; debit or credit card number with any required security or access code, password, or credentials that allow access to an account; and professional or employment related information. We use this information to provide you with access to your accounts, measure credit and payment risk, accept payment for products and services you purchase; confirm eligibility for certain services such as the Lifeline Assistance Program; security and fraud prevention and legal compliance purposes.
     *   Genetic, biometric and health information for limited purposes such as some Verizon apps allow you to provide health information to your trusted or emergency contacts. Another Verizon service uses voice recognition technology to allow you to secure your Verizon accounts. You may also opt in to facial recognition identity verification when you request to purchase certain products and services.
-    *   Audio, electronic, visual or similar information, such as voice recordings of customer service calls, images and message content you provide for scam detection, and photographs of customer equipment. We use this information to troubleshoot service, improve our service and for quality assurance, help us better understand our customers and our markets, personalize your experiences, authenticate you, provide marketing and advertising, test for bias, create business insights and for security and fraud prevention.
+    *   Audio, electronic, visual or similar information, such as voice recordings of customer service calls, images and videos you upload, message content you provide for scam detection, and photographs of customer equipment. We use this information to provide and troubleshoot service, improve our service and for quality assurance, help us better understand our customers and our markets, personalize your experiences, authenticate you, provide marketing and advertising, test for bias, create business insights and for security and fraud prevention.
     *   Other information that may identify, relate to, describe, or is capable of being associated with you, for example, in limited circumstances, we may collect your insurance policy number if it is needed for processing damage claims, or information that you provide when you interact with us in stores or online chats.
     
     We collect personal information [when you interact with us](#) and use our products and services, from certain third-party sources and from our network and the devices you use. Some of the information we collect is considered [sensitive personal information under the state laws](#). We retain information only as long as reasonably necessary for business, accounting, tax or legal purposes and then securely delete it.
@@ -964,7 +965,7 @@ Open all
     
     **Your rights to access, delete and correct information.** You can request access to specific personal information we have about you. 
     
-    Verizon and Verizon Value customers can submit requests using our [Privacy Dashboard](https://www.verizon.com/privacy/your-data) and following the instructions there. Customer may also submit requests the following ways:
+    You can submit requests using our [Privacy Dashboard](https://www.verizon.com/privacy/your-data) and following the instructions there. Customer may also submit requests the following ways:
     
     *   Verizon Wireless or Home  
         call 1-800-333-3972
@@ -1010,7 +1011,7 @@ Open all
     
     Some of our services may offer certain loyalty programs (“Loyalty Programs”) that may require the provision of personal information and may qualify as a “bona fide loyalty program” under Colorado law. We will provide you information about any additional information processing practices when you sign up for a Loyalty Program, if applicable. When you participate in a Loyalty Program, you agree to the terms of that Loyalty Program. You can learn more about the Verizon Dollars Program in the [Program Terms and Conditions](https://www.verizon.com/support/verizon-dollars-legal/).
     
-    **Residents of Colorado, Connecticut, Delaware, Indiana, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, and Virginia have the right to tell us not to use personal information to create profiles about you that we use to inform decisions that have legal or similarly significant effects.** We do not use personal information to profile you to further decisions that have legal or similarly significant effects.  
+    **Residents of Colorado, Connecticut, Delaware, Indiana, Kentucky, Louisiana, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oklahoma, Oregon, Rhode Island, Tennessee, Texas, and Virginia have the right to tell us not to use personal information to create profiles about you that we use to inform decisions that have legal or similarly significant effects.** We do not use personal information to profile you to further decisions that have legal or similarly significant effects.  
     
     **You have a right to tell us not to sell personal information or process it for certain targeted advertising purposes.** The laws vary in the way they define sale and certain targeted advertising, but generally, they require that we provide you with the ability to limit activities that involve disclosing personal information for monetary or other valuable consideration and using personal information about you from your activity across other websites or apps to target ads to you. The definitions do not cover all disclosure of personal information. We do not knowingly sell personal information related to children under 18 years of age, or knowingly use such information for targeted advertising purposes.
     
@@ -1052,7 +1053,7 @@ Open all
     
     If you are a member who is logged in to your account when using the GPC signal to opt out, your login will allow us to remember and apply your choice to your account when you log back in on the site. We do not respond to Do Not Track signals.
     
-    **Some states allow you to appeal** a denial of your request to exercise the privacy rights provided by the state law. If you are a resident of Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, or Virginia and we deny your request, you can appeal the denial as follows:
+    **Some states allow you to appeal** a denial of your request to exercise the privacy rights provided by the state law. If you are a resident of Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Louisiana, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oklahoma, Oregon, Rhode Island, Tennessee, Texas, or Virginia and we deny your request, you can appeal the denial as follows:
     
     *   Verizon Wireless or Home services customers: follow the instructions listed in the denial communication, submit a request through our [privacy inquiry form](https://www.verizon.com/about/privacy/privacy-inquiries), or call 1-800-333-3972.
     *   Verizon Value or Visible customers: follow the instructions listed in the denial communication, or submit a request through our [privacy inquiry form](https://www.verizon.com/about/privacy/privacy-inquiries).
@@ -1320,7 +1321,7 @@ Open all
     
     We may make changes to this privacy policy, so please check back periodically. You will be able to see that we made changes by checking the effective date below. You can also read about [recent changes](https://www.verizon.com/about/privacy/changes-privacy-policy). If we decide to use or disclose information that identifies you personally in a way that is materially different from what we stated in our privacy policy at the time we collected that information from you, we will give you a choice about the new use or disclosure by appropriate means, which may include an opportunity to opt-out.
     
-    Updated October 2026
+    Updated December 2026
     
 
 Related topics
