@@ -590,6 +590,40 @@ Plus Gold benefits may differ for different users. A Plus Credit-Back offer on r
 *   Plus Credit Back enables customers to earn a percentage of their basket subtotal on eligible restaurant orders over a set Minimum Order Value in the form of account credit. The Minimum Order Value will be made clear in the app or on the website before you place an order. Some partners are excluded. Customers cannot earn Plus Credit-Back on Pick up orders, Group orders or, if you are a Deliveroo for Work customer, when using your company allowance. Credit will be automatically added to your account and you’ll be able to redeem it on a future eligible order.  Customers can stack credit and apply more than one credit to an order, but each credit must be redeemed within 3 months from the date of issue. You can’t earn and redeem credit on the same order. Some restricted products are excluded from both earning and redemption of Plus Credit Back. Standard credit [terms](https://deliveroo.co.uk/legal) apply.
 *   The Deliveroo Plus On-Time Promise benefit only to selected Eligible Users who are subscribed to Deliveroo Plus Gold. If an order arrives later than expected, you may be eligible to claim a credit. For some orders, additional fraud checks may be required before credit is applied to your account. Credit cannot be redeemed on restricted products. Standard credit [terms](https://deliveroo.ie/legal) apply.
 
+Deliveroo Family Sharing - Terms and Conditions
+-----------------------------------------------
+
+Last updated: 17 December 2026
+
+For support, you  can contact us at customersupport@deliveroo.ie, or by using the instant messaging facility on our Application.
+
+By sharing your Deliveroo Plus account or accepting an invitation to share a Deliveroo Plus account, you agree to the [Deliveroo Terms of Service](https://deliveroo.ie/legal) (including the “Deliveroo Plus Terms and Conditions” section) and the following terms and conditions (the “**Deliveroo Family Sharing Terms and Conditions**”). 
+
+**Deliveroo Family Account Sharing**: The Deliveroo family sharing feature allows Eligible Deliveroo Plus Users (“**Account Sharers**”), as indicated in their Deliveroo accounts, to invite another person (“**Invitees**”) to join their Deliveroo family account (“**Deliveroo Family Account**”) and apply select Deliveroo Plus benefits on the Invitees’ eligible orders. Deliveroo Family Sharing is available to selected customers only. Account Sharers may only share their account with one Invitee at a time. Account Sharer may remove the Invitee from their family account at any time. 
+
+Before inviting an Invitee, the Account Sharer warrants it has obtained each and any Invitee’s consent to share their personal data (name, surname, e-mail address and telephone number) with Deliveroo for the stated purpose.
+
+**Availability & Eligibility**: Deliveroo reserves the right to limit the availability of the Deliveroo Family Account sharing feature only to some Eligible Users. Deliveroo Plus members on partnership Deliveroo plans, Deliveroo for Students plan and corporate Deliveroo plans, such as Deliveroo for Work, are not eligible to be Account Sharers. Deliveroo further reserves the right to limit the ability of certain Invitees to participate in Deliveroo Family Accounts. The Deliveroo Family Account sharing feature is only available to Account Sharers and Invitees who meet the following conditions (“Eligibility Criteria”):
+
+*   Deliveroo Account Sharers and Invitees must each have or create a valid Deliveroo account with a valid form of accepted payment on file;
+*   Deliveroo Account Sharers must not have a paused Deliveroo Plus subscription (when applicable) and must not have their subscription pending cancellation;
+*   Invitees cannot have another active Deliveroo Plus subscription. If the Invitee has an active Deliveroo Plus subscription, they must terminate their subscription to join the Deliveroo Family Account. Once they lose access to the Deliveroo Family Account, if they still want to enjoy the Deliveroo Plus benefits, they will need to re-subscribe to Deliveroo Plus;
+*   Invitees can only participate in one Deliveroo Family Account at a time;
+*   The Account Sharer and Invitee must reside in the same country; and
+*   Account Sharers must not invite Invitees who reside in a different country.
+
+Deliveroo reserves the right to temporarily or permanently remove or suspend Invitees who do not meet these Eligibility Criteria as determined by Deliveroo in its sole discretion. If Account Sharers invite Invitees who do not meet these Eligibility Criteria as determined by Deliveroo in its sole discretion, Deliveroo may temporarily or permanently restrict the Account Sharer’s ability to create or invite others to their Deliveroo Family Account.
+
+Deliveroo further reserves the right to restrict access to the Deliveroo family sharing feature to any Account Sharers or Invitees who have engaged in any fraud, abuse, tampering, or violation of these Deliveroo Family Sharing Terms and Conditions or the Deliveroo Terms Of Service (including Deliveroo Plus Terms and Conditions).
+
+**Orders**: If you place an order on Deliveroo as an Invitee on a Deliveroo Family Account, you are solely responsible for payment for that order. You are also solely responsible for any communications with respect to that order and for ensuring that you meet any applicable order requirements (e.g., signature on delivery, identification verification).
+
+**Benefits**: By accepting a Deliveroo Family Account invitation, Invitees will have access to certain Deliveroo benefits associated with the Deliveroo subscription of the Account Sharer. Deliveroo reserves the right to restrict, modify, or limit the Deliveroo Plus benefits that are shared with Invitees and made available to them. Deliveroo Plus benefits will only apply to the individual user placing the order; those benefits will not apply or transfer to the other members in the Deliveroo Family Account. The Account Sharer or Invitee may not both be able to access any offer or other benefits that have a “one per Deliveroo membership” limitation if that offer or benefit has already been redeemed by another member of the Deliveroo Family Account. Participation in a Deliveroo Family Account may also restrict the ability of the Account Sharer or Invitee to participate in free or discounted Deliveroo Plus subscriptions or trials.
+
+**Termination of Deliveroo Benefits**: The Invitee will immediately lose access to Deliveroo benefits if (1) the Account Sharer’s Deliveroo Plus subscription terminates or expires for any reason, (2) the Deliveroo family sharing feature is deactivated, either by the Account Sharer or by Deliveroo, or (3) the Invitee leaves the Deliveroo Family Account.
+
+We may change the Deliveroo Family Sharing feature or these Terms from time to time. If we make any changes which materially affect your rights in relation to Deliveroo Family Sharing, we will notify you and you will be able to cancel your Deliveroo Plus subscription without being charged, prior to changes taking place.
+
 Deliveroo User Review and Contribution Terms (Republic of Ireland)
 ------------------------------------------------------------------
 
