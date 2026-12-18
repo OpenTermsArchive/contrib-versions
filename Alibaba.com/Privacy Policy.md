@@ -3,15 +3,19 @@ Alibaba.com Privacy Policy
 
 2024-08-28 07:52
 
-（Last Updated: Aug 12, 2026)
+(Last Updated: Dec 18, 2026)
 
 ﻿[Please click here to see previous version.](https://terms.alicdn.com/legal-agreement/terms/privacy/20221021115240862/20221021115240862_4_11_33255.html)﻿
 
 Note: This Privacy Policy applies to Users outside of Mainland China and South Korea (registered country/region other than “Mainland China” and “South Korea”) who are provided with various products and services through websites, apps, and new forms emerging with technological development by Alibaba.com. In other words, this Privacy Policy does not apply to Users within Mainland China and South Korea (registered country/region as “Mainland China” and “South Korea”). For Users from the two (2) jurisdictions, the applicable privacy policies are as follows:
 
-• Mainland China Users: Please click [here](https://rulechannel.alibaba.com/icbu?type=detail&ruleId=11000427&cId=1262#/rule/detail?cId=1262&ruleId=11000427)to review the relevant privacy policy.
+●
 
-• South Korea Users: Please click [here](https://rulechannel.alibaba.com/icbu?type=detail&ruleId=21000931&cId=1306#/rule/detail?ruleId=21000931&cId=1306) to review the relevant privacy policy.
+Mainland China Users: Please click [here](https://rulechannel.alibaba.com/icbu?type=detail&ruleId=11000427&cId=1262#/rule/detail?cId=1262&ruleId=11000427)to review the relevant privacy policy.
+
+●
+
+South Korea Users: Please click [here](https://rulechannel.alibaba.com/icbu?type=detail&ruleId=21000931&cId=1306#/rule/detail?ruleId=21000931&cId=1306)to review the relevant privacy policy.
 
 1.
 
@@ -76,11 +80,11 @@ LANGUAGE
 1.INTRODUCTION
 ==============
 
-We at Alibaba.com and its national sites (collectively “Alibaba.com”, the “Platform” or “we”) recognize the importance of privacy and confidentiality of personal information. Alibaba.com is a business to business (“B2B”) platform which connects and facilitates sales and purchases of products and/or services between suppliers (“Sellers”) and buyers (“Buyers”). Collectively, the Sellers and Buyers shall be referred to as the “Users”. The Platform is for B2B transactions and therefore is only made available for use by businesses and not for individual or personal use.   
+ We at Alibaba.com and its national sites (collectively “Alibaba.com”, the “Platform” or “we”) recognize the importance of privacy and confidentiality of personal information. Alibaba.com is a business to business (“B2B”) platform which connects and facilitates sales and purchases of products and/or services between suppliers (“Sellers”) and buyers (“Buyers”). Collectively, the Sellers and Buyers shall be referred to as the “Users”. The Platform is for B2B transactions and therefore is only made available for use by businesses and not for individual or personal use.   
 
 The controllers of your personal information are the legal entities set out in section 14\. “HOW TO CONTACT US”.
 
-This Alibaba.com Privacy Policy (“Privacy Policy”) sets out how we collect, process and disclose information in connection with the operation of the Platform for visitors (i.e., non-registered Users) and the Users based outside of Mainland China and South Korea (“you”) including personal information about the visitors and, representatives and employees of the Users. This Privacy Policy also applies to your use of the Platform via a mobile device, either through mobile applications or mobile-optimized websites.This Privacy Policy also applies to your use of the Platform via a mobile device, either through mobile applications or mobile-optimized websites. For the avoidance of doubt, since the national sites of Alibaba.com (which include but not limited to Alibaba.uk) and Alibaba.com itself share the same data controllers and engage in the same data processing activities, if you are a user of such national sites, you may also refer to this Privacy Policy to understand how your personal information is processed.
+This Alibaba.com Privacy Policy (“Privacy Policy”) sets out how we collect, process and disclose information in connection with the operation of the Platform for visitors (i.e., non-registered Users) and the Users based outside of Mainland China and South Korea (“you”) including personal information about the visitors and, representatives and employees of the Users. This Privacy Policy also applies to your use of the Platform via a mobile device, either through mobile applications or mobile-optimized websites. For the avoidance of doubt, since the national sites of Alibaba.com (which include but not limited to Alibaba.uk) and Alibaba.com itself share the same data controllers and engage in the same data processing activities, if you are a user of such national sites, you may also refer to this Privacy Policy to understand how your personal information is processed.
 
 Depending on where you come from, a different privacy policy or certain specific disclosures in this Privacy Policy may apply to you as follows:
 
@@ -222,6 +226,18 @@ chat information between you and other users via instant messaging services. The
 
 If you choose to participate in reviewing or rating products and/or services on Alibaba.com, we may receive personal information about you from third parties that work with us to conduct reviews into our services and/or rate us.  
 
+Certain uses of your personal information described above involve automated processing, including profiling
+
+●
+
+Security, risk control and transactions: We may use automated systems to detect fraudulent or high-risk activities and violations of our Platform rules. These systems process personal information such as your account and device information, transaction history, chat content, order records, dispute evidence, and information we receive from payment and financing partners. Depending on the outcome, we may request additional verification, decline or restrict a payment, issue warnings, restrict or close an account, or automatically process a refund. Decisions made solely by our automated systems include suspending, restricting or closing an account, and determining certain disputes. These decisions may be reviewed by our staff upon appeal. For other decisions, such as declining or restricting a payment based on a payment risk assessment, and enforcing our Platform rules, our automated systems generate risk assessments that substantially assist our staff in making the decision, and severe enforcement actions are subject to human review.
+
+Where we make a decision based solely on automated processing including profiling, that produces legal effects concerning you or similarly significantly affects you (e.g., significantly affects your financial circumstances or your access to the Platform), you will be notified of the outcome where required by applicable law and you may, subject to applicable law, request human review, express your point of view, contest the decision and obtain meaningful information about the logic involved. You can do so through the relevant appeal function on the Platform (where available) or by contacting us using the details in section 14. “HOW TO CONTACT US”, with sufficient information to identify the relevant decision.
+
+●
+
+Personalization and advertising: We may use profiling based on your browsing and search activity, transaction history, device information and inferred interests to recommend products, sellers, content and advertisements that may be of interest to you. The output is a ranked selection of products, sellers, content and advertisements presented to you. This profiling does not produce legal effects concerning you or similarly significantly affect you. You may limit in-platform recommendation at any time by adjusting your privacy settings, object to the processing of your personal information for direct marketing, and withdraw your consent where processing is based on consent.
+
 3.DISCLOSURE OR SHARING OF PERSONAL INFORMATION
 ===============================================
 
@@ -340,13 +356,15 @@ The right to opt-out of marketing communications we send you at any time. You ca
 
 ●
 
-If we have collected and process your personal information with your consent, then you have the right to withdraw your consent at any time. Withdrawing your consent will not affect the lawfulness of any processing we conducted prior to your withdrawal, nor will it affect processing of your personal information conducted in reliance on lawful processing grounds other than consent.
-
-The right to complain to a data protection authority about our collection and use of your personal information. For more information, please contact your local data protection authority. If you are from European Union, the main supervisory authority will be the Garante per la protezione dei dati personali in Italy.
+If you are from European Union, the main supervisory authority will be the Garante per la protezione dei dati personali in Italy. If you are from the UK, the relevant data protection authority is the Information Commissioner’s Office.
 
 ●
 
-We respond to all requests we receive from individuals wishing to exercise their data protection rights in accordance with applicable data protection laws. If you live in a jurisdiction that provides for a right to appeal a denial of your request to exercise such rights, you may submit your appeal using the contact details provided under section 14. “HOW TO CONTACT US” below.
+For rights relating to automated decision-making and profiling, please refer to section 2. “DETAILS OF DATA PROCESSING”.
+
+●
+
+We respond to all requests we receive from individuals wishing to exercise their data protection rights in accordance with applicable data protection laws. If you live in a jurisdiction that provides for a right to appeal a denial of your request to exercise such rights, you may submit your appeal using the contact details provided under section 14. “HOW TO CONTACT US” below
 
 We respond to all requests we receive from individuals wishing to exercise their data protection rights in accordance with applicable data protection laws. If you live in a jurisdiction that provides for a right to appeal a denial of your request to exercise such rights, you may submit your appeal using the contact details provided under section 14\. “HOW TO CONTACT US” below.
 
@@ -372,6 +390,10 @@ If you need us to provide you with our services or fulfil a contract with you, o
 | Fraud prevention and credit risks. We use personal information to prevent and detect fraud and abuse in order to protect the security of the Platform, our customers and others. We may also use scoring methods to assess and manage credit risks | Contact information<br><br>Account information<br><br>Business information<br><br>Transaction information<br><br>Payment information<br><br>Communication information<br><br>User-generated content<br><br>Device information<br><br>Location information | The data processing is based on the following legal bases:<br><br>Art. 6 (1) (f) GDPR - our legitimate interest in preventing and detecting fraud and carrying out assessments to evaluate credit risks. |
 | Comply with legal obligations. In certain cases, we collect and use your personal information to comply with laws. For instance, we use your information to verify your identity and conducting security checks, KYC (know-your-customer) and anti-money laundering due diligence in order to set up user accounts | Contact information<br><br>Account information<br><br>Business information<br><br>Communication information<br><br>Transaction information<br><br>Payment information<br><br>Online activity information | The data processing is based on the following legal bases:<br><br>Art. 6 (1) (c) GDPR – Compliance with legal obligations |
 
+ Automated Decision-Making and Profiling
+
+Where we make a decision based solely on automated processing, including profiling, that produces legal effects concerning you or similarly significantly affects you, we do so only where necessary for entering into or performance of a contract, authorized by law, or based on your explicit consent. We do not use special categories of personal data for automated decision-making. You have the right to obtain human intervention, to express your point of view, and to contest the decision. See section 2. “DETAILS OF DATA PROCESSING” for details.
+
 If we ask you to provide personal information to comply with a legal requirement or to enter into a contract with you, we will make this clear at the relevant time. We will advise you whether the provision of your personal information is mandatory or not (as well as of the possible consequences if you do not provide your personal information). In some instances, you may be required to provide us with personal information for processing as described above, in order for us to be able to provide you all of our services, and for you to use all the features of our Platform.
 
 For processing operations based on our legitimate interests, we have carried out a legitimate interest assessment to ensure that our interests are not prejudiced by your interests or fundamental rights and freedoms.
@@ -384,6 +406,10 @@ If you have questions about or need further information concerning the legal bas
 If you are based in the United States, the personal information you provided to us will be stored in the United States and will be processed as described in this Privacy Policy. Additional information for U.S. residents (including specific details for California residents) as required by certain U.S. state privacy laws can be found by clicking [here](https://rulechannel.alibaba.com/icbu?spm=a1zaa.8161610.0.0.2f0e6e38tJCT6Z&type=detail&ruleId=21000538&cId=1306#/rule/detail?ruleId=21000538&cId=1306).
 
 Please also note, if you are a Buyer, Sellers will also act as a data controller of personal information about you, your Platform purchases and communications with them. Please refer to the privacy policies of those Sellers for more information about the ways in which they will process such information.
+
+Automated Decision-Making Technologies
+
+We use automated decision-making technologies as described in section 2. “DETAILS OF DATA PROCESSING”. Where required by applicable state laws, we will provide notice before using automated decision-making technology to make significant decisions about you, and you may contact us at DataProtection@service.alibaba.com to exercise any related rights.
 
 9.USERS FROM BRAZIL
 ===================
@@ -430,7 +456,7 @@ If you are a User from Brazil, in addition to the aforementioned privacy rights 
 
 ●
 
-The right to request a review of decisions based solely on automated processing, which may affect your interests, under certain circumstances.
+The right to request a review of decisions based solely on automated processing, which may affect your interests, under certain circumstances. For details, please refer to section 2. ‘DETAILS OF DATA PROCESSING’ of this Privacy Policy.
 
 ●
 
@@ -527,6 +553,7 @@ You can click [here](https://myprivacy.alibaba.com/home#/)to exercise your right
 | UK  | Alibaba E-Commerce (UK) Limited | 8th Floor, Millbank Tower, 21-24 Millbank, London, SW1P 4QP, United Kingdom | E-mail: DataProtection@service.alibaba.com |
 | Thailand | All in One Supply (Thailand) Limited | 18th Floor, Unit 57, Park Ventures Ecoplex, 57 Wireless Road, Lumpini, Pathumwan, Bangkok, Thailand |     |
 | Serbia | Karanović & Partners o.a.d. Beograd | Resavska 23, 11000 Belgrade, Republic of Serbia | E-mail: local.representative@karanovicpartners.com |
+| Swiss | Valfor Rechtsanwälte Ltd. | St. Annagasse 9, P.O. Box 1162, 8021 Zurich，Switzerland | zurich@valfor.ch |
 
 If you are a registered member of the Platform, and you are from other locations outside of Mainland China, you are contracting with Alibaba.com Singapore E-Commerce Private Limited (incorporated in Singapore with Company Reg. No. 200720572D).
 
