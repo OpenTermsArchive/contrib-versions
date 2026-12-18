@@ -29,13 +29,13 @@ Finansiell ID-Teknik BID AB has the following Corporate Identification Number an
 
 CIN 556630-4928  
 [+46 (0) 8 411 81 50](tel:0046084118150)  
-Email: [produktinfo@bankid.com](mailto:produktinfo@bankid.com)  
+Email: [produktinfo@bankid.com](mailto:produktinfo@bankid.com)   
 Kungsgatan 33, 111 56 Stockholm.
 
 If you have questions about how your personal data is collected, used, protected and shared or if you wish to exercise your rights under Your rights, then you are welcome to contact the Bank or our Data Protection Officer. You can reach the Data Protection Officer at:
 
 Phone: [+46 8 411 81 50](tel:0046084118150)  
-Email: [dpo@bankid.com](mailto:dpo@bankid.com) 
+Email: [dpo@bankid.com](mailto:dpo@bankid.com)  
 
 How your personal data is gathered
 ----------------------------------
@@ -49,7 +49,7 @@ We also receive updates from the Swedish National Personal Address Register (SPA
 How your personal data is processed
 -----------------------------------
 
-We only process your personal data if the processing is authorised under applicable data protection legislation. This means, among other things, that we must have support for the purposes of the processing in the form of a what is known as a legal basis. For more information about legal bases for personal data processing, visit [IMY's list of legal bases under GDPR](https://www.imy.se/en/organisations/data-protection/this-applies-accordning-to-gdpr/lawful-grounds-for-personal-data-processing/).
+We only process your personal data if the processing is authorised under applicable data protection legislation. This means, among other things, that we must have support for the purposes of the processing in the form of a what is known as a legal basis. For more information about legal bases for personal data processing, visit [IMY's list of legal bases under GDPR](https://www.imy.se/en/organisations/data-protection/this-applies-accordning-to-gdpr/lawful-grounds-for-personal-data-processing/) .
 
 Below we describe in more detail the categories of personal data we process, the purposes and in relation to which service we process them and the legal grounds on which our processing of your personal data is based, including how long your data is saved with us and who we share it with.
 
@@ -695,7 +695,7 @@ If the processing of your personal data is based on your consent, you always hav
 
 You have the right to block your BankID with the Bank at any time or through the settings feature in your BankID client. You can block your BankID via your online bank so that it can no longer be used.
 
-If you believe that we or the Bank are not processing your data in accordance with applicable personal data legislation, you have the option of complaining to the Swedish Data Protection Authority, whose contact details can be found at [imy's website](https://www.imy.se/en/).
+If you believe that we or the Bank are not processing your data in accordance with applicable personal data legislation, you have the option of complaining to the Swedish Data Protection Authority, whose contact details can be found at [imy's website](https://www.imy.se/en/) .
 
 Data transfer
 -------------
