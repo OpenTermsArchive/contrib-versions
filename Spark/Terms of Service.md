@@ -168,7 +168,7 @@ To use the App, you must have a personal account (“**Account**”), which you 
 
 If you sign in via your email or your Team’s invitation, please click the button in our email to the indicated email address to confirm it and instantly sign in.
 
-To ensure you retain full control over your Account, sharing and transferring it are strictly prohibited. If you know or have any reason to suspect that someone has gained access to your Account without your authorisation, your credentials have been lost, stolen, misappropriated, or otherwise compromised, please immediately [](https://pdfexpert.com/legal/terms#aboutus)[notify us](#aboutus).
+To ensure you retain full control over your Account, sharing and transferring it are strictly prohibited. If you know or have any reason to suspect that someone has gained access to your Account without your authorisation, your credentials have been lost, stolen, misappropriated, or otherwise compromised, please immediately [notify us](#aboutus).
 
 To terminate your Account, you may use the relevant functionality in the App or reach out to us at [dpo@sparkmailapp.com](mailto:dpo@sparkmailapp.com).
 
