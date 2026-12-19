@@ -3,7 +3,7 @@ Disqus Privacy Policy
 
 Written by Disqus
 
-Updated over a week ago
+Updated today
 
 **Updated** July 10, 2026
 
@@ -269,7 +269,7 @@ Disqus recognizes and processes user preferences as set in the browser-based “
 
 #### 12\. TRANSPARENCY AND CONSENT FRAMEWORK PARTICIPATION
 
-Disqus participates in the IAB Europe Transparency and Consent Framework (“TCF”) and complies with its Specifications and Policies as outlined in TCF v2.2. Discus' vendor identification number within the framework is 833. More information about TCF is available on the IAB Europe website.
+Disqus participates in the IAB Europe Transparency and Consent Framework (“TCF”) and complies with its Specifications and Policies as outlined in TCF v2.2. Disqus' vendor identification number within the framework is 833. More information about TCF is available on the IAB Europe website.
 
 #### 13\. GENERAL
 
