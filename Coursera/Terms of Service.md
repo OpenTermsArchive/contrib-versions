@@ -1,16 +1,39 @@
 * * *
 
+Summary of key changes
+======================
+
+* * *
+
+**to our [Privacy Notice](https://www.coursera.org/about/privacy) and [Terms of Use](https://www.coursera.org/about/terms) (January 1, 2027)**
+
+As a result of the Coursera and Udemy merger we are simplifying our legal entity structure. Effective January 1, 2027, Udemy, Inc. will change its name to Coursera Learning Group Inc. The renamed company will provide both the Coursera and Udemy platforms and services, with the exceptions listed below. Coursera, Inc. will remain the parent company.
+
+| Services and location | Who you contract with |
+| --- | --- |
+| Udemy in India | Udemy India LLP |
+| Coursera in the European Union, or the United Kingdom | If your agreement is with Coursera, Inc., Coursera Learning Group Inc. will replace it as your contracting entity on January 1, 2027. If your agreement is with Coursera Europe B.V., your contracting entity will remain unchanged. |
+| Coursera in Canada | If your agreement is with Coursera, Inc., Coursera Learning Group Inc. will replace it as your contracting entity on January 1, 2027. If your agreement is with Coursera Europe B.V., your contracting entity will remain unchanged. |
+| Coursera in India, South Korea, or Taiwan | Coursera, Inc. |
+| Udemy and Coursera Services in all other countries | Coursera Learning Group Inc. |
+
+*   We’ve combined the Coursera and Udemy privacy notices into a single [Privacy Notice](https://www.coursera.org/about/privacy) and updated it to reflect our new company structure. The restructuring does not significantly change how we handle your personal information. Your privacy rights and choices stay the same.
+*   You don’t need to take any action. The Udemy and Coursera platforms will continue to operate as you have come to expect. You’ll keep access to your accounts, courses, progress, and certificates, and your saved payment details will carry over. Your price, plan, renewal date, refund rights, and dispute resolution terms stay the same.
+*   If you have questions about these changes, email us at [privacy@coursera.org](mailto:privacy@coursera.org) or [Support](https://www.coursera.org/about/contact).
+
+* * *
+
 Terms of Use
 ============
 
 * * *
 
-_Effective: January 1, 2026._
+_Effective: January 1, 2027._
 
 Thank you for using Coursera!
 -----------------------------
 
-Coursera offers products and services provided by Coursera, Inc., our subsidiaries, and our international branches, including Coursera Europe B.V., a limited liability company incorporated in the Netherlands (VAT number NL861937016B01) (collectively, "Coursera," "us," "we," or "our"). These Terms of Use ("Terms") govern your use of our website, apps, and other products and services ("Services"). As some of our Services may be software that is downloaded to your computer, phone, tablet, or other device, you agree that we may automatically update this software, and that these Terms will apply to such updates. Please read these Terms carefully, and [contact us](https://www.coursera.org/about/contact) if you have any questions, requests for information, or complaints. By clicking “I accept” (or for those who have not yet created an account, by using our Services), you agree to be bound by these Terms, including the policies referenced in these Terms. By using our Services, you agree to be bound by these Terms, including the policies referenced in these Terms.
+Coursera offers products and services provided by Coursera Learning Group Inc., our subsidiaries and affiliates (including Coursera, Inc.), and our international branches, including Coursera Europe B.V., a limited liability company incorporated in the Netherlands (VAT number NL861937016B01) (collectively, "Coursera," "us," "we," or "our"). Your contracting entity is set out in Section 14. These Terms of Use ("Terms") govern your use of our website, apps, and other products and services ("Services"). As some of our Services may be software that is downloaded to your computer, phone, tablet, or other device, you agree that we may automatically update this software, and that these Terms will apply to such updates. Please read these Terms carefully, and [contact us](https://www.coursera.org/about/contact) if you have any questions, requests for information, or complaints. By clicking “I accept” (or for those who have not yet created an account, by using our Services), you agree to be bound by these Terms, including the policies referenced in these Terms. By using our Services, you agree to be bound by these Terms, including the policies referenced in these Terms.
 
 **THESE TERMS INCLUDE AN ARBITRATION AGREEMENT, JURY TRIAL WAIVER AND CLASS ACTION WAIVER THAT APPLY TO ALL CLAIMS BROUGHT AGAINST COURSERA. PLEASE READ THEM CAREFULLY AS THEY AFFECT YOUR LEGAL RIGHTS: (1) YOU WILL ONLY BE PERMITTED TO PURSUE DISPUTES OR CLAIMS AND SEEK RELIEF AGAINST US ON AN INDIVIDUAL BASIS, NOT AS A PLAINTIFF OR CLASS MEMBER IN ANY CLASS OR REPRESENTATIVE ACTION OR PROCEEDING AND YOU WAIVE YOUR RIGHT TO PARTICIPATE IN A CLASS ACTION LAWSUIT OR CLASS-WIDE ARBITRATION; AND (2) YOU ARE WAIVING YOUR RIGHT TO PURSUE DISPUTES OR CLAIMS AND SEEK RELIEF IN A COURT OF LAW AND TO HAVE A JURY TRIAL. THE TERMS OF THE ARBITRATION AGREEMENT SHALL NOT APPLY IF UNENFORCEABLE UNDER THE LAWS OF THE COUNTRY IN WHICH YOU RESIDE.**
 
@@ -37,7 +60,7 @@ Subject to these Terms and our Policies, we grant you a limited, personal, non-e
 
 #### Commercial Use
 
-Any use of our Services for commercial purposes is strictly prohibited. Any commercial use must be subject to a separate agreement with Coursera, Inc. Refer to our [Enterprise page](https://www.coursera.org/business) for more information. If you are an organization already using our Services, separate terms apply. These terms do not govern the relationship between your organization and Coursera.
+Any use of our Services for commercial purposes is strictly prohibited. Any commercial use must be subject to a separate agreement with Coursera Learning Group Inc. or one of its affiliates. Refer to our [Enterprise page](https://www.coursera.org/business) for more information. If you are an organization already using our Services, separate terms apply. These terms do not govern the relationship between your organization and Coursera.
 
 2\. Content Offerings
 ---------------------
@@ -52,7 +75,7 @@ Coursera does not grant academic credit for the completion of Content Offerings.
 
 #### Disclaimer of Student-Content Provider Relationship
 
-Except as described in the Degree, MasterTrack, and University Certificate Programs section below, nothing in these Terms or otherwise with respect to your participation in any Content Offerings by Content Providers : (a) establishes any relationship between you and any Content Provider; (b) enrolls or registers you in any Content Provider institution, or in any Content Offering offered by any Content Provider institution; or (c) entitles you to use the resources of any Content Provider institution beyond participation in the Content Offering.
+Except as described in the Degree, MasterTrack, and University Certificate Programs section below, nothing in these Terms or otherwise with respect to your participation in any Content Offerings by Content Providers: (a) establishes any relationship between you and any Content Provider; (b) enrolls or registers you in any Content Provider institution, or in any Content Offering offered by any Content Provider institution; or (c) entitles you to use the resources of any Content Provider institution beyond participation in the Content Offering.
 
 3\. Your Content
 ----------------
@@ -132,21 +155,27 @@ By using our Services, you are warranting that you are not located in, under the
 
 By using our Services, you are warranting that you are not named on, or controlled by anyone named on, any government prohibited, denied, unverified-party, sanctions, debarment, or exclusion list or export-controlled related restricted party list (collectively, “Sanctions Lists”). You will immediately discontinue your use of the Services if you, or a party exercising control over you, are placed on any Sanctions List. You also warrant that you will not export, re-export, or transfer the Services to any country against which the U.S. has embargoed goods or services, or to an entity or person on any Sanctions List, or otherwise use the services in a manner that would be in violation of applicable laws.
 
-Notwithstanding anything to the contrary in these Terms, Coursera may suspend performance of or terminate any further obligations to you, effectively immediately if you are in breach of the obligations in this section or if the continued provision of our Services to you may, in our sole discretion, result in our commercial or reputational harm.
+Notwithstanding anything to the contrary in these Terms, Coursera may suspend performance of or terminate any further obligations to you, effective immediately if you are in breach of the obligations in this section or if the continued provision of our Services to you may, in our sole discretion, result in our commercial or reputational harm.
 
 13\. Indemnification
 --------------------
 
 You agree to indemnify, defend, and hold harmless Coursera from any and all claims, liabilities, expenses, and damages (to the extent attributable to you under the applicable law), including reasonable attorneys' fees and costs, made by any third party related to: (a) your use or attempted use of the Services in violation of these Terms; (b) your violation of any law or rights of any third party; or (c) User Content, including without limitation any claim of infringement or misappropriation of intellectual property or other proprietary rights.
 
-14\. Governing Law and Venue
-----------------------------
+14\. Contracting Entity, Governing Law and Venue
+------------------------------------------------
 
-Except as provided below, the Services are managed by Coursera, Inc. which is located in Santa Clara County, California. You agree that these Terms will be governed by the laws of the State of California, excluding its conflicts of law provisions.
+The Services are managed by Coursera Learning Group Inc. which is located in San Francisco, California. Except as provided below, Coursera Learning Group Inc. is your contracting entity, and you agree that these Terms will be governed by the laws of the State of California, excluding its conflicts of law provisions.
 
 In the event of any dispute that is not subject to binding arbitration, you and Coursera will submit to the personal jurisdiction of and exclusive venue in the federal and state courts located in and serving Santa Clara County, California as the legal forum for any such dispute (except for small claims court actions which may be brought in the county where you reside).
 
-To the extent you are located in the European Union, an EFTA country or the United Kingdom, the Services are managed by Coursera Europe B.V. You agree that these Terms will be governed by the laws of the Netherlands, excluding its conflicts of law provisions.
+To the extent you are located in the European Union, or the United Kingdom, and your agreement was with Coursera, Inc., Coursera Learning Group Inc. is your contracting entity from January 1, 2027. Otherwise Coursera Europe B.V. is your contracting entity, and you agree that these Terms will be governed by the laws of the Netherlands, excluding its conflicts of law provisions.
+
+To the extent you are located in Canada and your agreement was with Coursera, Inc., Coursera Learning Group Inc. is your contracting entity from January 1, 2027. Otherwise, Coursera Europe B.V. is your contracting entity.
+
+To the extent you are located in India, South Korea or Taiwan, your contracting entity is Coursera, Inc.
+
+If you have any questions about your contracting entity, please [contact us](https://www.coursera.org/about/contact).
 
 These Terms shall not deprive you of any mandatory consumer protections under the law of the country to which we direct Services to you, where you have your habitual residence.
 
