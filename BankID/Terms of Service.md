@@ -118,7 +118,13 @@ Disputes arising from the Terms of Use shall be exclusively settled by the court
 
 [Subscribe](https://www.bankid.com/en/business/newsletter-for-businesses#subscribe)
 
-[![](/assets/stock/1400x930/office-sticky-notes.jpg)
+[![](/assets/stock/1400x930/skanna-id-kort_app.jpg)
+
+#### National requirements clarify the use of digital ID cards
+
+2026-12-21
+
+The Swedish Agency for Digital Government (Digg) has introduced common national requirements for verifying digital ID cards in face-to-face interactions.](https://www.bankid.com/en/about-us/news/national-requirements-clarify-the-use-of-digital-id-cards)[![](/assets/stock/1400x930/office-sticky-notes.jpg)
 
 #### Work at BankID
 
@@ -130,10 +136,4 @@ Would you like to be part of a company with an important role in society and hel
 
 2026-11-17
 
-Tomorrow’s security is being built today. We are already working intensively to make digital identification and signing quantum-safe.](https://www.bankid.com/en/about-us/news/safe-today-quantum-safe-tomorrow)[![](/assets/stock/1400x930/kontor_1400x930.jpg)
-
-#### Fraud: A growing business risk
-
-2026-10-28
-
-Fraud targeting businesses no longer rely solely on technical breaches. Instead, they often exploit something much simpler: pretending to be someone else.](https://www.bankid.com/en/about-us/news/fraud-a-growing-business-risk)
+Tomorrow’s security is being built today. We are already working intensively to make digital identification and signing quantum-safe.](https://www.bankid.com/en/about-us/news/safe-today-quantum-safe-tomorrow)
