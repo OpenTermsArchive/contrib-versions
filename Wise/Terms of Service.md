@@ -30,6 +30,8 @@ In this Agreement:
 
 *   **Account Details** means a set of details made available to you for the purpose of receiving funds in your Wise Account as further detailed in Section 12.12 and which may be: (i) issued by Wise Europe SA, are linked to a Wise Europe SA BIC and are identifying your Wise Account as payment account; or (ii) or issued by another financial institution (Wise affiliate or third party) made available to you by Wise, and are an identifier causing payments to be redirected to your account held by Wise (virtual IBAN), so that Wise can credit your account. You can read more about Account Details at this [FAQ page](https://wise.com/help/articles/1SWRjhlFm80nuZirWQ5ha6/how-is-eur-in-my-main-account-managed-by-wise).
     
+*   **Account Statement** means the service by which Wise provides you information on the balance and transactions of your Wise Account.
+    
 *   **API** means the application programming interface provided by Wise, for example, through an API Partner.
     
 *   **API Partner** means a business we have partnered with for Wise to offer our Services through their website, mobile application or similar.
@@ -38,9 +40,17 @@ In this Agreement:
     
 *   **Business Day** means a day other than a Saturday, Sunday or a public holiday in Belgium.
     
-*   **Card** means a card issued on a Wise Account by Wise, either for your Main Account, a Jar, or a Group.
+*   **Card** means a debit card provided by Wise and linked to a Wise Account, either for your Main Account or a Group. The amount of each transaction made using this debit card is debited directly and in full from the linked Wise Account.
+    
+*   **Cash withdrawal in euros** is when you withdraw cash, in euro, from your Wise Account.
+    
+*   **Cash withdrawal in another currency** is when you withdraw cash from your Wise Account in a currency other than the euro.
+    
+*   **Credit Transfer** means a Money Transfer for which Wise transfers, upon the your instruction, a sum of money from your Wise Account to another account, in euros within the SEPA zone.
     
 *   **Chargeback** means the person sending you the money has made a claim to their bank or payment provider that money was sent to you illegitimately, or the payment to Wise fails due to insufficient funds, account closed or any other reason.
+    
+*   **Direct debit** means the process by which you may authorize someone else (the payee) to instruct Wise to transfer a sum of money from your Wise Account to the payee's account. Wise then transfers the amount concerned to the payee on the date or dates agreed between you and the payee. The amount involved may vary.
     
 *   **Intellectual Property** means (i) rights in, and in relation to, any trademarks, logos, patents, registered designs, design rights, copyright and related rights, moral rights, databases, domain names, utility models, and including registrations and applications for, and renewals or extensions of, such rights, and similar or equivalent rights or forms of protection in any part of the world; (ii) rights in the nature of unfair competition rights and to sue for passing off and for past infringement; and (iii) trade secrets, confidentiality and other proprietary rights, including rights to know how and other technical information.
     
@@ -53,6 +63,8 @@ In this Agreement:
 *   **Reversal** or **Reversed** means the funds received by you are reversed, returned or clawed back for any reason. For example, due to insufficient funds or account closure.
     
 *   **Services** means all products, services, content, features, technologies, or functions offered by us and all related websites, applications (including the App), and service models (including the Website and via an API Partner), and including the Wise Account, the currency conversion and Money Transfer offerings.
+    
+*   **Standing order** means the service by which Wise makes regular transfers of a fixed amount, upon your instruction, from your Wise Account to another account.
     
 *   **Third Party Materials** has the meaning given in Section 28.
     
@@ -401,7 +413,7 @@ Accordingly, you should not use our Services, including the Wise Account or the 
 16\. Using or spending funds in your Wise Account: Direct debits
 ----------------------------------------------------------------
 
-**16.1 Direct Debit.** You can set up a direct debit to allow someone else to take money from your Wise Account. This is an agreement between you and a third party. This mandate shall be on the basis of you express consent and signature and the power of attorney to be given must refer expressly to the underlying agreement, which in turn determines the scope of the claims to be subject to the direct debit, with regard to their nature, due date and, if possible, the exact amount. The direct debit can only be legally established if you have been informed of the underlying agreement in advance. You may agree to allow such automatic withdrawal on a recurring or sporadic basis. Examples of automatic payments that can be arranged by you include those that may be called a “billing agreement,” "subscription," "recurring payment,” “reference transaction,” "pre-authorised transfer" or "preapproved payment." In case the execution of the debit order fails due to insufficient funds, we may retry the execution at a later stage.
+**16.1 Direct Debit.** You can set up a direct debit to allow someone else to take money from your Wise Account. This is an agreement between you and a third party. This mandate shall be on the basis of you express consent and signature and the power of attorney to be given must refer expressly to the underlying agreement, which in turn determines the scope of the claims to be subject to the direct debit, with regard to their nature, due date and, if possible, the exact amount. The direct debit can only be legally established if you have been informed of the underlying agreement in advance. You may agree to allow such automatic withdrawal on a recurring or sporadic basis. Examples of automatic payments that can be arranged by you include those that may be called a “standing order”, “billing agreement,” "subscription," "recurring payment,” “reference transaction,” "pre-authorised transfer" or "preapproved payment." In case the execution of the debit order fails due to insufficient funds, we may retry the execution at a later stage.
 
 **16.2** Once your direct debit is cancelled, all future automatic payments under your agreement with that seller will be stopped. If you cancel a direct debit, you may still owe a third party for any goods or services that you receive but have not paid for.
 
