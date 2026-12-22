@@ -61,7 +61,7 @@ This Privacy Policy explains how Maplebear Inc. d/b/a Instacart and Maplebear Ca
 5.  [Prescription Deliveries (Not Available on Instacart White Labels)](#otnotice-section-647d4b00-812a-4137-93af-424523da0f7e)
 6.  [Children’s Privacy](#otnotice-section-51467604-1347-4ab3-9b0c-1b88eb86f8cf)
 7.  [Third-Party Websites](#otnotice-section-89683500-6853-4ad0-b607-200736b8e30a)
-8.  [Information Security](#otnotice-section-INFO-SECURITY-ID-HERE)
+8.  [Information Security](#otnotice-section-188e6e22-8f63-4119-959e-5d3c7b441d41)
 9.  [Cross-Border Transfers](#otnotice-section-c8d4c4d5-bd2d-4edc-84fa-2b2a5dfc04a6)
 10.  [Information Retention](#otnotice-section-47f07923-7130-49af-a650-8a26f0bbacf7)
 11.  [Your Privacy Choices](#otnotice-section-7a345332-a714-4524-a7e2-0f6bb5e9485e)
