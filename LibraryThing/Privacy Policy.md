@@ -5,7 +5,7 @@ Privacy Policy
 
 We take reader privacy very seriously. Reader privacy enjoys special Constitutional protections under US law, and LibraryThing will not cooperate with US law enforcement unless compelled to do so. LibraryThing will not cooperate with non-US law enforcement unless compelled, or if we are convinced the law is at least as just, and applied as justly, as US standards. If you are using LibraryThing from a foreign country with an oppressive government, LibraryThing urges you not to put yourself at risk.
 
-As of June 18, 2026, we have never received a National Security Letter, FISA order, or any other classified request for user information.
+As of December 6, 2026, we have never received a National Security Letter, FISA order, or any other classified request for user information.
 
 ### No Sale of Personal Information
 
@@ -119,6 +119,14 @@ If you have any questions or suggestions about LibraryThing's App Privacy Policy
 LibraryThing allows members to connect to various apps, like Facebook and Twitter, that require application authorization. We will not use this for any purpose other than explicitly agreed to. The data we collect from these apps is used only for authentication purposes, and to post to the services as directed. It is not displayed, transferred, or shared in any way.
 
 LibraryThing does not store any information for Facebook and Twitter except the keys necessary to perform API requests. In other words, all that stuff that Facebook gave companies like Cambridge Analytics, and which they misused, we have never stored and don't store now. We reserve the right to store your Facebook "name."
+
+### The Shelf Read Bot on Bluesky
+
+When someone tags our Bluesky bot on a photo of bookshelves, we download the photo, read the book spines in it, and publish a page showing the post, the photo, the spines and the books. People can tag the bot on photos other people posted, so this may include a photo you posted yourself. We store the photo, the spine images, the text and address of the posts, and the account ID and handle. We use spine images to recognize the same books in other photos. If you tag the bot on a photo you posted, its spine images may also appear elsewhere on LibraryThing, such as on a book's page.
+
+Shelf Read, which finds the books in the photo, uses mostly machine-learning vision models developed by LibraryThing. When those fail or are unsure, we supplement our readings with an external AI service: Anthropic receives a picture of the spine, cut from the photo. Separately, OpenAI receives the text of posts sent to the bot, and of any post being replied to, so the bot can tell what is being asked. We do not send complete photos to either service.
+
+To remove a page you asked for, or one showing a photo you posted, reply "remove this" to the bot's post. Reply "remove me" to remove all of them and stop the bot from processing your posts and photos. Anyone can also use the request form on the page or write to info@librarything.com. When we remove a page, we delete the photo, the spine images and the text of the posts. We keep the account ID, the post addresses and a record of the request, so that we can honor it. If you delete your Bluesky post, we stop showing the page within about an hour and normally remove it within two days. If your Bluesky account asks not to be shown to people who aren't signed in, we hide your pages.
 
 ### As Is
 
