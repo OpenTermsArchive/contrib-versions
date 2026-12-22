@@ -15,8 +15,6 @@ What are Instagram Terms of Use?
 
 I have a different question
 
-We sent a notification in error about a Terms update. There are no changes to the current Terms, and they still apply.
-
 Welcome to Instagram!  
   
 These Terms of Use (or “Terms”) govern your access and use of Instagram, except where we expressly state that separate terms (and not these) apply, and provide information about the Instagram Service (the “Service”), outlined below. The Meta Terms of Service do not apply to this Service.  
