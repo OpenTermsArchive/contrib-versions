@@ -1,6 +1,6 @@
 Privacy Policy
 
-**Version date: 24 August 2026**
+**Version date: 1 December 2026**
 
 _NOTE: We may translate this Privacy Policy into other languages. If there is any difference between the English version and other language versions, then the English version, subject to applicable laws and regulations, shall prevail._
 
@@ -12,7 +12,7 @@ HoYoverse is headquartered in Singapore as Cognosphere Pte. Ltd. ("we", "our", o
 
 We use the term "our services" to collectively describe any of the products or services that directly link to this privacy policy. These include, for example:
 
-· Gaming products like Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd and Tears of Themis;
+· Gaming products like Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Petit Planet, Honkai Impact 3rd and Tears of Themis;
 
 · Non-gaming products such as HoYoverse Account, HoYoPlay, HoYoLab and HoYoCreator; and
 
@@ -537,7 +537,7 @@ The following categories of personal information may be retained for a limited p
 | **Children's Personal Information** | **Purpose of Collection** | **Business Need of Retention** | **Timeframe of Deletion** |
 | Account identifiers, e.g. Account ID and Game UID | To identify the account associated with purchases. | To support potential refund requests and prevent duplicate refunds. | Retained for up to 2 years after the account deletion. |
 | Contact information, e.g. email address | To match refund requests or related customer support inquiries with the relevant account. | To facilitate refund verification, investigate refund claims, and respond to disputes related to transactions made before account deletion. |
-| Third-party platform identifiers, e.g. PSN Online ID, Xbox Gamertag | To identify accounts associated with purchases made through third-party console platforms. | To verify purchase records and process refunds related to transactions conducted through third-party platforms. |
+| Third-party platform identifiers, e.g. PlayStation® Online ID, Xbox Gamertag | To identify accounts associated with purchases made through third-party console platforms. | To verify purchase records and process refunds related to transactions conducted through third-party platforms. |
 | Transaction and payment-related information | To process transactions and support potential refunds for purchases made before account deletion. | For financial reconciliation, fraud prevention, payment security, and investigation of disputes or refund claims. |
 
 _Where verifiable parental consent is not obtained_
@@ -561,7 +561,7 @@ The table below describes the categories of persistent identifiers collected, th
 |     |     |     |     |
 | --- | --- | --- | --- |
 | **Collection Via** | **Persistent Identifier Collected** | **Internal Operation Purpose** | **Technical and Organizational Safeguards** |
-| Appsflyer SDK | GAID, IDFA,<br><br>IDFV | Internal Attribution | Used solely for internal attribution purposes. These identifiers are subject to strict access and technical controls and are not used for user contact, profiling, or advertising. |
+| Appsflyer SDK | GAID, IDFA,<br><br>IDFV, IP Address | Internal Attribution | Used solely for internal attribution purposes. These identifiers are subject to strict access and technical controls and are not used for user contact, profiling, or advertising. |
 | Firebase Analytics SDK | Advertising IDs (including AAID/IDFA) | Internal Attribution | Used solely for internal attribution purposes. These identifiers are subject to strict technical and access controls and are not used for user contact, profiling, or advertising. |
 | Firebase Crashlytics SDK | RFC-4122 UUID,  <br>Crashlytics Install UUID, Firebase Installation ID (FID) | Service Maintenance and Crash Monitoring | Used solely for internal crash monitoring and service maintenance purposes, and not used for user contact, profiling, or advertising. |
 | Firebase Messaging SDK | Firebase Installation ID (FID) | Internal Messaging and Service Operation | Used solely to support internal service functionality and system reliability. The identifier is not used to contact users or for advertising purposes. Access is restricted through technical safeguards, and age-based controls ensure that messaging features are not enabled for users identified as under 13 without verifiable parental consent. |
@@ -570,7 +570,7 @@ The table below describes the categories of persistent identifiers collected, th
 | FB SDK (iOS) – Third-Party Login | IDFA | Support for Internal Operations (Fraud Prevention and Security Verification) | Used solely for fraud prevention and service security purposes. These identifiers are subject to strict access controls and are not used for advertising, attribution, profiling, or cross-service tracking, nor disclosed to third parties for independent use. |
 | Application Self-Collection (Andriod) | GAID, Android ID, Device Fingerprint | Support for Internal Operations (Security, Anti-Abuse, and Fraud Prevention) | Used solely for account security, fraud prevention, anti-cheat, and service integrity protection. These identifiers are subject to strict technical and access controls and are not used for advertising, profiling, cross-service tracking, or independent third-party use. |
 | Self-Collection of iOS SDK | IDFV | Support for Internal Operations (Performance Diagnostics, Debugging, and Stability Analytics) | Used solely for crash diagnostics, device-level error aggregation, and service reliability monitoring. These identifiers are subject to strict technical controls and are not used for advertising, profiling, re-engagement, or cross-service tracking. |
-| Business Event Tracking (Internal Analytics) | Session ID, Device Fingerprints, Device Name | Support for Internal Operations (Service Analytics, Quality Monitoring) | Used solely for internal performance evaluation, stability monitoring, and operational analytics. These identifiers are subject to strict safeguards and are not used for advertising, profiling, re-engagement, or cross-service tracking. |
+| Business Event Tracking (Internal Analytics) | Session ID, Device Fingerprints | Support for Internal Operations (Service Analytics, Quality Monitoring) | Used solely for internal performance evaluation, stability monitoring, and operational analytics. These identifiers are subject to strict safeguards and are not used for advertising, profiling, re-engagement, or cross-service tracking. |
 
 **(v) Data Sharing**
 
