@@ -1,7 +1,7 @@
 WECHAT – ACCEPTABLE USE POLICY
 ==============================
 
-**Last updated:** 2023-08-01
+**Last updated:** 2026-12-21
 
 Welcome to WeChat!
 
@@ -48,7 +48,7 @@ We engage with our users and third-party experts from time to time, to ensure th
 
 1.4 **How we may detect harmful content**
 
-We develop and deploy automated processes to detect and prevent harmful content that breaches this Policy (including content that breaches any applicable laws or regulations) from entering, utilizing or remaining on WeChat, subject to our obligations under applicable laws (including international laws applicable to our affiliates’ services). We may refuse or remove any harmful content available on or transmitted through WeChat in breach of this Policy. You may contact us at [policy@wechat.com](mailto:policy@wechat.com) if you have any questions on the actions taken in accordance with this Section 1.4.
+We develop and deploy automated processes to detect and prevent harmful content that breaches this Policy (including content that breaches any applicable laws or regulations) from entering, utilizing or remaining on WeChat, subject to our obligations under applicable laws (including international laws applicable to our affiliates’ services). We may refuse or remove any harmful content available on or transmitted through WeChat in breach of this Policy. You may contact us at [policy@corp.wechat.com](mailto:policy@corp.wechat.com) if you have any questions on the actions taken in accordance with this Section 1.4.
 
 1.5 **Interoperability with Weixin**
 
@@ -267,7 +267,7 @@ In addition, we do not accept promotional political content from or paid for by 
 12\. HOW TO CONTACT US
 ----------------------
 
-Please contact us at [policy@wechat.com](mailto:policy@wechat.com) to report any breaches (or potential breaches) of this Policy, or if you have any other questions regarding this Policy.
+Please contact us at [policy@corp.wechat.com](mailto:policy@corp.wechat.com) to report any breaches (or potential breaches) of this Policy, or if you have any other questions regarding this Policy.
 
 ADDENDUM FOR USERS SUBJECT TO SOUTH KOREAN JURISDICTION
 -------------------------------------------------------
