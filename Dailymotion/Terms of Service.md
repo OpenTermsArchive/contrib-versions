@@ -11,15 +11,7 @@ If you want to access the main points of our Terms of Use in a simplified way, f
 
 Last update:
 
-June 30, 2026.
-
-The updated Terms take **effect on July 7, 2026**.
-
-If you do not agree with the updated Terms, you may discontinue your use of the Dailymotion Service. By continuing to use the Dailymotion Service after the effective date, you will be deemed to have accepted the updated Terms.
-
-**Summary of changes:** Dailymotion has introduced a new feature called **Stitches**, which enables users to create remixes using your content. You retain full ownership of your original content, and your username will always be displayed on any remix. You may disable this feature at any time through your account settings and/or at the individual video level.
-
-For further information, the previous version of our Terms of Use, which remains in force until July 7, 2026, is available at the following URL: [https://legal.dailymotion.com/en/archive-terms-of-use-outdated/](https://legal.dailymotion.com/en/archive-terms-of-use-outdated/ "https://legal.cms.k8s.dm.gg/en/archive-terms-of-use-outdated/")
+December 22, 2026.
 
 ### **SECTION 1: DESCRIPTION OF THE DAILYMOTION SERVICE**
 
@@ -157,6 +149,12 @@ Some jurisdictions limit or do not allow the disclaimer of warranties or damages
 6.3. Failure to comply with the Terms may result in (i) Your Content being removed and/or (ii) Your Dailymotion Account being deactivated and/or (iii) Your use of the embeddable Dailymotion Video Player being blocked and/or (iv) any elements or data related to Your Content or to Your Dailymotion Account being modified or removed (i.e. allegedly infringing username, metadata considered inappropriate, labels that may be associated with  Content that were not added by the User, etc.) from the Dailymotion Service. Please note that we apply and enforce our service restrictions objectively, fairly, and proportionally, taking into account the rights and interests of everyone involved.
 
 In addition, Dailymotion reserves the right to report any violation of these provisions to applicable legal authorities and You may be personally liable to criminal sanctions applicable to the content in question, in addition to any applicable civil damages depending on the contentious nature of the content.
+
+Dailymotion may suspend, restrict or terminate Your Dailymotion Account, or limit Your access to all or part of the Dailymotion Service (including access without a Dailymotion Account), where it has reasonable grounds to believe that Your use of the Dailymotion Service, including Your viewing, search or interaction activity, (i) breaches the Terms or Dailymotion’s policies, (ii) is abusive, fraudulent or artificial, or (iii) may endanger the safety of minors or of any other person, or suggests the sexualisation or exploitation of minors, or where required by applicable law or a competent authority. Such measures will be proportionate to the seriousness of the situation and, where the risk is serious or urgent, may take effect immediately and without prior notice. Dailymotion will inform You of the measure and the reasons for it, except where applicable law prohibits or exempts this, and You may contest it through the complaint-handling mechanism available on the Dailymotion Service.
+
+Dailymotion may also, in certain countries or for certain categories of users or of Content, make access to all or part of the Dailymotion Service conditional on logging in to a Dailymotion Account, on subscribing to a specific offer, or on using certain applications, in particular to protect minors, prevent abuse or comply with applicable law.
+
+To protect minors, Dailymotion may also limit the visibility, recommendation, monetization or interactive features (such as comments) of Content featuring minors, even where such Content does not breach the Terms.
 
 6.4. Because the Dailymotion Service is not designed as a video back-up service, You are responsible for taking all necessary precautions to safeguard Your video files. Additionally, pursuant to then-current inactive content and accounts rules, we reserve the right to delete Your inactive Content and/or Your Dailymotion Account from our Service.
 
