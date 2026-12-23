@@ -66,6 +66,10 @@ Prohibited Categories
 *   Content designed to deceive the reader into believing that they are reading legitimate editorial content or fact-based news
 *   Could be a cleverly disguised advertisement (with little or no value afforded to the reader) or a piece of propaganda or a hoax
 
+#### Finance Lead Generation
+
+*   No finance lead generation content in countries where this category is prohibited, such as Australia
+
 #### Hate, Violence, or Discrimination
 
 *   Content cannot:
