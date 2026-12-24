@@ -277,7 +277,7 @@ The chart below explains the current controllers for processing your personal in
 |     |     |
 | --- | --- |
 | If you reside outside of the Designated Countries: | **Automattic Inc.**  <br>60 29th Street #343  <br>San Francisco, CA 94110 |
-| If you reside in the Designated Countries: | **Aut O’Mattic A8C Ireland Ltd.**  <br>Grand Canal Dock, 25 Herbert Pl  <br>Dublin, D02 AY86  <br>Ireland  <br>Automattic Inc. is also the controller for some of the processing activities related to Services provided by Aut O’Mattic A8C Ireland Ltd. |
+| If you reside in the Designated Countries: | **Aut O’Mattic A8C Ireland Ltd.**  <br>6th Floor, South Bank House, Barrow Street, Dublin 4, D04 TR29, Ireland  <br>  <br>Automattic Inc. is also the controller for some of the processing activities related to Services provided by Aut O’Mattic A8C Ireland Ltd. |
 
 #### Woo Services
 
@@ -286,7 +286,7 @@ _Woo services include WooCommerce, WooPayments, WooCommerce Shipping, WooCommerc
 |     |     |
 | --- | --- |
 | If you reside outside of the Designated Countries: | **WooCommerce, Inc.**  <br>60 29th Street #343  <br>San Francisco, CA 94110  <br>Automattic Inc. is also the controller for some of the processing activities related to Services provided by WooCommerce, Inc. |
-| If you reside in the Designated Countries: | **WooCommerce Ireland Ltd.**  <br>Grand Canal Dock, 25 Herbert Pl  <br>Dublin, D02 AY86  <br>Ireland  <br>Automattic Inc. and WooCommerce, Inc. are also the joint controllers for some of the processing activities related to Services provided by WooCommerce Ireland Ltd. |
+| If you reside in the Designated Countries: | **WooCommerce Ireland Ltd.**  <br>6th Floor, South Bank House, Barrow Street, Dublin 4, D04 TR29, Ireland  <br>  <br>Automattic Inc. and WooCommerce, Inc. are also the joint controllers for some of the processing activities related to Services provided by WooCommerce Ireland Ltd. |
 
 11\. How to Reach Us
 --------------------
