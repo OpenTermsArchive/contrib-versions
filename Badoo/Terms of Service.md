@@ -130,39 +130,63 @@ Yes. Badoo may also offer users the ability to automatically top-up their Credit
 
 ### How do I cancel automatic renewal of my Premium Services with Badoo?
 
-Premium Services may be provided as automatically-renewing subscriptions (e.g., an automatically renewing one-week subscription, one-month subscription, or three-month subscription.). IF YOU PURCHASE AN AUTOMATICALLY RENEWING SUBSCRIPTION, YOUR SUBSCRIPTION WILL RENEW AT THE END OF THE INITIAL SUBSCRIPTION PERIOD AND EACH SUBSEQUENT RENEWAL PERIOD AT BADOO’S THEN CURRENT PRICE FOR SUCH SUBSCRIPTION, UNLESS YOU CANCEL. To avoid charges for a new subscription period, you must cancel at least twenty four (24) hours before the end of the prior subscription period as described below. Deleting your account or deleting the application from your device DOES NOT cancel your subscription. You will be given notice of changes in the pricing of the Premium Services for which you have subscriptions and an opportunity to cancel. If Badoo Group changes these prices and you do not cancel your subscription, you agree that you will be charged at Badoo Group’s then-current pricing for the subscription.
+Premium Services may be provided as automatically-renewing subscriptions (e.g., an automatically renewing one-week subscription, one-month subscription, or three-month subscription.). IF YOU PURCHASE AN AUTOMATICALLY RENEWING SUBSCRIPTION, YOUR SUBSCRIPTION WILL RENEW AT THE END OF THE INITIAL SUBSCRIPTION PERIOD AND EACH SUBSEQUENT RENEWAL PERIOD AT BADOO’S THEN CURRENT PRICE FOR SUCH SUBSCRIPTION, UNLESS YOU CANCEL. To avoid charges for a new subscription period, you must cancel at least twenty four (24) hours before the end of the prior subscription period as described below (or, if you live in the UK, at any time before renewal, as explained below). Deleting your account or deleting the application from your device DOES NOT cancel your subscription. You will be given notice of changes in the pricing of the Premium Services for which you have subscriptions and an opportunity to cancel. If Badoo Group changes these prices and you do not cancel your subscription, you agree that you will be charged at Badoo Group’s then-current pricing for the subscription. If you live in the UK, additional subscription, renewal, cooling-off and cancellation rights apply to you, as set out in the section below headed “What additional rights do I have if I live in the UK?”.
 
-If you purchased Premium Services or a subscription directly from Badoo Group, you may change your Premium Payment Method via the payment settings option under your profile. If you purchased a subscription directly from Badoo Group or the Google Play Store and you would like to cancel your subscription, you may do this following the instructions in the App – cancelling your Premium Payment Method DOES NOT cancel the subscription. If you purchased a subscription through the Apple App Store, you will need to access your account with Apple and follow instructions to change or cancel your subscription. If you cancel your subscription, you may use your subscription until the end of the period you last paid for, but your subscription will not be renewed when that period expires and you will then no longer be able to use the Premium Services enabled by your subscription.
+If you purchased Premium Services or a subscription directly from Badoo Group, you may change your Premium Payment Method via the payment settings option under your profile. If you purchased a subscription directly from Badoo Group or the Google Play Store and you would like to cancel your subscription, you may do this following the instructions in the App – cancelling your Premium Payment Method DOES NOT cancel the subscription. If you purchased a subscription through the Apple App Store, you will need to access your account with Apple and follow instructions to change or cancel your subscription. Nothing in this subsection restricts your ability to exercise your statutory cancellation or refund rights. If you cancel your subscription, you may use your subscription until the end of the period you last paid for, but your subscription will not be renewed when that period expires and you will then no longer be able to use the Premium Services enabled by your subscription.
 
 Because the Badoo app may be utilised without a subscription, cancelling your Premium Services subscription does not remove your profile from our app. If you wish to fully terminate your account, you must terminate your account as set forth in Section 5.
 
-The Badoo Group operates a global business, and our pricing varies by a number of factors. We frequently offer promotional rates - which can vary based on region, length of subscription, bundle size and more. We also regularly test new features and payment options. The Badoo Group reserves the right, including without prior notice, to limit the available quantity of or discontinue making available any product, feature, service or other offering; to impose conditions on the honouring of any coupon, discount, offer or other promotion; to bar any user from making any transaction; and to refuse to provide any user with any product, service or other offering or to honour any offer.
+The Badoo Group operates a global business, and our pricing varies by a number of factors. We frequently offer promotional rates - which can vary based on region, length of subscription, bundle size and more. We also regularly test new features and payment options. The Badoo Group reserves the right, including without prior notice, to limit the available quantity of or discontinue making available any product, feature, service or other offering; to impose conditions on the honouring of any coupon, discount, offer or other promotion; to bar any user from making any transaction; and to refuse to provide any user with any product, service or other offering or to honour any offer (subject to applicable law).
 
-**Free Trials.** If you sign up for a free trial and do not cancel, your trial may convert into a paid subscription and your Premium Payment Method will be charged at the then-current price for such subscription. Once your free trial converts to a paid subscription, your paid subscription will continue to automatically renew at the end of each period, and your Premium Payment Method will be charged, until you cancel. To avoid charges for a new subscription period, you must cancel before the end of the then-current subscription period or free trial period as described above. Deleting your account or deleting the application from your device does not cancel your free trial. If you have signed up for a free trial on Badoo through the Apple Store or Google Play Store previously, you will not be eligible for another free trial and you will then be automatically signed up to a subscription and charged as described in this paragraph.
+**Free Trials.** If you sign up for a free trial and do not cancel, your trial may convert into a paid subscription and your Premium Payment Method will be charged at the then-current price for such subscription. Where required by applicable law, we will remind you before your free trial converts to a paid subscription and notify you of any applicable cooling-off rights. Once your free trial converts to a paid subscription, your paid subscription will continue to automatically renew at the end of each period, and your Premium Payment Method will be charged, until you cancel. To avoid charges for a new subscription period, you must cancel before the end of the then-current subscription period or free trial period as described above. Deleting your account or deleting the application from your device does not cancel your free trial. If you have signed up for a free trial on Badoo through the Apple Store or Google Play Store previously, you will not be eligible for another free trial and you will then be automatically signed up to a subscription and charged as described in this paragraph. For subscribers residing in the UK, you will only be signed up to, and charged for, a paid subscription where we have shown you the key information about that subscription and you have confirmed your purchase, as described in the UK-specific provisions below.
 
 ### When can I seek a refund?
 
-Generally, all charges for purchases are nonrefundable, and there are no refunds or credits for partially used periods.
+Generally, all charges for purchases are nonrefundable, and there are no refunds or credits for partially used periods. This is subject to any relevant consumer rights under applicable law.
 
 However:
 
-For subscribers residing anywhere outside the US:
+For subscribers residing anywhere outside the US, except where the UK-specific provisions below apply:
 
 Subscribers who purchase weekly subscriptions are entitled to a refund of the price of the subscription (minus the value of any portion of the subscription used at the date the refund is requested) if requested within the first 6 days after the subscription starts.
 
 Subscribers who purchase monthly or longer subscriptions are entitled to a refund of the price of the subscription (minus the value of any portion of the subscription used at the date the refund is requested) if requested within the first 14 days after the subscription starts.
 
-There are no refunds for subscription renewals. Blocked members are not entitled to refunds.
+Except where you exercise a statutory renewal cooling-off right or are otherwise entitled to a refund under applicable law, there are no refunds for subscription renewals and blocked members are not entitled to refunds.
 
 To request a refund:
 
-In addition to cancelling, eligible subscribers must request a refund to receive one.
+In addition to cancelling, eligible subscribers must request a refund to receive one. This does not affect your statutory rights as a consumer under applicable law.
 
 If you subscribed through Google and reside outside the US, refunds are handled by Google, not Badoo. To request a refund, go to the Google Play Store app, select your order history, find the transaction, select “Report a Problem” and submit your refund request.
 
-If you subscribed using your Apple ID, refunds are handled by Apple, (regardless of where you live), not Badoo. To request a refund, go to iTunes, click on your Apple ID, select “Purchase history,” find the transaction and hit “Report Problem”. You can also submit a request at Apple Support.
+If you subscribed using your Apple ID, refunds are handled by Apple, (regardless of where you live), not Badoo. To request a refund, go to iTunes, click on your Apple ID, select “Purchase history,” find the transaction and hit “Report Problem”. You can also submit a request at Apple Support. Nothing in this subsection restricts your ability to exercise your statutory cancellation or refund rights.
 
 For all other purchases: please contact customer support with your order number (you can find the order number in the order confirmation email, or if you purchased from the Google Play Store by logging in to Google Wallet).
+
+**What additional rights do I have if I live in the UK?**
+
+If you live in the UK, the following provisions apply to your subscriptions to Premium Services in addition to the rest of this section 3. You will only be signed up to, and charged for, a paid subscription where we have shown you the key information about that subscription and you have confirmed your purchase. When you purchase a subscription with us, by paying you agree to these Terms and to the service starting immediately. Your minimum total payment is your first payment. We will notify you in advance of any price change, which would only apply from a future renewal, and you may cancel before the new price applies. You will not be liable for any renewal payment before the relevant renewal period has started.
+
+**Cooling-off rights.** Your subscription will continue at the same price and package length until you cancel before renewal, or unless you cancel immediately within the first 14 days.
+
+If you subscribed online or through the app, you can end your subscription online: for subscriptions purchased directly from us, through the instructions in the app; or, if you purchased through a Third Party Store, through your account with that store. If you end your subscription before it renews, it will end at the end of the period you have already paid for and you will not be charged for the renewal.
+
+When you cancel or tell us to stop your subscription renewing, we will send you written confirmation on a durable medium, such as email or in-app notification, acknowledging your decision and stating when your subscription ends. We will send this within 24 hours if you notify us online, or within three working days beginning with the day after you notify us by another method. We will refund any overpayment.
+
+**Initial cooling-off period.** You have the right to cancel your subscription within 14 days of entering into your subscription contract, without giving a reason.
+
+**Renewal cooling-off period.** You also have the right to cancel your subscription within 14 days of: (i) your free trial or introductory discounted subscription period ending and your subscription converting to a paid or higher-priced subscription; or (ii) your subscription automatically renewing for a period of 12 months or longer. We will notify you of your renewal cooling-off rights when they arise, including how to exercise these rights and details of any refund to which you may be entitled.
+
+**Exercising your cooling-off rights.** To exercise your right to cancel during an applicable cooling-off period, you must notify us of your decision to cancel before that period expires. You can do this through the applicable cancellation process described in this section 3 or by contacting customer support via the Feedback page. You do not need to provide a reason for cancelling. Your cancellation is in time if you send your notification before the period expires, even if we process it afterwards.
+
+If you exercise your cooling-off rights, your subscription will end and you will receive any refund to which you are entitled under these Terms or applicable law. Where permitted by law, we may deduct a proportionate amount reflecting the Premium Services already provided to you. Any refund due will be issued without undue delay and within 14 days of us being informed of your decision to cancel, using your original Premium Payment Method, unless you expressly agree otherwise. You will not be charged a fee for receiving your refund.
+
+**Subscription renewal reminders.** We will send you reminder notices in writing (for example by email or in-app message): (i) for subscriptions that renew for periods of less than 12 months (for example, weekly, monthly or three-monthly subscriptions), at least once in every six-month period, 7 days before one of your renewal payments; (ii) for subscriptions that renew for 12 months or longer, 21 days and 7 days before each renewal payment; and (iii) where your subscription begins with a free trial or introductory offer, before your first payment at the full or higher price. You can end your subscription at any time before, and effective from, renewal through the instructions in the app (or, if you purchased through a Third Party Store, through your account with that store) or by contacting us via the Feedback page. You can also cancel, effective immediately, within 14 days of sign-up, within 14 days after your free trial or introductory offer ends, and within 14 days after each renewal of a subscription that renews for 12 months or longer. You may continue to receive essential service communications, including subscription renewal reminders and cooling-off notices, notwithstanding your marketing communication preferences.
+
+Where your account is suspended or terminated due to a breach of the Terms, you will not be entitled to a refund of any payments made, except where required by applicable law, including where you validly exercise any statutory cooling-off or cancellation rights.
+
+Nothing in these Terms limits or excludes your statutory cancellation or refund rights under applicable law. In the event of any conflict between this subsection and any other provision of these Terms, this subsection will take precedence.
 
 ### Can I transfer any of my Premium Services or Credits to another Badoo user?
 
@@ -170,7 +194,7 @@ The Premium Services and Credits are not transferable, whether for free or as a 
 
 ### Do my credits last forever?
 
-No. Unused Credits expire 6 months after the date of purchase (unless the credits are purchased through the Apple App Store). If you delete your account or if your account is terminated by us due to breach of these Terms, you will lose any accumulated credits. If you receive free or promotional credits, we may expire them at any time. Credits are not redeemable for any sum of money or monetary value from us unless we agree otherwise in writing.
+No. Unused Credits expire 6 months after the date of purchase (unless the credits are purchased through the Apple App Store). If you delete your account or if your account is terminated by us due to breach of these Terms, you will lose any accumulated credits. If you receive free or promotional credits, we may expire them at any time. Credits are not redeemable for any sum of money or monetary value from us unless we agree otherwise in writing. This does not affect your statutory rights under applicable law.
 
 ### Bonus credits under Premium Services
 
@@ -204,9 +228,9 @@ Non-registered users are able to access only that portion of Badoo that is publi
 5\. Termination of use by you
 -----------------------------
 
-### They say that you can have too much of a good thing... what do I do if I want to “unregister” myself from Badoo?
+### They say that you can have too much of a good thing… what do I do if I want to “unregister” myself from Badoo?
 
-If you have registered on Badoo, you can terminate your registration at any time by going to the ‘Settings’ control on Badoo when you are logged in and choosing the ‘delete profile’ link. We save your profile information in case you later decide to restore your account. Many users deactivate their accounts for temporary reasons and in doing so expect us to maintain their information until they return to Badoo. You will therefore be able to restore your account and your profile in its entirety within 28 days of de-activating it. Once your registration is terminated, we have the right to delete any related Content that you have submitted or uploaded on to Badoo. For further details, please refer to our [Privacy Policy (opens in new window)](https://badoo.com/en/privacy/).
+If you have registered on Badoo, you can terminate your registration at any time by going to the ‘Settings’ control on Badoo when you are logged in and choosing the ‘delete profile’ link. We save your profile information in case you later decide to restore your account. Many users deactivate their accounts for temporary reasons and in doing so expect us to maintain their information until they return to Badoo. You will therefore be able to restore your account and your profile in its entirety within 28 days of de-activating it. Once your registration is terminated, we have the right to delete any related Content that you have submitted or uploaded on to Badoo. Please see Section 3 for details on subscriptions if you delete your account. For further details, please refer to our [Privacy Policy (opens in new window)](https://badoo.com/en/privacy/).
 
 Content that you have uploaded to Badoo, other than your Profile (such as comments or email messages), may still appear on Badoo following termination of your registration.
 
@@ -217,7 +241,9 @@ Content that you have uploaded to Badoo, other than your Profile (such as commen
 
 You can report any abuse or complain about Content on Badoo by contacting us via [Feedback page](https://badoo.com/terms/feedback), outlining the abuse and or complaint. You can also report a user directly from a profile, by clicking the ‘Report Abuse’ link on their profile, choosing the reason for the complaint and providing us with any additional information you think fit.
 
-We will always try our best to help resolve any issue that you may encounter with our service. If your complaint or dispute remains unresolved, however, you may be eligible to use the [European Commission’s online dispute resolution platform (opens in new window)](https://webgate.ec.europa.eu/odr/main/index.cfm?event=main.home.chooseLanguage).
+We will always try our best to help resolve any issue that you may encounter with our service.
+
+For users residing in the EU, you have additional rights under the Digital Services Act to: (i) access third party out-of-court dispute settlement processes; (ii) seek remedies from the courts in the EU member state in which you live; and (iii) lodge a complaint with your local EU regulatory authority. For users residing in the UK, you have a right under local law to bring a claim for breach of contract if you believe we have breached these Terms by removing, restricting or limiting access to, or distribution of, your Content, or suspending or terminating your account. You can find more information in our [Help Centre (opens in new window)](https://support.badoo.com/hc/en-us).
 
 ### Are other users vetted?
 
@@ -318,4 +344,4 @@ Our registered office is at 1 Blossom Yard, Fourth Floor, London E1 6RS.
 Effective date
 --------------
 
-The Terms were last updated on: 28th October 2025.
+The Terms were last updated on: 22nd December 2026.
