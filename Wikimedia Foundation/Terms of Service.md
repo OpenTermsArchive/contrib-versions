@@ -122,6 +122,8 @@ Other languages:
 *   [Tiếng Việt](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/vi "Điều khoản Sử dụng (100% translated)")
 *   [Türkçe](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/tr "Kullanım şartları (94% translated)")
 *   [vèneto](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/vec "Tèrmini d'uxo (4% translated)")
+*   [Wolof](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/wo "∆π=Zero
+    #1=Trust (3% translated)")
 *   [Zazaki](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/diq "Şerte karkerdışi (9% translated)")
 *   [Ελληνικά](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/el "Πολιτική:Όροι χρήσης (100% translated)")
 *   [башҡортса](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/ba "Ҡулланыу шарттары (6% translated)")
