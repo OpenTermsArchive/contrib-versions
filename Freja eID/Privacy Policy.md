@@ -1,33 +1,33 @@
-Privacy Policy[Kristofer Beetzen](https://frejaeid.com/en/author/vekrbee/)2026-11-17T17:22:49+01:00
+Privacy Policy[Kristofer Beetzen](https://frejaeid.com/en/author/vekrbee/)2026-12-29T16:03:27+01:00
 
 Privacy Policy
 ==============
 
 ### 1\. General
 
-**1.1** This privacy policy (**“Privacy Policy”**) applies when Freja eID Sweden AB, Corp. ID. No. 559110-4806, Box 456, 194 04 UPPLANDS VÄSBY, Sweden (**“Freja eID”**) provides an electronic identification service via the Freja eID mobile application (**“Service”**).
+**1.1** This Privacy Policy (**‘Privacy Policy’**) applies when Freja eID Sweden AB, company registration number 559110-4806, Box 3013, 103 61 Stockholm, Sweden (**‘Freja eID’**), provides an electronic identification service through the Freja eID application (**‘Service’**).
 
 **1.2** You have registered as a user of the Service according to the Terms of Use for the Service. This Privacy Policy constitutes an integral part of the Terms of Use.
 
-**1.3** You should always feel secure when providing personal data to us. This Privacy Policy is designed to show you how your personal data is processed securely in accordance with applicable legislation.
+**1.3** You should always feel secure when providing your personal data to us. Through this Privacy Policy, we aim to explain how we ensure that your personal data is processed in accordance with applicable legislation.
 
 **1.4** When the Service is used, several parties can be involved. This Privacy Policy only applies in relation to the processing performed by Freja eID in its capacity as data controller. Therefore, Freja eID recommends that you also read the privacy policies of the other parties who may be involved in the use of the Service, for example, the parties who provide the services on which you can use your Freja eID.
 
-**1.5** In addition to the requirements set forth in the Terms of Use, you must also accept this Privacy Policy in order to use the Service. When we process your data based on your consent, you always have the right to withdraw your consent without this affecting your options to use the Service in other ways.
+**1.5** To use the Service, you must accept this Privacy Policy in addition to the Terms of Use. When we process your personal data based on your consent, you always have the right to withdraw that consent without affecting your ability to use the Service in other ways.
 
-### 2\. Personal Data Controller and Data Protection Officer
+### 2\. Data Controller and Data Protection Officer
 
-**2.1** A data controller is the entity that determines the purpose and means of the processing of personal data. A data processor is an entity that processes personal data of behalf of the data controller and in accordance with its instructions.
+**2.1** A data controller is an organisation that determines the purposes and means of processing personal data. A data processor is an organisation that processes personal data on behalf of the data controller and in accordance with its instructions.
 
-**2.2** Freja eID is the data controller for the processing of your personal data within the Freja eID service and is responsible for ensuring that such processing is carried out in accordance with applicable legislation.
+**2.2** Freja eID is the data controller for the processing of your personal data within the Freja eID Service. Freja eID is responsible for ensuring that such processing is carried out in accordance with applicable legislation.
 
-**2.3** To the extent that the Service is used in connection with an organisation eID, a valid Freja eID issued to you as a private individual is required. The organisation (for example your employer) acts as a data controller for the data it process in relation to your role within the organisation (for example employment role or memberID). In such cases, Freja eID processes personal data on behalf of the organisation and therefore acts as a data processor.
+**2.3** When Freja eID’s OrgID function is used, you must have a valid Freja eID issued to you as a private individual. In such cases, the organisation (for example, your employer) is the data controller for the processing of personal data relating to your role within the organisation (for example, employment or membership). Freja eID processes personal data on behalf of the organisation and therefore acts as a data processor.
 
-Freja eID remains the data controller for the personal data processed in relation to your private Freja eID.
+Freja eID remains the data controller for the processing of personal data relating to your private Freja eID.
 
-This means that different parties may act as data controllers for different parts of the processing of your personal data.
+This means that different parties may be data controllers for different aspects of the processing of your personal data.
 
-**2.4** Freja eID has appointed Mrs. Mikaela Moen as the Data Privacy Officer (“Data Privacy Officer”). The Data Privacy Officer’s duty is also to monitor that Freja eID processes personal data in accordance with applicable legislation.
+**2.4** Freja eID has appointed Mikaela Moen as Data Privacy Officer (‘Data Protection Officer’). The Data Protection Officer’s responsibilities include monitoring that Freja eID’s processing of personal data complies with applicable legislation.
 
 The Data Protection Officer’s contact information is:
 
@@ -36,157 +36,155 @@ The Data Protection Officer’s contact information is:
 
 ### 3\. How We Process Your Personal Data
 
-**3.1** Freja eID will process your personal data for the following purposes and for the following legal reasons.
+**3.1** Freja eID processes your personal data for the following purposes and on the following legal bases.
 
-**3.2** You can withdraw your consent regarding Freja at any time, in accordance with point 1.5, by notifying Freja eID in written form.
+**3.2** In accordance with point 1.5, you may withdraw your consent at any time by notifying Freja eID in written form.
 
-**3.3** Freja eID shall not process your personal information for automated decision-making or profiling.
+**3.3** Freja eID does not process your personal data for automated decision-making or profiling.
 
-**3.4** In addition to accepting the Terms of Use and this Privacy Policy, you can choose to give consent for certain personal data processing as described below. The legal basis for us to process this data will be your explicit consent.
+**3.4** In addition to accepting the Terms of Use and this Privacy Policy, you may choose to consent to certain processing of personal data, as described below. The legal basis for such processing is your explicit consent.
 
-In other cases, where for example you are expected by an employer to use your Freja eID as a work tool, we will instead process your personal data as a personal data processor on behalf of your employer (see 2.2), and the legal basis for processing will then be your employment contract with the employer. The legal basis for certain processing in the service is shown below.
+In other cases, for example when your employer requires you to use Freja eID at work, we process personal data as a data processor on behalf of your employer. The legal basis for this processing is the employment contract between you and your employer.
 
-If you start with only using Freja as an Organisation ID or employee ID and later start using Freja for other purposes, then Freja will be both a personal data processor and a personal data controller, depending on if you are using a service connected to your employer or a private service. For the private services, the legal basis applies as shown below.
+The legal bases for the different processing activities within the Service are set out below.
 
-**3.5** Freja eID is available at different trust levels (Basic, Added ID document and Plus). You will be able to see what trust level you are in the mobile application. If you try to access a service at a higher level than you have, you will need to upgrade to the corresponding level in order to access that service.
+**3.5** Freja is available at different levels of assurance: Basic, Added ID Document and Freja+. You can see your current level of assurance in the app. If a service requires a higher level of assurance than you currently have, you must upgrade Freja to that level before you can use the service.
 
 **Freja eID Basic**
 
 For access to services that do not require your identity to be verified and only requires an email address.
 
-**Freja eID with an added ID document and Freja eID+**
+**Freja eID with an added ID document and Freja+**
 
-Some services require that your identity be verified when you use Freja to access their services or when you make electronic signatures with them.
+Some services require your identity to be verified when you use Freja eID to access their services or make electronic signatures.
 
-In addition to the information processed for Freja Basic, the sections “Freja with an added ID document” and “Freja eID+” apply. Freja eID+ is issued get after you have completed an additional identity verification, either through a physical check at an Freja eID agent or by having your identity verified using a biometric ID document during registration. In this regard, biometric IDs are taken to mean passports and national ID cards (from EU/EEA countries only) with an embedded, NFC-readable chip.
+In addition to the personal data processed for Freja eID Basic, the sections ‘Freja eID with an Added ID’ and ‘Freja+’ also apply. Freja+ is issued after your identity has been verified using a biometric ID document during registration.
 
-**3.6** Below you will find how we process personal data at different trust levels, from lowest (Basic) to highest (Plus). Information collected at a lower trust level is also processed at a higher trust level.
+In this context, biometric ID documents refer to passports and national ID cards (from EU/EEA countries only) with an embedded, NFC-readable chip.
 
-### Data usage for the Service in General
+**3.6** Below you will find information about how we process personal data at different levels of assurance, from the lowest (Basic) to the highest (Freja+). Information collected at a lower level of assurance is also processed at a higher level.
 
-**Purpose:** For providing, administering, developing and adapting the Service, and allowing for support and customer service for you as a user.
+### For the Service in General
 
-**Legal Basis**: The processing is necessary to fulfil the agreement with you as a user.
+**Purpose:** To provide, administer, develop and adapt the Service, as well as to enable support, customer service and the provision of essential information to you as a user.
 
-**Data used for Basic users**:
+**Legal Basis**: Processing is necessary to provide the Service and fulfil the agreement with you as a user.
+
+**Personal data processed – Basic**:
 
 *   Email address(es) (one mandatory, two optional)
 *   Information about your device such as the manufacturer, model, OS version and time of use
-*   Unique personal identifier (UPI), which is an ID number created by Freja and can be shared with relying parties
+*   Unique personal identifier (UPI), an ID number created by Freja and can be shared with Relying Parties
 
-**Personal data processing – Added ID document and Freja+ beyond the Basic level**:
+**Personal data processed – Freja eID with an added ID and Freja+**:
 
 *   Name and gender
 *   Country
 *   Personal identity designation such as, for example, personal identity number, coordination number, civic registration number, or social security number
 *   Address (only for people with a Swedish personnummer or a verified coordination number)
-*   Image of your ID document
-*   ID document number
-*   ID document expiry date
+*   Image of your ID
+*   ID number
+*   ID expiry date
 *   High resolution image of your passport (if you registered with one)
-*   Unique personal identifier (UPI), which is an ID number created by Freja and can be shared with relying parties
-*   Where, when, and by whom you were vetted physically (only for Freja+)
-*   Other information that may be found in the passport’s data fields from certain countries
+*   Unique personal identifier (UPI), an ID number created by Freja and can be shared with Relying Parties
+*   Other information that may be contained in the passport data fields from certain countries
 
 —
 
-**Purpose:** To be able to identify yourself physically and to other individuals with your eID.
+**Purpose:** To enable you to identify yourself in physical situations using your digital ID and prove your identity to other individuals.
 
-**Legal Basis**: The processing is necessary to fulfil the agreement with you as a user
+**Legal Basis**: Processing is necessary to provide the Service and fulfil the agreement with you as a user.
 
-**Data used for users with an added ID document and Freja+**:
+**Personal data processed – Freja eID with an added ID and Freja+**:
 
 *   Image of your face
 
 —
 
-**Purpose:** We provide a transaction history for you, so you can monitor where and when your eID was used.
+**Purpose:** To provide you with a transaction history so that you can check when and where your electronic identification has been used.
 
-**Legal Basis**: The processing is necessary to fulfil the agreement with you as a user.
+**Legal Basis**: Processing is necessary to provide the Service and fulfil the agreement with you as a user.
 
-**Data used for all users:**
+**Personal data processed – All users:**
 
-*   Transaction history from when you identified yourself or signed with your eID, which service it was, at what time and which data you agreed to share
+*   History of occasions when you have identified yourself or signed something using your electronic identification, including the service involved, the time of the transaction and the personal data you consented to share with that service
 
 ### For Secure Verification of Your Identity
 
-**Purpose:** To ensure that the person who registered in the Freja eID mobile application is a living person and is the same person as the ID document holder.
+**Purpose:** To ensure that the person registering with Freja is the same person as the holder of the ID document and that a living person is undergoing the verification process.
 
-**Legal Basis**: The processing is necessary to fulfil the agreement with you as a user.
+**Legal Basis**: Processing is necessary to provide the Service and fulfil the agreement with you as a user.
 
-**Data used for users with an added ID document and Freja+**:
+**Personal data processed – Freja eID with an added ID and Freja+**:
 
 *   Image of your face
-*   Video capture of face during taking of the ID photo
-*   Where, when, and by whom you were vetted physically (only for Freja+)
+*   Video recording of your face during the capture of your ID photo
 
 —
 
-**Purpose**: Restoring your PIN code and account in the event of a loss.
+**Purpose**: To enable the recovery of your eID if you lose the only device on which you have the app installed.
 
-**Legal Basis**: The processing is necessary to fulfil the agreement with you as a user.
+**Legal Basis**: Processing is necessary to provide the Service and fulfil the agreement with you as a user.
 
-**Data used for users with an added ID document and Freja+**:
+**Personal data processed – Freja eID with an added ID and Freja+**:
 
 *   Image of your face
-*   Video capture of face during taking of the ID photo
-*   Where, when, and by whom you were vetted physically (only for Freja+)
+*   Video recording of your face during the capture of your ID photo
 
 —
 
-**Purpose:** To enable an extra step of verification when identifying yourself.
+**Purpose:** To enable an additional security check to ensure that it is really you who is using your Freja eID.
 
-**Legal Basis**: The processing is necessary to fulfil the agreement with you as a user.
+**Legal Basis**: Processing is necessary to provide the Service and fulfil the agreement with you as a user.
 
-**Data used for users with an added ID document and Freja+**:
+**Personal data processed – Freja eID with an added ID and Freja+**:
 
 *   Image of your face
 *   Video capture of face during taking of the ID photo
-*   Where, when, and by whom you were vetted physically (only for Freja+)
 
 —
 
-**Purpose:** To enable the activation of Freja OrgID on a work phone where the organisation has enabled such a function for its users. This as an alternative to activating the work phone with Freja on a private phone using a QR code.
+**Purpose:** To enable the activation of Freja OrgID on a work phone when the organisation has enabled this function for its users. This is an alternative to activating OrgID on the work phone using Freja on a private phone and a QR code.
 
-**Legal Basis**: The processing is necessary to provide the service and fulfill the agreement with you as a user, as well as your consent since there is an alternative to activate the work phone without this method.
+**Legal Basis**: Processing is necessary to provide the Service and fulfil the agreement with you as a user. The processing is also based on your consent, as an alternative method is available for activating the work phone without using this method.
 
-**Data used for users with an added ID document and Freja+**:
+**Personal data processed – Freja eID with an added ID and Freja+**:
 
 *   Image of your face
 *   Video capture of face during taking of the ID photo
-*   Where, when, and by whom you were vetted physically (only for Freja+)
 
-### For Sharing Personal Data with a Third Party
+### For Sharing Personal Data with Third Parties
 
-**Purpose:** Identifying yourself means you need to share some personal data to a third party. You will always approve this in the app before sharing. If you decline, no data is shared.
+**Purpose:** When you identify yourself using Freja, certain personal data may need to be shared with a third party. You are always given the opportunity to approve which information is shared in the app. If you do not approve the sharing, no information is disclosed.
 
-**Legal Basis:** Explicit consent from you as a user. You are informed about what data will be shared with the third party and you need to consent to sharing.
+**Legal Basis:** Your explicit consent. Each item of personal data requested by the third party is shown to you, and you can consent to sharing it.
 
-**Data used for Basic Users**:
+**Personal data processed – Basic**:
 
 *   Email address
 
-**Data used for users with an added ID document and Freja+:**
+**Personal data processed – Freja eID with an added ID and Freja+**:
 
 *   Personal identity designation such as, for example, personal identity number, coordination number, civic registration number, or social security number
-*   Unique personal identifier (UPI), which is an ID number created by Freja and can be shared with relying parties
+*   Unique personal identifier (UPI), an ID number created by Freja and can be shared with relying parties
 *   Country
 *   Date of birth
 *   Name and surname
-*   ID photo taken with Freja eID
+*   ID photo taken using Freja
 *   Address
 *   Gender
-*   Image of ID document
+*   Image of ID
 *   Mobile device IP address
-*   Passport data (including: photo, name and surname, date of birth, place of birth, nationality, civil registration no, gender, document type, country and place of issuance, address, serial no, issuance and expiration date, data source)
+*   Passport data (including: photograph, name and surname, date of birth, place of birth, nationality, civil registration number (or equivalent, if applicable), gender, ID type, country and place of issuance, address, serial number, date of issue, date of expiry, and data source)
+    
 
-### Identifying with the Freja ID Card
+### Identification Using the Freja ID Card
 
-**Purpose**: Identifying yourself physically with the Freja ID card and allowing a controller to verify ID card data by scanning your QR code with another Freja app. The information from your ID card is temporarily shared in the controller’s Freja app.
+**Purpose**: To enable you to identify yourself in person using the Freja ID card and allow an ID checker to verify information from the Freja ID card in another Freja app by scanning your QR code. Information displayed on your digital ID card is temporarily shared with the ID checker’s Freja app.
 
-**Legal basis**: The processing is necessary to fulfil the agreement with you as a user.
+**Legal basis**: Processing is necessary to provide the Service and fulfil the agreement with you as a user.
 
-**Data used for users with an added ID document and Freja+:**
+**Personal data processed – Freja eID with an added ID and Freja+**:
 
 *   Personal identity designation such as, for example, personal identity number, coordination number, civic registration number, or social security number
 *   Image of your face
@@ -196,31 +194,31 @@ In addition to the information processed for Freja Basic, the sections “Freja 
 
 —
 
-**Purpose:** Allowing a controller to verify the validity of the Freja ID card via the Freja control portal by scanning your QR code or entering your personnummer.
+**Purpose:** To allow an ID checker to verify the validity of the Freja ID card through Freja’s verification portal by scanning your QR code or entering your personal identity number.
 
-**Legal basis**: The processing is necessary to fulfil the agreement with you as a user.
+**Legal basis**: Processing is necessary to provide the Service and fulfil the agreement with you as a user.
 
-**Data used for users with an added ID document and Freja+:**
-
-*   Personal identity designation such as, for example, personal identity number, coordination number, civic registration number, or social security number.
-
-—
-
-**Purpose:** To allow a controller to get your personal number with a cash registry or store scanner via the QR-code.
-
-**Legal basis**: The processing is necessary to fulfil the agreement with you as a user.
-
-**Data used for users with an added ID document and Freja+:**
+**Personal data processed – Freja eID with an added ID and Freja+**:
 
 *   Personal identity designation such as, for example, personal identity number, coordination number, civic registration number, or social security number.
 
 —
 
-**Purpose:** If you choose to add your Freja ID card to a Samsung Wallet then you allow for a controller to verify it by the methods described above.
+**Purpose:** To allow an ID checker to retrieve your personal identity number using a cash register system or store scanner by scanning the QR code.
 
-**Legal basis**: The processing is necessary to fulfil the agreement with you as a user.
+**Legal basis**: Processing is necessary to provide the Service and fulfil the agreement with you as a user.
 
-**Data used for users with an added ID document and Freja+:**
+**Personal data processed – Freja eID with an added ID and Freja+**:
+
+*   Personal identity designation such as, for example, personal identity number, coordination number, civic registration number, or social security number.
+
+—
+
+**Purpose:** If you choose to add your digital ID card from Freja to Samsung Wallet, an ID checker can verify the card using the methods described above.
+
+**Legal basis**: Processing is necessary to provide the Service and fulfil the agreement with you as a user.
+
+**Personal data processed – Freja eID with an added ID and Freja+**:
 
 *   Personal identity designation such as, for example, personal identity number, coordination number, civic registration number, or social security number.
 *   Image of your face
@@ -228,51 +226,43 @@ In addition to the information processed for Freja Basic, the sections “Freja 
 *   Age
 *   Name and surname
 
-### Identifying via the ‘Share Data’ Feature
+### Identification Using the ‘Share Data’ Feature
 
-**Purpose:** If you choose to use the Share your data feature from the home screen of the app the following personal data is shared with the receiver.
+**Purpose:** If you choose to use the ‘Share Your Data’ feature from the app’s home screen, the following personal data will be shared with the recipient.
 
-**Legal basis**: The processing is necessary to fulfil the agreement with you as a user.
+**Legal basis**: Processing is necessary to provide the Service and fulfil the agreement with you as a user.
 
-**Data used for users with an added ID document and Freja+:**
+**Personal data processed – Freja eID with an added ID and Freja+**:
 
 *   Name and surname
 *   Image of your face
 *   Age
-*   ID document type used to verify your identity in Freja
+*   ID type used to verify your identity in Freja
 
 ### For Organisation ID
 
-**Purpose:** This section only applies if an employer requires that you as an employee should identify yourself with Freja eID related to your work.
+**Purpose:** This processing purpose applies only when an employer wants employees to be able to identify themselves in their professional roles using Freja.
 
 **Legal basis**:
 
 *   Employment contract between you and your employer
-*   Freja eID agreement with your employer on providing Organisation eID for processing employee data
+*   Freja eID’s agreement with your employer regarding the provision of service identification and the processing of employees’ personal data
 
-**Data used for users with an added ID document and Freja+:**
+**Personal data processed – Freja eID with an added ID and Freja+**:
 
-*   Data related to your employment and the data your employer is the personal data controller for, such as your employment number or work email address.
-
-### For Geographic Location
-
-**Purpose**: Providing information about the nearest Freja eID agent for physical vetting of your ID document.
-
-**Legal basis**: Consent from you as a user.
-
-**Data used for Basic Users:** Geographic location so you can find your way to a Freja eID agent.
+*   Personal data relating to your employment for which your employer is the data controller, such as your employee number, username within the organisation or work email address.
 
 ### For Information and Marketing
 
-**Purpose:** Enable targeted marketing to you as a user of the Service and Freja eID’s similar services via regular mail, email, SMS or the application (including market and customer analyses and market research)  
-**Legal basis:** Consent from you as a user.
+**Purpose:** To enable targeted marketing of the Service and similar services provided by Freja eID through regular mail, email, SMS or the app. This also includes marketing and customer analyses, as well as market research.  
+**Legal basis:** Your consent as a user
 
-**Data used for Basic Users:**
+**Personal data processed – Basic**:
 
 *   Email address(es) (one mandatory, two optional)
 *   Telephone number (three optional)
 
-**Data used for users with an added ID document and Freja+:**
+**Personal data processed – Freja eID with an added ID and Freja+**:
 
 *   Name and surname
 *   Personal identity designation such as, for example, personal identity number, coordination number, civic registration number, or social security number
@@ -280,47 +270,43 @@ In addition to the information processed for Freja Basic, the sections “Freja 
 *   Address
 *   Gender
 
-_\* In addition to personal data stated in the table, we collect completely anonymised information about where Freja eID is used for physical identification in order to improve the service. No personal information is saved and you cannot be tracked based on this. You can turn off geographical location for Freja without any changes to the app, except that you would not be able to find Freja agents via the map anymore._
+**3.7 Processing Your ID Photo**
 
-**3.7 Processing your ID photo**
+The ID photo you take during registration with Freja is used for strong verification of your identity and is compared with the portrait photograph on your ID. The ID photo may also be used to verify your identity in situations where this is considered to increase identification security, for example if you want to reset your PIN in Freja or add an additional layer of security. This is done at your initiative and with your explicit consent each time. Your ID photo may also be used if you want to recover Freja on a new device. The ID photo taken during registration may be shared with your explicit consent.
 
-The ID photo you take in when registering with Freja is used for strong verification of your identity and is compared with the portrait image on your ID document. The ID photo can also be used to validate your identity in situations where this can be considered to increase the security of the identification such as when you wish to reset your PIN in Freja or add an extra layer of security. This is done on your initiative and with your explicit consent each time. Your ID photo image can also be used if you want to reset Freja on a new device. The ID photo you took when registering may be shared with your express consent.
+Your ID photo is also used on Freja’s digital ID card and is displayed to an ID checker when you present the card. To open the digital ID card, you must enter your Freja PIN or use biometric authentication if you have enabled it in the app. The photograph, together with other personal data (see above in section 3.6), can be shared with an ID checker through the QR code on the digital ID card. Your ID photo may also be shared with an ID checker using the “Share Your Data” feature on the app’s home screen.
 
-Your ID photo is also used in the digital ID-card of Freja and exposed to a controller when you show it to such a person. The opening of the ID-card is dependent on you entering your Freja PIN (or generate PIN via biometrics if you have this activated). From the ID-card the image along with other personal data (see table) can be shared to a controller via the QR-code. The ID-photo can also be shared to a controller via the Share your data feature from the home screen.
+**3.8 Age and Processing of Minors’ Personal Data**
 
-**3.8 Age and Handling of Minors’ Personal Data**
+The Service is available to individuals from the age of five. For children under the age of 13, the consent of a legal guardian is required.
 
-The service is available for individuals from the age of five. Parental consent is required for individuals under 13 years old.
-
-Parents of children under five years old can use Freja for certain e-services to read and send the child’s passport information to, for example, a government authority.
+Legal guardians of children under the age of five may use Freja in certain e-services to read and share the child’s passport information with, for example, a government authority.
 
 **3.9 Country-Specific Information**
 
-Freja can be used to create an e-ID from a large number of countries, and a current list of supported countries is [available here](https://org.frejaeid.com/en/an-e-id-for-foreign-citizens/).
+Freja can be used to create an electronic identity using ID documents from a large number of countries. An up-to-date list of supported countries is [available here](https://org.frejaeid.com/en/an-e-id-for-foreign-citizens/).
 
-The processing of personal data, as specified in section 3.6, is the same for all these countries, but there are local variations in how personal identity numbers are defined, and some countries do not have personal identity numbers at all. The data contained in passports may also vary between countries, and Freja reads the data available in the passport’s data fields. No such data is shared without the user’s explicit consent.
+The processing of personal data described in section 3.6 is the same for all these countries. However, there are local variations in how personal identity designations are defined, and some countries do not use such designations at all. The information contained in passports may also vary between countries, and Freja reads the information available in the passport’s data fields. No such information is shared without the user’s explicit consent.
 
-For users with a Swedish personal identity number or a verified coordination number, personal data is cross-checked against SPAR (the National Address Register).
+For users with a Swedish personal identity number or verified coordination number, personal data is checked against SPAR (the Swedish Population Address Register).
 
-For users obtaining Freja Plus with a driver’s license or an ID card issued by the Swedish Tax Agency, a physical ID verification is required at a store that acts as an agent for ATG (Aktiebolaget Trav och Galopp), which handles some of your personal data during the ID verification process.
+### 4\. How Long We Retain Your Personal Data
 
-### 4\. How Long Your Personal Data Is Stored
+**4.1** Your personal data is retained only for as long as necessary to fulfil the purposes for which it was collected in accordance with this Privacy Policy and to comply with legal and other regulatory requirements. Normally, your personal data is retained for ten years in accordance with applicable regulations.
 
-**4.1** Your personal data is stored as long as is needed to fulfil the objectives that require the data to be collected in accordance with this Privacy Policy and to comply with laws and regulatory requirements. Normally your personal data is stored for ten years in order for us to comply with the regulations. For information about how we store your health data related to the Covid Certificate, please see section 3.8.
+**4.2** You may stop using the Service at any time by selecting ‘Delete Account’ or an equivalent function and blocking the Service in accordance with Freja eID’s instructions. Freja eID does not retain your personal data after you have stopped using the Service in accordance with this section 4.2, unless retention is required to comply with applicable regulations or legal requirements, or to protect Freja eID’s legal interests, for example in connection with ongoing legal proceedings.
 
-**4.2** At any time, you may cancel use of the Service by selecting “Deregister account” or a similar function in the Service and block the Service according to the instructions provided by Freja eID. Freja eID does not retain your personal data after you have cancelled use of the Service according to this section 4.2, unless it is required by law or to protect Freja eID’s legitimate interests, for example, in case of a legal proceeding.
+### 5\. Who We Share Your Personal Data With
 
-### 5\. Who Your Personal Data Is Shared With
+**5.1** Freja eID shares your personal data with the parties with whom you have consented to share the information when identifying yourself using Freja. These are defined as third parties or, specifically in the context of Freja, Relying Parties as described in the Terms of Use. If you do not consent to sharing your information, no information will be shared.
 
-**5.1** Freja eID will share your personal data with the parties you consent to sharing with, when identifying yourself with Freja eID. These are defined as third parties or specifically for Freja eID, Relying Parties as stated in the Terms of Use. If you do not consent to sharing your data, nothing will be shared.
+Your personal data may also be shared through the digital ID card with individuals, representatives of Relying Parties, shops or other organisations where you choose to identify yourself in person using the digital ID card. Your information may also be shared through the ‘Share Data’ feature on the app’s home screen.
 
-Your data can also be shared via the digital ID-card to individuals or representatives of relying parties, stores or other establishments where you choose to physiclaly idenify yourself with the ID-card. Your data can also be shared via the Share your data feature from the home screen.
+**5.2** In certain circumstances, we share your personal data with sub-processors that provide services and support related to the Service, as well as with companies within the group. The recipients process the information for the purposes described in section 3 above.
 
-**5.2** In certain situations, we share your information with sub-processors. They provide services and support related to the Service and group companies, for use by the recipient in order to fulfill the purposes of the processing of your personal data specified in item 3 above.
+We disclose personal identity numbers, passport numbers or national ID card serial numbers, as well as expiry dates, to the Swedish Police Authority to verify the information against its registers of passports and national ID documents. These checks apply only to users in Sweden.
 
-To 46elks AB, we provide the civil registration number, driving licence number and expiry date for lookups in the Swedish Transport Agency’s register. We provide the Swedish Police with the civil registration number, passport or national ID serial number and expiry date to enter in the Police Authority’s register for Swedish passports and ID documents. To AB Trav och Galopp, we provide the civil registration number, name, surname, ID document type, picture and serial number when registering for Freja eID Plus. These checks only apply to users in Sweden.
-
-**5.3** We can disclose your personal information to law enforcement authorities if required by law or government decision. Such disclosure may be made, for example, in criminal investigations, suspicion of identity-related crime, or based on the decision of a court or prosecutor. Extradition can also be done if it is required to fulfil a legal obligation that is incumbent on us under applicable legislation.
+**5.3** We may disclose your personal data to law enforcement authorities if required by law or an authority’s decision. Such disclosure may occur, for example, in connection with criminal investigations, suspected identity-related crime or decisions by courts or prosecutors. Personal data may also be disclosed when necessary to fulfil our legal obligations under applicable legislation.
 
 ### 6\. Transfer of Personal Data to Third Countries
 
@@ -328,50 +314,58 @@ Freja eID will not transfer your personal data to any country outside the EU/EEA
 
 ### 7\. Your Rights
 
-**7.1** Freja eID, in its capacity as the data controller, is responsible for ensuring that your personal data is processed in accordance with applicable law.
+**7.1** In its capacity as data controller, Freja eID is responsible for ensuring that your personal data is processed in accordance with applicable legislation.
 
-**7.2** Freja eID shall, at your request or on its own initiative, correct, de-identify, delete or complete information that is determined to be incorrect, incomplete or misleading.
+**7.2** Freja eID will, at your request or on its own initiative, correct, de-identify, delete or complete personal data found to be inaccurate, incomplete or misleading.
 
-**7.3** You have the right to require from Freja eID access, correction or deletion of your personal data (for example, if deletion is required according to applicable legislation), request restrictions on the continued processing of your personal data as well as the right to object to data processing (for example, if you question whether the personal data is correct or if the processing is legal). Freja eID shall notify each recipient regarding which personal data has been removed according to item 5 above if any corrections or deletions of the information as well as restrictions on further processing of the information occur according to item 7.
+**7.3** You have the right to request access to your personal data and to have inaccurate information corrected or personal data deleted in accordance with applicable legislation. You also have the right to request restrictions on the processing of your personal data and to object to the processing, for example if you question the accuracy of the information or the lawfulness of the processing. Freja eID will notify recipients to whom your personal data has been disclosed under section 5 of any corrections, deletions or restrictions on processing in accordance with applicable legislation.
 
-**7.4** You are entitled to data portability, in other words, the right under certain circumstances to receive and transfer your personal data to another data controller in a structured, generally usable and machine-readable format.
+**7.4** You have the right to data portability, meaning the right, under certain conditions, to receive and transfer your personal data to another data controller in a structured, commonly used and machine-readable format.
 
-**7.5** Freja eID may process your personal data for direct marketing to you if you have consented to this. If you do not want Freja eID to use your personal data for direct marketing, you have the right to provide written notification of this to Freja eID at any time. Once Freja eID has received your notification, Freja eID shall cease processing your personal data for marketing purposes.
+**7.5** Freja eID may process your personal data for direct marketing purposes, but only if you have consented to such processing. If you have provided consent, you have the right to notify Freja eID in writing at any time that you wish the processing to stop. Once Freja eID has received your notification, we will cease processing your personal data for marketing purposes as soon as possible.
 
-**7.6** Once per calendar year, you are entitled to obtain an extract from the registry of Freja eID, free of charge with a signed, written request, indicating which personal data about you has been recorded, the purposes of processing the data and the recipients who have received the data or will receive the data. You are also entitled to receive information in the extract from the registry regarding where the data was collected, if the personal data was not collected from you directly, the occurrence of automated decision-making (including profiling) as well as the anticipated period during which the data will be stored or the criteria that are used to determine this period. Furthermore, you are also entitled, with the abstract from the registry, to receive information about your other rights as specified in section 7.
+**7.6** You have the right, once per calendar year, to obtain a copy of the personal data held about you in Freja eID’s records free of charge by submitting a signed written request. This copy will include information about the personal data registered about you, the purposes of processing and the recipients to whom the data has been or will be disclosed.
 
-**7.7** You are entitled to submit complaints regarding Freja eID’s processing of your personal data to your national data protection authority.
+You also have the right to receive information about the source of the data, if the personal data was not collected directly from you, the existence of automated decision-making (including profiling), and the anticipated period for which the data will be stored or the criteria used to determine that period.
 
-**7.8** Freja eID Sweden AB is a company registered in Sweden, and the Swedish data protection authority is IMY – the Swedish Authority for Privacy Protection.
+Furthermore, you have the right to receive information about your other rights described in this section 7.
+
+**7.7** You have the right to lodge a complaint with your national data protection authority regarding Freja eID’s processing of your personal data.
+
+**7.8** Freja eID Sweden AB is a company registered in Sweden. The Swedish data protection authority is the Swedish Authority for Privacy Protection (Integritetsskyddsmyndigheten, IMY).
 
 ### 8\. Personal Data of Children
 
-Children have the right to protection when using e-services, and a verified age check may restrict unwanted access to services directed at children. Children’s personal data is extra sensitive and Freja eID provides children with clear information about what the service entails. Freja eID continuously improves information, controls and protective measures adapted for children as well as guardians’ opportunities to give consent and manage the Service for their children.
+Children have the right to special protection when using digital services. Verifying a user’s age can help prevent children from accessing services that are not intended for them.
 
-Freja eID is available for children from the age of five, with the guardian’s consent to the processing of the children´s personal data. Children from the age of 13 may, according to current data protection legislation, give their own consent.
+Children’s personal data requires particular protection. Freja therefore provides children with clear information about the Service and continuously develops information, controls and safeguards adapted to children. We also work to improve legal guardians’ ability to provide consent and manage the Service on behalf of their children.
 
-If you as a guardian become aware that your child has submitted information to Freja eID and have objections or comments, you can contact us at the specified contact information.
+The Service is available to children from the age of five. For children under the age of 13, the consent of a legal guardian is required for the processing of the child’s personal data. Children aged 13 and over may provide their own consent under applicable data protection legislation.
 
-For children under the age of five, parents can, in certain cases, use Freja to read and share the child’s passport information with, for example, authorities.
+If you, as a legal guardian, become aware that your child has provided information to Freja and you have objections or comments, you can contact us using the contact details in section 12.
+
+For children under the age of five, legal guardians may, in certain cases, use Freja to read and share the child’s passport information with, for example, government authorities.
 
 ### 9\. Protection of Your Personal Data
 
-You should always feel secure when providing personal data to us. Therefore, Freja eID has taken the necessary safety precautions to protect your personal data from unauthorised access, modification and deletion.
+You should always feel secure when providing your personal data to us. Freja eID has therefore implemented the necessary security measures to protect your personal data against unauthorised access, alteration and deletion.
 
-For security purposes, we perform register maintenance, which means that we block and establish a blocking list of deceased users who can no longer use the services, and to prevent others from using the Services in the name of such users.
+For security reasons, we perform register maintenance, which involves blocking accounts belonging to deceased users and maintaining a blocklist. The purpose is to prevent other individuals from using the Service in the names of these users.
 
 ### 10\. Cookies
 
-Freja eID uses techniques similar to cookies to provide certain functions in the app. The information is stored in the form of a file containing the users encrypted session status (during an ongoing session) as well as the user settings that improve the user experience before a user is authenticated for the app (which are saved between sessions). For example, the information is used to remember the selected language for the app. This information is not provided to third parties. If you no longer want Freja eID to store or collect the information, you must cancel your use of the Service according to section 4.2 above.
+Freja eID uses technologies similar to cookies to provide certain functions within the Service. The information is stored in a file containing the user’s encrypted session state and user settings. Session information is stored for the duration of the current session, while user settings may be retained between sessions to improve the user experience. For example, this information is used to remember your preferred language and is not disclosed to third parties.
+
+If you no longer want Freja eID to store and retrieve this information, you must stop using the Service in accordance with section 4.2 above.
 
 ### 11\. Changes to this Privacy Policy
 
-Freja eID has the right to change this Privacy Policy at any time. The latest and current version is published on the Freja eID website, [www.frejaeid.com](https://frejaeid.com/en/home/). In the event of significant changes in this policy, Freja eID will inform you in an appropriate manner, for example through information in the Freja eID mobile application, My pages, via email or via a notification in Freja eID.
+Freja eID has the right to change this Privacy Policy at any time. The latest applicable version is published on Freja eID’s website, [www.frejaeid.com](https://frejaeid.com/en/home/). In the event of material changes to this Privacy Policy, Freja eID will inform you in an appropriate manner, for example through the Freja app, My Pages or via email.
 
-We recommend you to check our website regularly for product updates and updates in the privacy policy.
+We recommend visiting our website regularly for product updates and changes to this Privacy Policy.
 
-If you do not accept the changed terms, you have the right to terminate the agreement with Freja eID before the changes take effect. You terminate the agreement by following the instructions in section 4.2 above.
+If you do not accept the changes, you have the right to terminate your agreement with Freja eID before the changes take effect. You can terminate the agreement by following the instructions in section 4.2.
 
 ### 12\. Contact Information
 
-Please do not hesitate to contact Freja eID if you have any questions about this Privacy Policy, the processing of your personal information or if you would like an extract from the registry. Freja eID’s contact information can be found under section 1 above.
+Please contact Freja eID if you have questions about this Privacy Policy, how we process your personal data or if you wish to request a copy of the personal data held about you. Freja eID’s contact details can be found in section 1.
