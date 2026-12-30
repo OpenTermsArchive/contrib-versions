@@ -1,124 +1,143 @@
-Terms and conditions[Kristofer Beetzen](https://frejaeid.com/en/author/vekrbee/)2026-11-17T17:22:21+01:00
+Terms and conditions[Kristofer Beetzen](https://frejaeid.com/en/author/vekrbee/)2026-12-29T16:34:03+01:00
 
 Terms and Conditions
 ====================
 
 ### 1\. General Terms and Conditions
 
-**1.1** These terms of use (”**Terms**”) apply when Freja eID Sweden AB, Corp. ID. No. 559110-4806, Box 456, 194 04 UPPLANDS VÄSBY, Sweden (”**Freja eID**”) provides an electronic identification service via the app Freja eID (”**Service**”). Freja eID is the electronic equivalent to a regular, physical proof of identity. The purpose of the Service is for the User of the Service (”**User**”) to be able to provide proof of identity and electronic signatures.
+**1.1** These Terms and Conditions (**‘Terms’**) apply when Freja eID Sweden AB, company registration number 559110-4806, Box 3013, 103 61 Stockholm, Sweden (**‘Freja eID’**), provides an electronic identification service through the Freja app (**‘Service’**). Freja is the electronic equivalent of a conventional identity document. The purpose of the Service is to enable users of the Service (**‘Users’**) to identify themselves and sign electronically.
 
-**1.2** The Terms only govern the relationship between Freja eID and the User. The dealings between the User and the party who is relying on electronic identification via Freja, in other words the party whose service the User obtains using Freja, (**“Relying Party“**) are not governed by these Terms. Each Relying Party decides for themselves to what extent Freja can be used with their service.
+**1.2** These Terms do not govern the relationship between the User and the party relying on electronic identification through Freja (**‘Relying Party’**). A Relying Party may, for example, be a service provider whose service the User accesses using Freja. Each Relying Party independently determines the extent to which Freja may be used within its service.
 
-**1.3** The User’s personal data is handled in accordance with Freja eID’s Privacy Policy.
+**1.3** The User’s personal data is processed in accordance with Freja eID’s Privacy Policy.
 
 ### 2\. Conditions for Becoming a User
 
-**2.1** In order to use the Service, the User must be at least five years old, of legal age or have obtained the consent from their legal guardian, as well as accepted the Terms of Use. The minimum age to use the service Freja with an added ID document or Freja+ is five years old. For the Basic version of Freja there is no minimum age.
+**2.1** To use the Service, the User must be at least five years old or have obtained the consent of their legal guardian, and must agree to be bound by these Terms. The minimum age for using Freja with an added ID or Freja+ is five years. There is no minimum age for Freja Basic.
 
-**2.2** In order to use Freja with an added ID document, in addition to what is specified in 2.1, the User must be registered in the national registry of the country chosen during registration and hold a valid and approved form of identification. A list of countries available in Freja can be found [here](https://frejaeid.com/en/freja-supported-countries/).
+**2.2** To use Freja with an added ID, in addition to the requirements specified in section 2.1, the User must be registered in the population register of the country selected during registration and possess a valid and approved ID. A list of countries whose IDs can be used for registration in Freja is available [here](https://frejaeid.com/en/freja-supported-countries/).
 
-**2.3** To use Freja+, in addition to what is specified in 2.1, the user must be registered in the national registry of Sweden and hold a valid and approved form of identification.
+**2.3** To use Freja+, in addition to the requirements specified in section 2.1, the User must be registered in the Swedish population register and possess a valid and approved ID.
 
 ### 3\. Registration
 
-**3.1** In order to use the Service, the User must create an account (registration). The registration requires a valid email address and a personal six-digit ID code.
+**3.1** To use the Service, the User must create an account (registration). Registration requires a valid email address and the selection of a personal PIN consisting of at least six digits.
 
-**3.2** When the User has registered for the Service, they shall receive an email that confirms the registration and activation of the account. The email message contains a link that the User must click on in order to verify the registration. In order to be able to upgrade the Service to Freja with an added ID document the User must register an approved and valid form of identification in the Freja mobile application and verify their identity by taking an ID photo that is uploaded via the mobile application.
+**3.2** Once the User has registered for the Service, an email containing a link to confirm the registration and activate the account will be sent. The User must click the link to complete this step.
 
-**3.3** To upgrade to the highest level, Freja+, the User must verify their identity by making a physical ID verification at one of the designated Freja agents. Freja+ is only available for users registered in the national registry of Sweden, and for citizens of EU/EEA countries with a verified coordination no.
+To upgrade the Service to Freja with an added ID, the User must register an approved and valid ID in the Freja app, verify their identity using an image of their face, and take an ID photo that is uploaded in the app.
+
+**3.3** To upgrade to the highest level of assurance, Freja+, the User must verify their identity using a valid biometric ID with an embedded, NFC-readable chip. Freja+ can be obtained in the following ways:
+
+*   **With a Swedish ID document**: Users registered in the Swedish population register can obtain Freja+ using a Swedish passport, a Swedish national ID card or the Swedish Police Authority’s ID card for residents without Swedish citizenship. The latter can be used regardless of the User’s citizenship.
+*   **With a foreign ID document**: Users who register with a foreign biometric passport or a national ID card issued by an EU/EEA country can only obtain Freja+ if they are citizens of an EU/EEA country and have a verified coordination number.
+
+Foreign IDs may therefore be used to register with Freja without the User necessarily meeting the requirements for Freja+.
 
 ### 4\. Service
 
-**4.1** The Service consists of the User being able to provide identification via the Freja mobile application, which can be used for secure login and providing digital signatures for Relying Parties that are associated with the Service.
+**4.1** The Service enables the User to identify themselves using the Freja app, which can be used for secure login and electronic signatures with Relying Parties connected to the Service.
 
-**4.2** The functions that are provided by the Service may vary from time to time. The functions allow the User to identify themselves, receive relevant information about the Service and check what Freja has been used for.
+**4.2** The functions provided through the Service may vary from time to time. These functions enable the User to identify themselves, create electronic signatures, access essential information about the Service and review how Freja has been used.
 
-**4.3** In order for the Service to be used, it must be installed on a mobile phone, tablet or similar device which is connected to the Internet.
+**4.3** To use the Service, the app must be installed on a mobile phone, tablet or equivalent device connected to the Internet.
 
-**4.4** See Freja eID’s website ([www.frejaeid.com](https://frejaeid.com/)) for current technical requirements that must be met in order for the User to have access to the Service and the Service’s proper functioning. In order for the Service to function, the User must have all the necessary and correct settings on their mobile telephone, tablet or similar device.
+**4.4** Information about the current technical requirements for using the Service is available on Freja eID’s website ([www.frejaeid.com](https://frejaeid.com/)). For the Service to function correctly, the User must have configured all necessary settings on their mobile phone, tablet or equivalent device.
 
-**4.5** The User is responsible for downloading the mobile application and registering an account with Freja eID. Freja eID is not responsible for errors in the Service caused by problems with Internet or other communication networks over which the Service is delivered. Freja eID is not responsible for errors in the Service that are due to errors on the part of the Relying Parties.
+**4.5** The User is responsible for downloading the app and registering an account with Freja eID. Freja eID is not responsible for defects in the Service caused by the internet or other communication networks used by the Service. Freja eID is also not responsible for defects in the Service resulting from errors or failures on the part of Relying Parties.
 
-**4.6** Use of the Service is free of charge. Traffic fees from your mobile phone operator or Internet provider may apply.
+**4.6** The Service is free to use. However, data traffic charges from the User’s mobile network operator or Internet service provider may apply.
 
-**4.7** Freja eID may also offer new functions in the Service. These new functions may be subject to special conditions. If the User wants to activate a new function, the User must approve any specific terms and conditions that apply to each function.
+**4.7** Freja eID may introduce new functions within the Service. Such functions may be subject to additional terms and conditions. If the User wishes to activate a new function, the User must accept the additional terms and conditions applicable to that function.
 
-**4.8** The User is responsible for all obligations arising from Freja being used with a Relying Party. The User is not responsible for obligations that arise after the User has requested blocking of their Freja, in a manner that is instructed by Freja eID.
+**4.8** The User is responsible for all obligations arising from the use of Freja with a Relying Party. The User is not responsible for obligations arising after Freja has been reported for blocking in accordance with Freja eID’s instructions.
 
 ### 5\. Obligations of Freja eID
 
-**5.1** Freja eID is responsible for verifying the information that is transmitted to Freja eID. The inspection is performed by verification against an independent source or issuer.
+**5.1** Freja eID is responsible for verifying the information transferred to Freja. The information obtained is verified against an independent source or issuer.
 
-**5.2** Freja eID shall provide procedures for blocking a Freja eID account. Freja eID shall immediately block a Freja eID account upon the User’s request.
+**5.2** Freja eID provides procedures for blocking Freja. Freja eID shall immediately block Freja upon the User’s request.
 
-**5.3** A request to block a Freja eID account can be submitted to Freja eID over telephone: +46-8-270029.
+**5.3** A request to block a Freja account may be submitted to Freja eID by calling: +46-8-270029.
 
 ### 6\. Obligations of the User
 
-**6.1** A Freja is personal and should not be used by anyone other than the User. A Freja should be considered a document of value and should therefore be stored and treated securely.
+**6.1** Freja is a personal electronic identification service and may not be used by anyone other than the User. Freja must be treated as a valuable identity document and therefore kept and handled securely.
 
-**6.2** The User is responsible for setting a secure PIN code (during account registration), and for taking all necessary steps to keep the PIN code confidential. The User may not i) register false information to the Service, ii) use information from a third party without their permission or iii) allow a third party to use their account or provide access to the Service.
+**6.2** The User is responsible for all use of the Service and for protecting their login credentials against unauthorised access. The User is also responsible for protecting their mobile phone, tablet or equivalent device against unauthorised use and bears the risk if an unauthorised person uses the Service.
 
-**6.3** The User is responsible for all usage of the Service and for ensuring that login information is protected against unauthorised access. The User is also responsible for protecting their mobile telephone, tablet or similar device against unauthorised use and is responsible for the risks associated with unauthorised use of the Service.
+**6.3** The User is responsible for all use of the Service and for ensuring that their login credentials are protected against unauthorised access. The User is also responsible for protecting their mobile phone, tablet or equivalent device against unauthorised use and bears the risk if an unauthorised person has used the Service.
 
-**6.4** If the User detects that a third party has obtained access to their PIN code or in the event of a loss of a mobile device on which Freja is installed, the User must immediately request that Freja eID block the Freja account.
+**6.4** If the User discovers that an unauthorised person has gained access to their PIN, or if a mobile device on which Freja is installed is lost, the User must immediately request that Freja eID block their Freja account.
 
-**6.5** The User is responsible for learning about Freja’s general functions and how usage of Freja ties the User to actions taken within the mobile application.
+**6.5** The User is obliged to familiarise themselves with Freja’s general functions and understand how using Freja may result in binding commitments for the User.
 
-### 7\. Permitted Usage
+### 7\. Permitted Use
 
-**7.1** The Service, including all functions, data and information, is protected by copyright. The User is granted a non-exclusive, non-licensable and royalty-free right to use the Service for the sole purposes indicated in the Terms and Conditions and in accordance with applicable law. The Service can only be used on one device at the time, that is in the control of the user.
+**7.1** The Service, including its functions, data and information, is protected by copyright. The User is granted a free, non-exclusive and non-transferable right to use the Service solely for the purposes specified in these Terms and in accordance with applicable law. The Service may only be used on one device at a time that the User owns or has permanent use of.
 
-**7.2** It is prohibited to copy, modify, distribute or publish the content that is provided by Freja eID. However, customers are permitted to download, copy and save information from Freja for their own personal use. Improperly taking advantage of offers or otherwise misusing the Service is also prohibited.
+**7.2** Copying, modifying, distributing or publishing content provided by Freja eID is prohibited. However, consumers may download, copy and save information from Freja eID for their own personal use. Improperly taking advantage of offers or otherwise misusing the Service is also prohibited.
 
-**7.3** The User may not use or allow another person to use the Service for illegal or prohibited purposes.
+**7.3** The User may not use the Service for illegal or unauthorised purposes or allow another person to use the Service for such purposes.
 
-**7.4** Freja eID owns the right to recall or block a Freja eID account if the User violates these Terms or if Freja eID has reasonable grounds to assume that their Freja account will be used contrary to these Terms.
+**7.4** Freja eID has the right to revoke or block the User’s Freja account if the User breaches these Terms or if Freja eID has reasonable grounds to believe that Freja will be used in violation of these Terms.
 
-**7.5** Freja eID retains the right to block a Freja account without notifying the User in advance, if Freja eID assesses that there is a sufficient security risk to require it.
+**7.5** Freja eID has the right to block the User’s Freja account without prior notice if, in Freja eID’s assessment, there is a security risk that requires such action.
 
 ### 8\. Software Updates
 
-The Service can only provide full functionality if the updates that Freja eID provides are installed promptly. Freja eID is not responsible for errors in the Service and damages that arise due to failure to download and/or fully install the updates provided.
+For the Service to function fully, updates provided by Freja eID must be installed within a reasonable period. Freja eID is not responsible for errors in the Service or damage arising from a failure to download or fully install a provided update.
 
 ### 9\. Errors or Defects
 
-In the event of errors or defects in Services, the User must contact Freja eID for a remedy, (see Freja eID’s webpage [support](https://frejaeid.com/en/contact/) for contact information for service advice).
+In the event of errors or defects in the Service, the User must contact Freja eID for assistance. Contact details for reporting errors are available on the support page on Freja eID’s [website](https://frejaeid.com/en/contact/).
 
 ### 10\. Force Majeure
 
-Freja eID is not responsible for any delay or losses due to circumstances over which Freja eID or Freja eID’s subcontractors have no control over and that severely impair fulfilment of the obligation in question or which result in fulfilment of the obligation being economically indefensible.
+Freja eID is not responsible for delays or losses resulting from circumstances beyond the control of Freja eID or its subcontractors that substantially hinder the fulfilment of the obligation in question or make its fulfilment economically unjustifiable.
 
 ### 11\. Breaches of Agreement and Responsibility
 
-**11.1** Freja eID retains the right to block a User at any time and close their account if the User breaches these Terms or otherwise uses the Service in a way that can cause damage to Freja eID or a third party. The User shall then cease all use of the Service and remove Freja eID from devices where it is installed. The User will then not be able to use the Freja eID for identification.
+**11.1** Freja eID has the right to suspend the User’s access to the Service and close the account at any time if the User breaches these Terms or uses the Service in a manner that may cause harm to Freja eID or a third party.
 
-**11.2** Freja eID carries no responsibility for damage, including consequential damages, in cases where the Service is not functioning properly due to i) incorrect installation or use according to section 4 and/or 7, ii) improper use of the Service or iii) action or omission by a third party for which Freja eID is not responsible for (e.g. errors or defects in the Internet connection or errors on the part of the Relying Party).
+The User must then cease all use of the Service and remove the app from any devices on which it is installed. The User will no longer be able to identify themselves using Freja.
 
-**11.3** Freja eID is not responsible for damages caused by Freja eID having blocked a Freja account for wrong reasons, on the assumption that Freja eID had reasonable grounds to assume that there was a basis for blocking the Freja at the time.
+**11.2** Freja eID is not liable for damage, including consequential damage, in cases where the Service does not function correctly due to:
 
-**11.4** Freja eID is not responsible for providing compensation for commercial losses.
+i) Incorrect installation or use in accordance with sections 4 and/or 7;
+
+ii) Improper handling of the Service; or
+
+iii) Acts or omissions by third parties for which Freja eID is not responsible, such as errors or defects in the internet connection or failures on the part of a Relying Party.
+
+**11.3** Freja eID is not liable for damage arising from Freja being blocked on incorrect grounds, provided that Freja eID had reasonable grounds to believe that there was a basis for blocking it at the time of the blocking.
+
+**11.4** Freja eID is not obliged to compensate for losses incurred in business activities.
 
 ### 12\. Changes to the Terms of Service
 
-**12.1** Freja eID retains the right to modify the Service or the Terms, or cease providing the Service. Freja eID shall notify the User in the event of significant changes to the Terms. This is primarily done via [www.frejaeid.com](https://frejaeid.com/en/home/). If the User does not approve the modified terms, the User has the right to cancel their agreement with Freja eID effective immediately.
+**12.1** Freja eID has the right to modify the Service or these Terms, or to discontinue providing the Service. Freja eID shall inform the User of material changes to these Terms. This will primarily be done through [www.frejaeid.com](https://frejaeid.com/en/home/).
 
-**12.2** If a change in the Terms is necessary due to a law, ordinance, government regulation or similar reason, Freja eID may let a change in the Terms take immediate effect.
+If the User does not accept the amended Terms, the User has the right to terminate the agreement with Freja eID with immediate effect.
+
+**12.2** If an amendment to these Terms is necessary due to legislation, regulations, government directives or similar circumstances, Freja eID may make the amendment effective immediately.
 
 ### 13\. Closing an Account
 
-The User can close their account and cancel the use of the Service at any time. The User can close their account according to the instructions provided by Freja eID on the support page of [www.frejaeid.com](https://frejaeid.com/en/contact/). Freja eID shall delete or de-identify all of the personal data and all other information that can be attributed to the User and which is not required to maintain for meeting compliance regulations and legislation.
+The User may close their account and stop using the Service at any time. The User can close their account by following the instructions on the [support page](https://frejaeid.com/en/contact/) on Freja eID’s website.
 
-### 14\. Applicable Law and Resolution of Disputes
+Freja eID will then delete or de-identify all personal data and other information that can be linked to the User, except for information that must be retained under applicable legislation or other applicable regulations.
 
-**14.1** These Terms do not limit the User’s rights as a consumer according to mandatory consumer legislation.
+### 14\. Applicable Law and Dispute Resolution
 
-**14.2** In the event of a dispute between Freja eID and a User, the parties must first try to resolve the dispute through mutual agreement.
+**14.1** These Terms do not limit the rights that the User has as a consumer under mandatory consumer protection legislation.
 
-**14.3** If the parties cannot agree, disputes concerning consumers may be settled by the authority that decides disputes between consumers and companies, in the country where you have registered Freja.
+**14.2** In the event of a dispute between Freja eID and the User, the parties shall first attempt to reach an agreement.
 
-**14.4** Disputes on account of the Terms or use of the Service must be resolved according to Swedish law and by Swedish courts unless otherwise stated in this agreement.
+**14.3** If the parties cannot reach an agreement, a consumer dispute may be settled by the authority responsible for resolving disputes between consumers and businesses in the country where the User registered Freja.
+
+**14.4** Disputes arising from these Terms or the use of the Service shall be governed by Swedish law and resolved by Swedish courts, unless otherwise specified in this agreement.
 
 ### 15\. Miscellaneous
 
-Furthermore, Freja eID is entitled to use subcontractors to fulfil its obligations.
+Freja eID has the right to engage subcontractors to fulfil its obligations under these Terms.
