@@ -1,7 +1,7 @@
 [![webpronews.com](https://www.webpronews.com/wp-content/uploads/2023/07/newlogotest.png)  
 WebProNews](https://www.webpronews.com/)
 
-[![](https://img.nui.media/banners/media/20/200823/75/755439/1797952824799_cohesity-728.png)](https://ientry.nui.media/pipeline/605888/0/cj?ajkey=V123AF133EDJ-573J8100L200823156365307L761744L761742L200854L200896QQP0G00G0Q23AD24E4000001010000G0PG30H36W8b149deb62DW43a672DW445682DW48b102DX12c0ac09798010G0G052)
+[![](https://img.nui.media/banners/media/20/200823/71/717606/1797952953667_harness-728.png)](https://ientry.nui.media/pipeline/605888/0/cj?ajkey=V1220E76C4CJ-573J8100L200823156365307L761747L761745L200854L200896QQP0G00G0Q23ADCDE7000001010000G0PG30H36W8374751232DW487af2DW442312DW4b0c22DX1236401af634a9G0G017)
 
 [2027 Media Kit](https://www.webpronews.com/media-kit/)
 
@@ -285,10 +285,4 @@ Deliver your marketing message **directly to decision makers.**
 
 ©2026 iEntry, Inc. All rights reserved. [Privacy Policy](https://www.webpronews.com/privacy-policy) | [AI & Editorial Policy](https://www.webpronews.com/ai-editorial-policy/) | [Legal](https://www.ientry.com/legal/) | [Contact Us](https://www.webpronews.com/contact) |
 
-![](https://pixel.wp.com/g.gif?v=ext&blog=138578674&post=480559&tz=-5&srv=www.webpronews.com&j=1%3A16.5.3&host=www.webpronews.com&ref=&fcp=372&rand=0.66660708005682)
-
-![notification icon](https://img.os-content.com/permanent/997bb468-692c-4b5f-93d8-f8893ddbe5bc/nXLNYRmOQ4COS6pAz1JH_onesignal-logo.png)
-
-Receive the latest news, updates and offers as they happen.
-
-AllowNo Thanks
+![](https://pixel.wp.com/g.gif?v=ext&blog=138578674&post=480559&tz=-5&srv=www.webpronews.com&j=1%3A16.5.3&host=www.webpronews.com&ref=&fcp=392&rand=0.7169096760292121)
