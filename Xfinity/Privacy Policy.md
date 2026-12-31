@@ -1,441 +1,385 @@
-Effective April 23, 2026 | [Download PDF (English)](https://assets.comcast.com/assets/dotcom/privacy-center/PP_04232026.pdf) | [Download PDF (Spanish)](https://assets.comcast.com/assets/dotcom/privacy-center/PP_SP_04232026.pdf)
-
-  
-
-Table of contents
------------------
+Last Updated: January 1, 2027 | [Download PDF (English)](https://assets.comcast.com/assets/dotcom/privacy-center/privacy-policy/PrivacyPolicy_EN.pdf) | [Download PDF (Spanish)](https://assets.comcast.com/assets/dotcom/privacy-center/privacy-policy/PrivacyPolicy_SP.pdf)
 
 [Introduction](#introduction)
 
-[When the Privacy Policy applies](#privacy-when)
+[Personal information we collect](#info-collection)
 
-[The personal information we collect and how we collect it](#info-collection)
+[How we use personal information](#privacy-how)
 
-[How and when we use information, including for marketing and advertising](#privacy-how)
+[When and how we disclose personal information](#privacy-who)
 
-[When and to whom we disclose information](#privacy-who)
+[How to access and control your personal information](#info-correction)
 
-[How we protect your information](#protect-how)
+[Cookies & similar technologies](#cookies)
+
+[How we secure your information](#protect-how)
 
 [How long we keep your information](#info-duration)
 
-[Children's data](#childrens-data)
+[Information relating to children and teens](#childrens-data)
 
-[The choices you have to control our use of personal information](#info-control)
+[International transfers](#international-transfers)
 
-[How to access and correct the information in our records](#info-correction)
+[Updates to this privacy policy](#changes)
 
-[Your rights and our limitations under federal laws](#your-rights)
+[Contact us](#contact)
 
-[Additional information regarding individual state laws and individual rights](#state-laws)
+[Service-specific information](#service-specific)
 
-[Changes to this Privacy Policy](#changes)
+[Home solutions](#home-solutions)
 
-[How to contact us with questions about this Privacy Policy](#contact)
+[Internet](#internet)
+
+[Mobile and other telephone services](#mobile)
+
+[Video and streaming entertainment](#video)
 
 Introduction
 ------------
 
-We know you care about your privacy and the protection of your [personal information.](#/privacy/overlays/Personal-Information) We also know it is our responsibility to be clear about how we protect your information. We designed this Privacy Policy to do just that. It explains the types of personal information we collect, and how we collect, use, maintain, protect, and share this information. This Privacy Policy also tells you about the rights and choices you may have when it comes to your personal information.
+You connect with us in many ways every day—whether through our phone and internet services, watching our movies and streaming content, or seeing our ads. Whether you’re online, on your phone or other connected devices, using streaming platforms, or interacting with us in person, your trust matters to us. This Privacy Policy explains how we handle personal information across all of these experiences, which we refer to together as our “Services.”
 
-Some of what we say in our Privacy Policy is required by law, and may at times seem long and complicated, but we’ve worked hard to try to make our Privacy Policy easy to understand and provide examples where possible. The [Xfinity Privacy Center](https://www.xfinity.com/privacy) includes more information about:
+This Privacy Policy explains how we collect, use, and share information from or about you, and your privacy rights and choices.
 
-*   How to review and manage your personal information and account activity
-*   How to manage your preferences, including setting your marketing and advertising preferences, and restricting certain uses and sharing
-*   How you can better protect yourself online
+Depending on the Service(s) you interact with and where you live, our practices with respect to personal information may vary, and some parts may not apply to you. The practices described in this Privacy Policy apply across all of our products and services. For additional information on specific topics, please also review the following notices, which should be read together with this Privacy Policy:
 
-You can review this Privacy Policy and the information in the Xfinity Privacy Center anytime. If you still have questions, you can [contact us](https://www.xfinity.com/xfinityassistant "XfinityChat") for more information.
+*   [Service-Specific Information](#service-specific) 
+*   [Supplemental Notice to U.S. Residents](https://www.xfinity.com/privacy/policy/additionalrights#us)
+*   [Supplemental Notice to Individuals Outside the U.S.](https://www.xfinity.com/privacy/policy/additionalrights#eea)
+*   [Cookie Notice](https://www.xfinity.com/privacy/policy/cookienotice)
 
-We are part of the Comcast family of companies, which includes NBCU, Sky, and others (“[Our Related Businesses](http://corporate.comcast.com/privacy-related-businesses)”).
+We provide Services under various brands and therefore different members of our [Xfinity Family of Companies](https://corporate.comcast.com/privacy-related-businesses) will be the controller of your personal information, depending on the Services with which you interact and your region. Other members of our [Xfinity Family of Companies](https://corporate.comcast.com/privacy-related-businesses) may also act as controllers when they receive your personal information from the company providing the Services. If you have questions about which company is the controller of your personal information you can contact us using one of the methods set out in the [Contact Us](#contact) section.
 
-When the Privacy Policy applies
+Our practices regarding your information when you apply for a job with us are described separately. Please see the Comcast Corporation and Cable [Privacy Notice to Job Candidates](https://jobs.comcast.com/candidate-privacy) for more information.
+
+Personal information we collect 
+--------------------------------
+
+We collect information directly from you, automatically when you use our Services, and from third parties. This can include information that does not directly identify you (such as device identifiers, IP addresses, and account numbers) and information that directly identifies you (such as your name, address, and telephone number), depending on the Services you use. We may also derive additional information or draw inferences about you based on the information we collect, such as your preferences, interests, and approximate location.
+
+If you allow others to use your access to the Services, we will also collect personal information about those individuals. If you use our Services through someone else’s account, we will collect information about you, but it may not identify who you are to us.
+
+The information we collect will vary, depending on the Services you use and how you interact with us. You can learn more information about additional collection and uses specific to certain Services in our [service-specific notices](#service-specific).
+
+We collect personal information about you in several ways:
+
+Directly from you. When you create an account, interact with our customer service or technicians, use our websites, applications, or other Services, or interact with us on behalf of your business, we collect the information you provide, such as:
+
+*   **Account and Contact information** such as name, mailing address, email address, telephone number, username, and password.
+
+*   **Billing and transaction information**, such as payment card or financial account details, purchase history, subscription type, order details, or membership information.
+
+*   **Identity verification information** such as Social Security number, driver’s license, state identification cards, or other forms of identification.
+
+*   **Preference information** such as settings and other information you provide us to enable personalization of content.
+
+*   **Customer Interactions and Communications**, such as written records or audio recordings of communications with our customer service representatives, technician visits to your home, and information about your past or future visit to one of our properties or events, including security video footage.
+
+*   **Other Online Information** that you provide when providing us feedback or interacting with us on our social media pages, message boards, and other forums, including your social media username, pictures, and comments, as well as information you publicly share with us.
+
+When you use or interact with our Services, such as:
+
+*   **Device, browser and online activity information** such as your browser type, operating system, IP address, device identifiers and characteristics, identifiers associated with network equipment when devices connect to our Services, and information about devices provided by other companies from which you access our Services. This also includes information about your activity on websites and in apps, such as the content you view (including videos and advertisements), browsing activity, keystrokes, clicks, data or text entered, items in your shopping cart, interactions with emails, search terms, and other information collected through cookies and similar technologies, as described in our [Cookie Notice](https://www.xfinity.com/privacy/policy/cookienotice) (where applicable).
+
+*   **Location information**, including when you use our Services or visit our physical locations. Depending on the service you use, your device settings, and the circumstances of your interaction with us, this may include general location information (such as information derived from your IP address, city, postal code, or regional identifiers) or precise geolocation data (such as GPS coordinates or data from nearby Wi-Fi access points, cell towers, Bluetooth-enabled devices, or other sensor data from your device). We collect location information through the devices you use to access our services, including mobile devices, equipment in your home, tablets, and computers, where your device and account settings permit.  In our physical locations, we operate cameras, including closed-circuit television (CCTV) and other surveillance and monitoring technologies, for security, operational, and safety purposes. These technologies may capture images or recordings that identify your presence at a particular location at a given time. We may also determine your location within our physical premises through technologies such as Wi-Fi, Bluetooth beacons, or other in-person technologies. 
+
+*   **Content Interaction and Viewing Information**, including information about the videos you search for, select, watch, or otherwise interact with when using our video or streaming services, as well as related engagement data.
+
+*   **Voice and Audio Information**, such as voice commands and audio recordings made through voice‑activated features or devices that are part of the Services (including voice remotes or app‑based remotes), or audio captured or recorded when you use our Services, interact with customer service or technicians, participate in research, or visit our properties.
+
+*   **Visual and Security‑Related Information**, including photographs, video recordings, motion activity (such as live video), images, and other events captured or recorded when you use our Services, interact with customer service or technicians, or visit our properties, including for safety, security, and fraud‑prevention purposes.
+
+*   **Phone Service‑Related Information**, including phone service history and details and other information that may be considered Customer Proprietary Network Information (CPNI), where applicable.
+
+*   **Network and Service Usage Information**, including internet usage and network traffic data, domain name searches, service quality and performance metrics, and information.
+
+From others, such as:
+
+*   **Consumer reporting agencies** and other entities that provide credit scoring, identity verification, financial account verification, fraud prevention, and similar services.
+
+*   **Publicly available information** such as demographic information and information from public records.
+
+*   **Social media platforms**, including information such as your posts and profile information, as well as analytics and statistical information about how you interact with us and our content on social media platforms.
+
+*   **Consumer data providers** that offer demographic, interest, purchase, and other data, including general and precise location.
+
+*   **Non-Comcast services, apps, and devices** that you use to register for or sign into our Services or that integrate into our Services (including to provide continue-watch data and log events).
+
+*   **Business partners**, including landlords and property owners that provide contact and other information; joint venture, promotional, and strategic partners; and resellers of our services.
+
+*   **Online advertising companies** who may share information about the marketing and advertisements you have seen or interacted with.
+
+How we use personal information
 -------------------------------
 
-This Privacy Policy applies to the information we collect when you use or interact with the [business entities, products, services, networks, and platforms](#/privacy/overlays/Xfinity-branded), including our websites, mobile apps, and other services and devices where this policy is referenced. These may include Xfinity-branded services, Comcast-branded Services, Xumo-branded Services, and other products and services we deliver. This Privacy Policy also applies when you otherwise interact with us. We'll refer to all of these as our "Services" in this Privacy Policy. It also applies to the information we collect about you from third parties. 
+Depending on the Services you use and interact with, we use your personal information across our [Xfinity Family of Companies](https://corporate.comcast.com/privacy-related-businesses) that are subject to this Privacy Policy. We use personal information to:
 
-This Privacy Policy does not apply to the [other products, services, websites, and applications](#/privacy/overlays/Other-products) (mobile or television) that you may use or interact with through Xfinity platforms. It also does not apply where we process your personal information at the direction of business clients for whom we provide services where you have a relationship with those business clients. Instead, the privacy policies of those other parties will apply.
+*   Provide and support our Services, including setup, authentication, billing, order fulfillment, customer support, operations, security, and service improvements.
+  
+*   Communicate with you, including for marketing purposes, respond to inquiries, personalize communications, and send service‑related notices and surveys.
+  
+*   Understand usage, conduct analytics and reporting, and develop new products and services.
+  
+*   Personalize experiences and content and deliver relevant marketing and advertising on our Services and on third‑party platforms.
+  
+*   Build and manage business‑to‑business relationships and corporate programs.
+  
+*   Comply with law, prevent and investigate fraud and other illegal activities, and for other safety and security purposes, such as to detect and prevent fraud and security incidents, protect rights and safety of our customers, employees, contractors or the general public, and respond to legal process.
 
-Because this Privacy Policy describes the privacy practices for all of our Services, some parts may not apply to you. For example, if you do not subscribe to Xfinity Voice (home phone service) or Xfinity Mobile, we will not collect call detail information. If you do not subscribe to Xfinity Home, we will not collect home security event information.
+We may identify you across devices and combine information across our systems, platforms, and databases. This includes combining information we receive from third parties and information about your use of our Services. We may also combine information across all our Services.
 
-Some Services may have additional privacy practices that may be described to you in different ways, such as in a separate contract for Comcast Business Services. To the extent there is an overlap between this Privacy Policy and a Service-specific privacy policy, the Service-specific policy or agreement will control with respect to that Service.
+We may use automated processing, including artificial intelligence, to assist us with these uses. For example, we use predictive analytics to monitor our network for faults and outages, which helps us proactively and rapidly fix issues. We may train artificial intelligence models with information we have about you, as permitted by law.
 
-This Policy does not apply to the non-Xfinity products, services, websites, and applications that you may use through the Xfinity platforms, and we are not responsible for the practices of the companies providing those offerings. For example, if you subscribe to Xfinity Internet and visit a news or shopping website, the privacy policy for that website will apply. If you use one of our platforms to use another company’s streaming service, the privacy policy for that streaming service will apply to information it collects about your activity within the app. Likewise, if you connect your smart thermostat to your Xfinity Home security and automation service, the privacy policy of the smart thermostat company will apply to the information it collects. For more information about how these non-Xfinity products, services, websites, and applications use your information, please review their privacy policies.
+We may aggregate or de-identify your information and may use, disclose, license, or sell aggregated or de-identified information for any purpose. Our use of information that is no longer personal information is not subject to this Privacy Policy.
 
-The personal information we collect and how we collect it
----------------------------------------------------------
-
-To provide you with our Services, we collect your personal information. This can include information that does not directly identify you - such as device numbers, IP addresses, and account numbers. It may also include information that does personally identify you, such as your name, address, and telephone number.
-
-If you allow others to use your Services, we will also collect personal information about those individuals. If you use our Services through someone else’s account, we will collect information about you, but it may not identify who you are to us. We may also collect information about you from [third parties](#/privacy/overlays/Third-Parties).
-
-We collect this information to provide our Services, communicate with you, [respond to your requests](#/privacy/overlays/Respond-to-Your-Requests), and to [tailor our Services](#/privacy/overlays/Tailor-Our-Services) to best meet your needs and interests.
-
-* * *
-
-**What we collect**
-
-CONTACT INFORMATION
-
-Information such as your full name and telephone number that we use to stay in contact with you
-
-ACCOUNT INFORMATION
-
-Information we use to identify who you are and/or to provide or maintain your account and Services, which may include biometric information, such as audio recordings and facial scans when used as a means of identification
-
-ANALYTICS AND INFERENCES
-
-Information related to your household, account, or your use of our Services, and our predictions about what you might like or not like
-
-BILLING INFORMATION
-
-Information including your financial transactions that are available on your billing statements and other payment receipts
-
-DEMOGRAPHIC AND INTEREST INFORMATION
-
-Information we obtain from other companies to better tailor our programming, marketing, and advertising services to you.
-
-SERVICE ACTIVITY INFORMATION
-
-Information associated with your use of our Services
-
-In some cases, California requires that we use different names to describe the categories of information that we collect. For more information about these categories, please see the ”[Additional information regarding other laws and individual rights](https://www.xfinity.com/privacy/policy/staterights)” section of this Privacy Policy.
-
-* * *
-
-**How we collect personal information**
-
-We collect personal information about you in several ways
-
-1\. DIRECTLY FROM YOU WHEN YOU CREATE AN ACCOUNT, INTERACT WITH OUR CUSTOMER SERVICE, OR INTERACT WITH US ON BEHALF OF YOUR BUSINESS, SUCH AS:
-
-*   Contact information, which may include your name, mailing address, email address, or telephone number
-*   Login credentials for our Services, such as your username and password
-*   Information regarding your preferences for your experience on the Services, such as your settings and other information you provide us to enable personalization of content
-*   Biometric information, such as audio recordings for voiceprints and facial scans that we create in the identity verification process
-*   Customer communications records, including records of calls and chats with our customer service representatives
-*   Information that you provide when interacting with us on our social media pages, message boards, and other forums, including your username, profile pictures, and comments, as well as information you publicly share about us
-*   [Photographs](#/privacy/overlays/Photographs) or images of your property
-*   Payment information, such as your credit/debit card or other financial account information
-*   Your Social Security number
-*   Your driver’s license, state identification cards, or other forms of identification
-*   Legal documents, such as documentation of the authority to act on behalf of another person
-
-2\. WHEN YOU USE OR INTERACT WITH OUR SERVICES, SUCH AS:
-
-*   Household and device [video selection and viewing activity](#/privacy/overlays/video-selection-viewing-activity)
-*   Voice commands and audio recordings made through voice activated devices that are part of the Services, such as the Voice Remote or our app-based remote
-*   Geolocation information on where you are at a specific point in time based on your service address [to help us authenticate you](#/privacy/overlays/help-us-authenticate-you) for certain services on our platform
-*   IP addresses, device identifiers, and network equipment addresses when devices connect to our Services, and other device information, including information about Devices provided by other companies from which you use our Services
-*   User activity information on our websites and applications [using cookies and other technologies](https://www.xfinity.com/privacy/policy/cookienotice) and information provided by other companies [when you integrate their services with our Services](#/privacy/overlays/integrated-services)
-*   Domain Name Server or “[DNS](#/privacy/overlays/DNS)” searches and [network traffic activity](#/privacy/overlays/network-traffic-activity) when you use our Services, such as Xfinity Internet, Xfinity Mobile, or Xfinity WiFi
-*   Geolocation information that indicates where your device is at a specific point in time when you use [Xfinity Mobile](#/privacy/overlays/Xfinity-Mobile) or enable that function in our [mobile apps](#/privacy/overlays/mobile-apps)
-*   General location information, such as the city or ZIP Code that correlates with the location of a WiFi service access point or with the lease of your device IP address when you use Xfinity Internet or Xfinity WiFi 
-*   The quantity, technical configuration, type, features, call history, and amount of your use of voice services (known as Customer Proprietary Network Information or “CPNI”)
-*   Video and audio recordings, live video and audio streams, motion activity, images, and other events that are captured or recorded when using our Services. For example, this may include capturing video, audio, or motion information (if you have turned these features on) when you use Services such as Xfinity Home security and automation
-
-3\. FROM THIRD PARTIES, SUCH AS:
-
-*   Credit reporting agencies and other entities that provide credit scoring, identity verification, fraud prevention, and similar services
-*   Landlords and property owners that provide contact and other information  
-    Government entities that offer public records
-*   Consumer data providers that offer [demographic](#/privacy/overlays/demographic), [interest](#/privacy/overlays/interest), [purchase](#/privacy/overlays/purchase), and other data that we use to tailor our marketing and communications to your interest
-*   Providers of third-party apps that you use on devices governed by this privacy policy
-*   Third parties that you use to sign into our Services
-*   Resellers or third parties that sell you a Xumo device
-*   Social networks and other publicly available data, like [Facebook](#/privacy/overlays/Facebook)
-*   Online advertising companies who may share information about the marketing and advertisements you have seen or clicked on
-
-To manage your preferences, please visit the Xfinity Privacy Preferences Center ([xfinity.com/privacy/your-privacy-choices](https://www.xfinity.com/privacy/your-privacy-choices)). You can also use a browser that offers you the ability to use the Global Privacy Control to communicate your privacy preferences to us when you visit our websites; please note that this will not affect how we process your information when you interact with our products and services. In some of our Services, such as Xumo TV, we may also use technologies to attempt to recognize when different devices are used by the same individual.
-
-Because definitions and rules for a “Do Not Track” standard have not yet been established, including whether such signals must be user-enabled, Comcast does not yet respond to “Do Not Track” signals sent from browsers.
-
-How and when we use information, including for marketing and advertising
-------------------------------------------------------------------------
-
-We use the information we collect to provide our Services and communicate with you. We also use it to improve our Services, develop new products and services, give recommendations, deliver personalized consumer experiences (including marketing and advertising for our own and others' products and services), investigate fraud and other illegal activities, and to ensure a secure online environment.
-
-We may combine information across our systems, platforms, and databases. This includes combining information we receive from third parties and information about your use of our Services. We may also combine information about your use of one Service with information we get from your use of another Service. We may aggregate or deidentify your information and may use, share, license, or sell aggregated or deidentified information for any purpose. Our use of information that is no longer personal information is not subject to this Privacy Policy.
-
-* * *
-
-TO PROVIDE THE SERVICES
+To provide the Services, such as to:
 
 *   Set up your account and account management
 *   Measure credit and payment risk
-*   Service delivery
+*   Service delivery and order fulfillment
 *   Bill and invoice
-*   Authenticate access to your account, including identity  
-    verification
-*   Management of the network and devices supporting our service and our systems, and other maintenance and operations
+*   Authenticate access to your account, including identity verification
+*   Manage the network and devices supporting our service and our systems, and other maintenance and operations
 *   Provide technical support
 *   Help with hardware and software upgrades for devices and systems
 *   Provide a seamless experience across platforms and devices
 
-* * *
-
-TO COMMUNICATE WITH YOU, INCLUDING FOR MARKETING PURPOSES
+To communicate with you, such as to:
 
 *   Respond to your questions
-*   Personalize communications and your experience
 *   Send you service-related announcements and surveys
-*   Send event invitations, advertise our Services, and track the effectiveness of such communications
+*   Send event invitations
 
-* * *
-
-TO UNDERSTAND YOUR USE OF AND MAKE IMPROVEMENTS TO OUR SERVICES
+To understand your use of and make improvements to our Services, such as to: 
 
 *   Understand the use of our existing Services
 *   Identify and develop new products and services
-*   Create [measurement and analytics reports for us and others](#/privacy/overlays/measurement-analytics)
+*   Create measurement and analytics reports for you, us, and others
 
-* * *
+To personalize your experience and deliver relevant advertising, such as to:
 
-TO PERSONALIZE YOUR EXPERIENCE AND DELIVER RELEVANT ADVERTISING
+*   Market and advertise our Services, including letting you know of products and services we think may be of interest to you
+*   Create and update profiles and audience segments for analytics and advertising
+*   Track the effectiveness of marketing and advertising campaigns
+*   Recommend and deliver movies or television shows or other content to you
+*   Help third-party advertisers and programmers deliver more relevant advertising and content
 
-*   Market the Services
-*   Recommend movies or television shows to you
-*   Let you know which products and services we think may be of  
-    interest to you
-*   Help third-party advertisers and programmers deliver more relevant  
-    advertising on our Services and other services and platforms
-
-* * *
-
-TO BUILD AND MANAGE BUSINESS-TO-BUSINESS RELATIONSHIPS
+To build and manage business-to-business relationships, such as to:
 
 *   Send communications for business purposes and pursue potential business opportunities
-*   Manage customer supplier and other business relationships
+*   Manage customer, supplier, and other business relationships
+*   Manage compliance and risk
 
-* * *
+To comply with law, prevent and investigate fraud and other illegal activities, and for other safety and security purposes, such as to:
 
-TO COMPLY WITH LAW, PREVENT AND INVESTIGATE FRAUD AND OTHER ILLEGAL ACTIVITIES, AND FOR OTHER SAFETY AND SECURITY PURPOSES
-
-*   Detect the unauthorized use, or abuse of the Services
-*   Protect our customers from fraudulent, abusive, or unlawful use of  
-    the Services
+*   Detect the unauthorized use, or abuse, of the Services
+*   Protect our Services and individuals from fraudulent, abusive, or unlawful use of the Services
 *   Protect our rights, our personnel, and our property
 *   Comply with applicable law
-*   To protect the health and safety of our customers, employees,  
-    contractors, or the general public
+*   Protect the health and safety of our customers, employees, contractors, or the general public
 
-We may aggregate or deidentify your information and may use, share, license, or sell aggregated or deidentified information for any purpose. Our use of information that is no longer personal information is not subject to this Privacy Policy.
+When and how we disclose personal information
+---------------------------------------------
 
-When and to whom we disclose information
-----------------------------------------
+The information we disclose about you varies based on the Services you use and interact with. We disclose the personal information we collect and derive with account holders and other authorized individuals, as well as our [Related Businesses](https://corporate.comcast.com/privacy-related-businesses) and some other businesses. We do this to provide the Services, including marketing and advertising, and as part of corporate transactions, to comply with our legal obligations, and to protect ourselves. 
 
-We disclose personal information with others when it’s needed to provide you with our Services, including with credit reporting agencies. We also disclose personal information to others:
-
-*   When you direct us to do so, including to authorize other users on your account
-*   When required by law or to respond to legal process
-*   To protect our property or rights or the safety of our employees, our customers, or other individuals
-*   With third party partners or service providers as detailed below
-
-We may disclose personal information to third parties, including for marketing and advertising purposes, which you can control through opt-in or opt-out settings, depending on the type of personal information disclosed.
-
-Where the personal information we may disclose does not directly identify you (such as IP address or device identifier), it is possible that our third party partners may be able to identify you based on information they collect from other sources, including any interactions you have with them.
+You can learn more about the choices you have about disclosures of your personal information by visiting our [Privacy Center](https://www.xfinity.com/privacy). We may disclose personal information to third parties, including for marketing and advertising purposes, which you can control through opt-in or opt-out settings, depending on the type of personal information disclosed. Where the personal information we may disclose does not directly identify you (such as IP address or device identifier), it is possible that these third parties may be able to identify you based on information they collect from other sources, including any interactions you have with them. Entities other than our service providers may use the personal information they receive in accordance with their own privacy policies.
 
 * * *
 
-**The Comcast Family of Companies**
-
-We may disclose your personal information, including information that personally identifies you, to Our Related Businesses ([corporate.comcast.com/privacy-related-businesses](http://corporate.comcast.com/privacy-related-businesses)) for purposes consistent with those described in our Privacy Policy, including to provide you better services, to personalize your experience, and marketing and advertising. Visit [xfinity.com/privacy/your-privacy-choices](https://www.xfinity.com/privacy/your-privacy-choices) and navigate to customer account choices to see the choices you have about how your information is used and disclosed.
+**Our Related Businesses**: We may disclose your personal information to our Related Businesses for purposes consistent with those described in this Privacy Policy, including to provide you better services, personalize your experience, and for marketing and advertising. Such disclosure is subject to your privacy preferences and the privacy policies of our Related Businesses.
 
 * * *
 
-**Account owners and other authorized users**
-
-We may disclose information about a customer's account and use of a Service to the primary account owner following appropriate authentication. The primary account owner may also allow others to see information on the account.
+**Account Owners and Other Users**: We may disclose information about a customer’s account and use of a Service to the primary account holder. The primary account holder may also allow others to see information on the account. Certain of our Services may also allow you to engage with other members of the Service or the public. Participating in these features may make the name and photo associated with your profile and any comments or user-generated content you provide visible to other members of that Service or the general public. If the information is available to the general public, it may also be searchable online.
 
 * * *
 
-**Service providers**
+**Service Providers**: To provide and support the Services, sometimes we engage vendors and provide information to them to enable them to perform business purposes on our behalf. We require service providers to treat the information we disclose to them as confidential and to use it only for providing their services to us. These providers include:
 
-To provide and support the Services, sometimes we use other companies as service providers to transmit, collect, process, or store information for us. We require these service providers to treat the information we disclose to them as confidential and to use it only for providing their services to us. These include:
-
-BILLING AND COLLECTION PROVIDERS
-
-Such as payment processors and organizations that assist us in assessing your credit and payment status
-
-ACCOUNTING, AUDITING, AND TAX PROVIDERS
-
-INSURANCE PROVIDERS
-
-PROFESSIONAL SERVICES PROVIDERS
-
-Such as firms that provide consultative services, assist with improving our programming, provide legal services, or supply project-based resources and assistance
-
-ANALYTICS SERVICES
-
-Including entities that analyze traffic to and on our websites, analyze how our Services are used, and assist with identifying and communicating with potential customers
-
-MARKETING, ADVERTISING, AND SALES
-
-Entities that assist us in creating and executing marketing, advertising, and sales programs, including order application processing, and printing, mailing, and electronic communications services
-
-SECURITY PROVIDERS
-
-Such as entities that assist with security incident verification and response, service notifications, fraud prevention, identity verification and management, and authentication
-
-INFORMATION TECHNOLOGY PROVIDERS
-
-Such as entities that assist with website design, hosting, and maintenance, data and software storage, and network operations
-
-CUSTOMER SERVICE SUPPORT
-
-Including services related to our call centers, installation, maintenance, and repair services
+*   Billing and collection providers, such as payment processors and organizations that assist us in assessing your credit and payment status
+*   Accounting, auditing, and tax providers
+*   Insurance providers
+*   Professional services providers, such as firms that provide consulting services, assist with improving our programming, provide legal services, or supply project-based resources and assistance
+*   Analytics services, including entities that analyze traffic to and on our websites, analyze how our Services are used, and assist with identifying and communicating with potential customers
+*   Marketing, advertising, and sales providers that assist us in creating and executing marketing, advertising, and sales programs, including order application processing, and printing, mailing, and electronic communications services
+*   Security providers, such as entities that assist with security incident verification and response, service notifications, fraud prevention, identity verification and management, and authentication
+*   Information technology providers, such as entities that assist with website design, hosting, and maintenance, data and software storage, and network operations
+*   Customer service support, including services related to our call centers, installation, maintenance, and repair services
 
 * * *
 
-**Third parties**
+**Audience Measurement Companies**: We work with companies to help us measure and analyze how our customers are using our Services. This includes how you interact with our video content and ads, which may be compiled and combined with third-party information into aggregate reports that are made commercially available (for example, a ratings report that indicates what percentage of viewers watched a particular program live vs. on demand). This helps us in improving the Services, creating and delivering personalized advertising, and determining whether and how an advertiser’s messages are viewed and their effectiveness. The Services may use Nielsen's proprietary measurement software, which will allow users to contribute to market research, like Nielsen's television ratings (see nielsen.com/digitalprivacy for more information and choices).
 
-Other disclosures to third parties can include:
+* * *
 
-SOCIAL MEDIA PLATFORMS
+**Advertising Providers**: We may disclose or enable advertising companies to collect information to better tailor marketing and advertising on our Services and on third-party platforms. This may include hashed contact information, device, browser, and online activity information, location information, demographic and interest information, and other information collected through our interactions with you. These advertising companies include social media platforms.
 
-You may interact with parts of our Services that cause information to be published to your social networks. For example, you may click on a Facebook "like" button, which publishes to your Facebook account that you "like" one of our Services. On those parts of our websites with social network functionality, a social network may be able to collect information about you. For example, if a page contains a Facebook "like" button, Facebook may be able to collect data about your visit to that page, even if you don't click on the "like" button. To control this disclosure of information, please review the privacy policy of the relevant social network and/or sign out of it before you use our Services.
+* * *
 
-ADVERTISING PARTNERS
+**Non-Comcast Services, Apps, and Devices**: Certain Services enable you to interact directly with technology provided by other companies, such as using a third-party streaming app available through our Services or accessing our applications or Services through another company’s platform or device such as a different cable company or smart TV. When you use our Services in connection with any technology provided by another company, you are directing us to interact with that company and that company may collect information from you and our Services for purposes including delivering their services, authentication, advertising, and reporting.
 
-We may disclose information to better tailor marketing and advertising on our Services and on third-party platforms. We may use cookies or other technology—including tracking technologies offered by third parties—to deliver [personalized advertising](#/privacy/overlays/Personalized-advertising) to you when you visit other services, including advertising based on your activities on our Services. We also allow our partners, including advertisers and service providers, to use cookies and similar tracking technologies when you use our Services. For more information about the use of cookies and other technologies on our online Services, please see the [Cookies Notice](https://www.xfinity.com/privacy/policy/cookienotice).
+* * *
 
-AUDIENCE MEASUREMENT COMPANIES
+**Other Third Parties, at Your Direction**: In some instances, we disclose information to offer joint services or provide special offers to our customers or to others at your direction. Some examples of these disclosures include:
 
-We work with business partners to help us measure and analyze how our customers are using our Services. For video, this includes assessing which programs are most popular, how many people watch a program to its conclusion, whether people are watching advertisements, and what programming and video content we will carry on the Services. It also includes determining how our customers prefer to view certain kinds of programming when they use our Services, such as whether they like to watch certain programs live, or if they prefer to view them on demand, on mobile devices, or online. Our business partners may compile this information into reports with aggregated and anonymous statistics that are then made commercially available (for example, a ratings report that indicates what percentage of viewers watched a particular program live vs. on-demand). Xfinity Stream includes Nielsen's proprietary measurement software, which will allow users to contribute to market research, like Nielsen's television ratings. By visiting [nielsen.com/digitalprivacy](http://www.nielsen.com/digitalprivacy), users can access more information about the measurement software and learn about their choices with regard to Nielsen's measurement.
+*   If you enter a contest or sweepstakes, we may disclose your entry information to the sponsor.
+*   If you participate in one of our loyalty or membership programs, we may disclose information to certain program providers.
+*   If you use a co-branded service, the co-branded entity may receive some of your information.
+*   If you make a purchase for a third-party product, we may disclose the information you provide to fulfill that order.
+*   If you interact with our content on social media, click on a social media “like” button on a Service, or use a social media platform plug-in on your browser, we may disclose your information to social media platforms. Depending on your privacy settings and actions on the social media platform, our disclosure may include your contact information, identification and demographic and interest information, your user-generated content, device information and identifiers, activity information, and social media account information.
 
-NON-XFINITY APPS AND PARTNERS
+* * *
 
-Certain Services enable you to interact directly with technology provided by other companies, such as using a [non-Xfinity video app](#/privacy/overlays/Non-Xfinity-Video-app) available through our Services, or accessing our Services through [another company’s platform or device](#/privacy/overlays/Another-company-Platform). When you use our Services in connection with any technology provided by another company, you are directing us to interact with that company and that company may collect information from you and our Services. We may also disclose personal information to third party partners to the extent you elect to participate in programs such as Xfinity Rewards. This Privacy Policy does not cover the privacy practices of other companies. For more information about how those companies use your information, please review their privacy policies. For more information about non-Xfinity apps supported on our video Services, please visit [https://my.xfinity.com/privacy/providers](https://my.xfinity.com/privacy/providers).
+**Consumer Reporting Agencies**: We disclose information to consumer reporting agencies that may be subject to other laws, including the Fair Credit Reporting Act. These disclosures may include information that helps validate your identity, such as your name, current and former addresses, contact information, Social Security number, government-issued identifiers, your payment history and account status, and other identifying information.
 
-CONSUMER REPORTING AGENCIES
+* * *
 
-We disclose information that personally identifies you to consumer reporting agencies that may be subject to other laws, including the Fair Credit Reporting Act. These disclosures may include information that helps validate your identity, such as your name, current and former addresses, contact information, Social Security number, government-issued identifiers, your payment history and account status, and other identifying information.
+**Government and Other Entities When Required by Law or To Protect Comcast and Others**: We disclose information we collect, as appropriate, to these third parties, which include anti-fraud coalitions and other groups, in order to: protect and enforce the legal rights, privacy, and safety of ourselves and our visitors; protect against possible fraud or other illegal activity; respond to requests from government and other authorities; and otherwise comply with legal process. This may happen with or without your consent, and without notice, in compliance with the terms of valid legal process such as a subpoena, court order, or search warrant.
 
-PUBLIC SAFETY AUTHORITIES
+* * *
 
-If you have our Xfinity Voice Service, Comcast will disclose your name and contact information to public safety authorities such as 911/E911 and related emergency services.
+**If you subscribe to a cable service or other service subject to the provisions of the Cable Act**, please see our [Video and Streaming Entertainment](#video) section to learn more about your rights and our limitations under U.S. federal laws.
 
-DIRECTORY SERVICES, ASSISTANCE, AND CALLER ID
+* * *
 
-Your name, address, and telephone number may be sent to publishers to be printed in directories and posted in online directories. Once that information is printed or posted online, it is outside of our control and may be sorted or repackaged and made available again in different formats by anyone, including data aggregators, for a variety of purposes, including marketing. For a fee, you can choose to have a nonpublished number, which means that Comcast will not provide your name, address, and telephone number for publishing in the phone book and online directories. You can also choose to have a published number, but choose the "omit address feature," which means we will not provide your street address for publishing in the phone book and online directories. If initiating service online, select "non-published" option, otherwise call [1-800-XFINITY](tel:18009346489) to sign up.
+**Entities Involved in Corporate Transactions**: In the event that Comcast or any company in its Family is involved in a merger, acquisition, transfer of control, bankruptcy, reorganization or sale of assets, we may sell or transfer the information described in this Privacy Policy as part of such process.
 
-We may also make your number, name, and address available to directory assistance (411) providers. If you have a nonpublished number, Comcast will not make your number available through directory assistance. Comcast may still share your name and address with the 411 provider when specified by law (but the provider is not authorized to share your (non-published number).
+How to access and control your personal information
+---------------------------------------------------
 
-Please note: While the non-published feature will keep your name, address, and telephone number out of printed and online directories over which Comcast exercises control, even a non-published phone number may exist in databases not controlled by Comcast - if, for example, your present telephone number or address was previously published under your name, or if you provided this information to businesses or government agencies. One way to help protect your privacy may be to request assignment of a new telephone number (with which your name has not previously been associated). You may also want to activate Caller ID Blocking or select the do-not-call option.
+Certain states and countries give their residents legal rights to access and control their personal information.
 
-Caller ID provides your name and telephone number to the person you are calling - even if you have a non-published number. Per Line Caller ID Blocking will automatically block Caller ID for all calls you make from your registered telephone number and can be activated by calling [1-800-XFINITY](tel:18009346489). Per Call Caller ID Blocking will block name and number on a per-call basis and can be activated by dialing \*86 before each call you want to block.
+Certain states and countries give their residents legal rights to access and control their personal information, but we give you the ability to make the following requests, regardless of where you live:
 
-POTENTIAL PURCHASERS OF OUR BUSINESS
+*   **Access.** You can request a copy of the specific personal information we hold about you. Where feasible, we will provide this information in a portable, readily usable format.
+*   **Correct.** You can ask us to correct inaccurate personal information we maintain about you. In certain cases, you may also be able to update your information directly through your account settings.
+*   **Delete.** You can ask us to delete personal information we have collected about you, subject to certain exceptions (for example, where the information is necessary to continue to provide services to you, or where we are required to retain information to comply with legal obligations, resolve disputes, or maintain security).
+*   **Control.** You can set preferences regarding how we use and disclose your personal information, including for personalized advertising.
 
-If we enter into a potential or actual merger, acquisition, or sale of all or a portion of our assets, information about you and your subscription will, in most cases, be shared or transferred as part of the transaction.
+Please visit our [Privacy Center](https://www.xfinity.com/privacy) to make a request. We will verify your identity before fulfilling your access, deletion, or correction request to help protect the security of your personal information.
 
-GOVERNMENT AND OTHER ENTITIES WHEN REQUIRED BY LAW OR TO PROTECT COMCAST AND OTHERS
+We will respond to your request within the time period required by applicable law. Some of the companies in our Family may not engage in activities that trigger certain of the rights listed in this section.
 
-There are times when we may be required by law to disclose information about you to third parties. This may happen with or without your consent, and with or without notice, in compliance with the terms of valid legal process such as a subpoena, court order, or search warrant.
+You may have additional rights and options based on where you live. Please review the [Supplemental Notice to U.S. Residents](https://www.xfinity.com/privacy/policy/additionalrights#us) or the [Supplemental Notice to Individuals Outside the U.S.](https://www.xfinity.com/privacy/policy/additionalrights#eea)
 
-If you subscribe to our Xfinity Video service, Comcast may be required to disclose information that personally identifies you to a governmental entity in response to a court order. In this case, the Cable Act requires that you be given the opportunity to appear in a court proceeding to contest any claims made in support of the court order, and the governmental entity must offer clear and convincing evidence that you are reasonably suspected of engaging in criminal activity and that the information sought would be material evidence in the case. For more information, see ["Your Rights and Our Limitations Under Federal Laws."](#your-rights)
+If you subscribe to a cable service or other service subject to the provisions of the Cable Act, please see our [Video and Streaming Entertainment](#video) section to learn more about your rights and our limitations under U.S. federal laws.
 
-A non-governmental entity, such as a civil litigant, can seek information that personally identifies you or your use of the Xfinity Video, Internet, or Voice Services only pursuant to a court order, and we are required by the Cable Act to notify you of such court order.
+Cookies and similar technologies
+--------------------------------
 
-We may also disclose information that personally identifies you as permitted by law and without your consent when it is necessary to protect our customers, employees, or property; in emergency situations; or to enforce our rights under our terms of service and policies.
+We and our service providers, advertisers, and other third parties use cookies and similar technologies (e.g., HTTP cookies, HTML 5, web beacons, GIFs, embedded scripts, ETags/cache browsers, hashed identifiers, software development kits) for many purposes, including to recognize you and your devices. For more information about our use of cookies and similar technologies and your opt-out choices, please see our [Cookie Notice](https://www.xfinity.com/privacy/policy/cookienotice).
 
-How we protect your information
--------------------------------
+How we secure your information
+------------------------------
 
-We follow industry-standard practices to secure the information we collect to prevent the unauthorized access, use, or disclosure of any personal information we collect and maintain. These security practices include technical, administrative, and physical safeguards, which may vary, depending on the type and sensitivity of the information. Although we take the responsibility of safeguarding your personal information seriously, no security measures are 100% effective and we cannot guarantee that these practices will prevent every unauthorized attempt to access, use, or disclose your information. Comcast also takes additional steps to increase the security and reliability of customer communications. We do not read your outgoing or incoming email, file attachments, video mail, private chat, or instant messages. However, we (along with our service providers) use software and hardware tools to help prevent and block "spam" emails, viruses, spyware, and other harmful or unwanted communications and programs from being sent and received over Comcast.net email and the Comcast Services. To help protect you and the Services against these harmful or unwanted communications and programs, these tools may automatically scan your emails, video mails, instant messages, file attachments, and other files and communications. We do not use these tools for marketing or advertising.
+We follow industry-standard practices to secure the information we collect to prevent unauthorized access, use, or disclosure of any personal information we collect and maintain. These security practices include technical, administrative, and physical safeguards, which may vary depending on the type and sensitivity of the information. Although we take the responsibility of safeguarding your personal information seriously, no security measures are 100% effective and we cannot guarantee that these practices will prevent every unauthorized attempt to access, use, or disclose your information.
 
 How long we keep your information
 ---------------------------------
 
-We keep your personal information for different lengths of time depending on the type of information and the business and legal requirements. For example, if you are a customer, we keep information that personally identifies you as long as you subscribe to one or more of our Services. If you no longer subscribe to a Service, we still may need that information for business and legal requirements, such as to protect against fraud, calculate taxes, or respond to legal requests. Other information is deleted automatically after a set period of time, often set by law, unless we are legally required to hold it longer, such as for pending litigation. We destroy, de-identify, or anonymize the information when it is no longer needed in identifiable form.
+We retain your personal information as long as we determine is necessary to fulfill the purposes for which it was collected, or as required by law.
 
-Children's Data
----------------
+When determining how long to retain your personal information, we consider the amount, nature, and sensitivity of the information; the potential risk of harm from unauthorized use or disclosure; the purposes for processing; applicable legal requirements; and our legitimate interests.
 
-Most of our online services are intended for general audiences and are not directed to children. In areas of our Services that may be directed to children, we may collect personal information as permitted by applicable law, and as described in this Privacy Policy and the Kids and Teens Privacy Notice linked below. We limit our processing of such information to providing the Services; communicating with you; understanding your use of and improving the Services; providing recommendations and personalizing the experience; providing contextual advertising and capping and measuring ads; and complying with law, preventing and investigating fraud and other illegal activities, and for other safety and security purposes. We share information with the categories of parties described in “When and To Whom We Disclose Information” above. To submit a request, access, delete, or correct personal information related to a child, please contact us at [comcast\_privacy@comcast.com](mailto:comcast_privacy@comcast.com).
+Personal information may exist in different systems used for different business or legal purposes, and retention periods may vary by use case. For example, if you purchase one of our subscription Services, we keep information that identifies you as long as you subscribe to that Service. After your subscription ends, we may still need that information for business and legal purposes, such as fraud protection, tax calculations, or responding to legal requests.
 
-For more information about how we process Kids and Teens personal information and the protections we provide in our Services, [click here](https://www.xfinity.com/privacy/policy/childrens-notice)
+We destroy, de-identify, or anonymize information when it is no longer needed in identifiable form. Other information is deleted automatically after a defined period as permitted by law, unless we are legally required to retain it longer (e.g., for pending litigation).
 
-The choices you have to control our use of personal information
----------------------------------------------------------------
+Information relating to children and teens
+------------------------------------------
 
-You have many choices about how we communicate with you and how we use or disclose your information. You can manage these settings in the [Xfinity Privacy Preferences Center.](https://www.xfinity.com/privacy/manage-preference) If you change your mind, you can update your preferences any time.
+Most of our online services are intended for general audiences and are not directed to children. In areas of our Services that may be directed to children, we may collect personal information as permitted by applicable law, and as described in this Privacy Policy and the [Privacy for Kids and Teens Notice](https://www.xfinity.com/privacy/policy/childrens-notice). We limit our processing of such information to providing the Services; communicating with you; understanding your use of and improving the Services; providing recommendations and personalizing the experience; providing contextual advertising and capping and measuring ads; and complying with law, preventing and investigating fraud and other illegal activities, and for other safety and security purposes. We share information with the categories of parties described in “When and How We Disclose Personal Information” above. To submit a request to access, delete, or correct personal information related to a child, please contact us at [Comcast\_Privacy@comcast.com](mailto:comcast_privacy@comcast.com).
 
-* * *
+For more information about how we process Kids and Teens personal information and the protections we provide in our Services, please see the [Privacy for Kids and Teens Notice.](https://www.xfinity.com/privacy/policy/childrens-notice)
 
-**For your convenience, we have created the Xfinity Privacy Preferences Center** **where you can manage:**
+International transfers
+-----------------------
 
-*   how we process personal information linked to your account for certain uses associated with audience measurement, analytics, and personalized advertising for third-party products and services based on your interests
-*   whether we use your sensitive personal information for personalized recommendations, advertising, and marketing
-*   your preferences regarding which cookies are stored by our website in your browser when you visit 
-*   your preferences regarding communications, offers, and notifications from us
+Certain personal information may be transferred to and processed in the United States and other countries where we have facilities, and in which the service providers that we engage or other third parties are located. This is necessary to provide our Services and for the purposes outlined in this Privacy Policy. The data protection laws in the United States and other jurisdictions may differ from the laws of your country of residence.
 
-You can find out more about the choices you have and set your preferences. If you change your mind, you can return any time to update it. Some of the choices are limited to our use of certain customer information and may require you to sign in to your account.
+For international transfers of your personal information, we implement appropriate safeguards as required by applicable law, which may include:
 
-We understand that sometimes you may want to speak to a Comcast representative who can assist you with your choices. You can contact Comcast at 1-800-XFINITY and ask us to put your name on our internal company “do not call,” “do not mail,” or “do not knock” list.
+*   Relying on an adequacy decision issued by the European Commission, the UK Secretary of State, or the Swiss Federal Council;
+*   Entering into Standard Contractual Clauses approved by the European Commission (and, for UK transfers, the International Data Transfer Addendum issued by the UK Information Commissioner's Office), including supplemental measures; and/or
+*   Applying other lawful transfer mechanisms or derogations as permitted under applicable data protection law.
 
-If you subscribe to Xfinity Voice Service, when you are interacting with one of our customer service representatives, such as on a call, in our offices, or during an online chat session, we may ask you for your oral consent to the use of your customer proprietary network information or “CPNI” for the purpose of reviewing your account and providing you with an offer for other products and services. If you provide consent, Comcast may use your CPNI only for the duration of that telephone call or discussion in order to offer you additional services. If you deny or restrict your approval for us to use your CPNI, you will suffer no effect, now or in the future, on how we provide any services to which you subscribe.
+You may request a copy of the relevant safeguards by contacting us at [Comcast\_Privacy@comcast.com](mailto:comcast_privacy@comcast.com).
 
-Additional privacy preferences may be available to you on the devices you use to access the Services. 
-
-How to access and correct the information in our records
---------------------------------------------------------
-
-Part of our commitment to transparency includes giving our customers access to the personal information we have about them. If you subscribe to our Services, you have the ability to see and correct your personally identifiable information through your online account services.
-
-Certain states may give you additional rights, as described in the “[Additional information regarding other laws and individual rights](https://www.xfinity.com/privacy/policy/staterights)” section of this Privacy Policy.
-
-All individuals may also make requests to access and correct certain personal information, and to have us delete certain personal information through our Privacy Center by visiting [xfinity.com/privacy/requests](https://www.xfinity.com/privacy/requests). 
-
-If you subscribe to an Xfinity Service, you may correct or update information in [your account](https://www.xfinity.com/overview) or by contacting us as described below. If you are an Xfinity Home customer, you can also correct or update your contact and emergency information in the Xfinity Home app. We will correct our records once we have verified that the changes you request are proper.
-
-If you subscribe to Xfinity TV, Internet, or Voice Services and would like to see your own personally identifiable information, other than your customer proprietary network information (CPNI), you may do so at your local Comcast office. To do so, please contact us by mail at the address below or by phone at [1-800-XFINITY](tel:18009346489), giving us a reasonable period of time to locate and, if necessary, prepare the information for review, and to arrange an appointment during regular business hours. You will need to have proper identification and will only be able to see the personally identifiable information in your account and no other account.
-
-If you make a written request for a copy of your Xfinity Voice or Mobile CPNI, we will provide you with the relevant information we have by mailing it to your account address, or to any person authorized by you, if we reasonably believe the request is valid. However, subscribers to our Xfinity Voice and Mobile Services should be aware that we generally do not provide them with records of any inbound or outbound calls or other records that we do not furnish in the ordinary course of business (for example, as part of a bill) or which are available only from our archives, without valid legal process such as a court order. In addition, we cannot correct any errors in customer names, addresses, or telephone numbers appearing in, or omitted from, our or our vendors' directory lists until the next available publication of those directory lists. Further, we may have no control over information appearing in the directory lists or directory assistance services of directory publishers or directory assistance providers that are not owned by us.
-
-Comcast reserves the right to charge you for the reasonable cost of retrieving and photocopying any information or documents that you request, where permitted by law.
-
-Your rights and our limitations under federal laws
---------------------------------------------------
-
-The federal Cable Act imposes limitations on our collection and sharing of information that personally identifies you when you subscribe to Services that use the facilities of the Comcast cable system. The Communications Act imposes restrictions on our use and sharing of CPNI when you use Services that are deemed telecommunications services.
-
-* * *
-
-**The Cable Act and Personally Identifiable Information**
-
-This Privacy Policy is designed to comply with Section 631 of the Cable Communications Policy Act of 1984, as amended, (the "Cable Act"). The Cable Act permits Comcast to use the cable system to collect personally identifiable information about you. Personally identifiable information is information that identifies you specifically; it does not include de-identified, anonymous, aggregate, or other data that does not identify you. We may collect personally identifiable information when it is necessary to render cable services or other services to you and to detect unauthorized reception or use of the services. We may use the cable system to collect personally identifiable information about you for additional purposes with your prior written or electronic consent. The Cable Act also permits Comcast to disclose personally identifiable information if the disclosure is necessary to render, or conduct a legitimate business activity related to, the cable service or other services provided to you; required by law or legal process; or limited to your name and address, subject to your opt-out consent. The frequency of any disclosure of personally identifiable information varies in accordance with our business needs and activities as described in this Policy.
-
-If you believe that you have been aggrieved by any act of ours in violation of the Cable Act or other applicable laws, we encourage you to contact us directly at [Comcast\_Privacy@comcast.com](mailto:Comcast_Privacy@comcast.com) in order to resolve your question or concern. You may also enforce the limitations imposed on us by the Cable Act as applicable with respect to your personally identifiable information through a civil lawsuit seeking damages, attorneys' fees, and litigation costs. Other rights and remedies may be available to you under federal or other applicable laws as well.
-
-This Privacy Policy neither supersedes, enhances, nor modifies any arbitration agreement to which you may be bound as a subscriber to one or more of the Services.
-
-* * *
-
-**The Communications Act and CPNI**
-
-Section 222 of the Communications Act of 1934, as amended (the "Communications Act"), provides additional privacy protections for information about the quantity, technical configuration, type, destination, location, and amount of your use of telecommunications services, including Xfinity Voice and Mobile Services, and the information about those services contained on your bills for those Services. This information is known as customer proprietary network information or "CPNI". CPNI does not include your name, address, or telephone number, which is defined by the Communications Act as "subscriber list information". However, that information is otherwise considered personally identifiable information.
-
-If you are a customer of Xfinity Voice or Mobile Service, or another Service that is subject to these requirements, you have the right, and Comcast has a duty, under the Communications Act and other applicable laws, to protect the confidentiality of your CPNI. In addition, the FCC's rules provide additional privacy protections and choices regarding use and sharing that are specific to our Voice and Mobile service that we describe in this Policy.
-
-Additional information regarding other laws and individual rights
------------------------------------------------------------------
-
-Your privacy may be impacted differently depending on where you live. If you're a resident of one of the following places, select your location to review the additional privacy notice and information that applies to you.
-
-[California Notice at Collection](https://www.xfinity.com/privacy/policy/staterights#california)
-
-[California, Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Maine, Maryland, Minnesota, Montana, Nebraska, Nevada, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, Utah, Virginia, and Washington](https://www.xfinity.com/privacy/policy/staterights#certain-states)
-
-[EEA, Switzerland, and the United Kingdom](https://www.xfinity.com/privacy/policy/staterights#eea)
-
-Changes to this Privacy Policy
+Updates to this privacy policy
 ------------------------------
 
 We may change this Privacy Policy over time as our business needs and those of our customers change. If we make material changes to this Privacy Policy that increase our rights to use personal information that we have previously collected about you, we will notify you through written, electronic, or other means so that you can make any necessary decisions about your ongoing use of our Services.
 
-How to contact us with questions about this Privacy Policy
-----------------------------------------------------------
+Contact us
+----------
 
-Send us a message: [Comcast\_Privacy@comcast.com](mailto:Comcast_Privacy@comcast.com)
+We encourage you to contact us with any questions or concerns, or you may also contact one of our designated local representatives listed in our [Supplemental Notice to Individuals Outside the U.S.](https://www.xfinity.com/privacy/policy/additionalrights#eea)
 
-Be sure to include your name and address, your Comcast account number (if applicable), and a daytime telephone number where we can reach you.
+Comcast Privacy Office
+
+1701 JFK Boulevard
+
+Philadelphia, PA 19103
+
+[Comcast\_Privacy@comcast.com](mailto:Comcast_Privacy@comcast.com)
+
+1-844-963-0138
+
+Service-Specific Information
+----------------------------
+
+This section provides additional details about the personal information we collect, use, and disclose in connection with specific Services we offer. The information in this section supplements, and should be read together with, the main body of this Privacy Policy. 
+
+Home solutions
+--------------
+
+Xfinity Home Solutions provides an integrated platform for home security and automation. The solution you build may include devices such as cameras, doorbells, door locks, thermostats, motion detectors and other sensors, gateways, and connected smart home devices and services such as self-managed monitoring through our mobile app and professional monitoring. The Home Solutions service may collect personal information about other individuals who reside in or visit your home when they interact directly or passively with enabled devices.
+
+Depending on which devices you choose to implement and which features you enable, in connection with Home Solutions, we may collect video, audio, motion, temperature, and environmental sensor information. This may include continuous or event-triggered video and audio recordings stored locally or in the cloud. We also collect home security event information (e.g., device status, configuration, arming/disarming activity, alert and notification history, and automation rules you create). If you enable professional monitoring, we share relevant information with monitoring center personnel and emergency dispatchers. 
+
+If you connect a third-party product (for example, a smart thermostat or smart lock) to your Xfinity Home security and automation service, the privacy policy of the third party will apply to the information it collects. We are not responsible for the privacy practices of third-party device manufacturers or operators. 
+
+Internet
+--------
+
+Xfinity’s Internet is a broadband service that delivers high-speed internet connectivity. To deliver internet connectivity, we process certain network-level information needed to route communications between your devices and the broader internet, including general location information such as the city or ZIP Code that correlates with the location of a Wi-Fi service access point or with the lease of your device IP address. 
+
+We also take additional steps to increase the security and reliability of customer communications. We do not read your outgoing or incoming email, file attachments, video mail, private chat, or instant messages. However, we and our service providers use software and hardware tools to help prevent and block spam, viruses, spyware, and other harmful communications and programs from being sent and received over Comcast.net email and the Services. These tools may automatically scan your emails, video calls, instant messages, file attachments, and other communications. We do not use information collected by these tools for marketing or advertising. 
+
+Mobile and Other Telephone Services
+-----------------------------------
+
+Xfinity Mobile provides wireless service to Xfinity members, and Xfinity Voice provides telephone services, including voicemail and caller ID. Depending on the features you enable, we may collect video, audio, location, motion, and network telemetry information. We may also collect the quantity, technical configuration, type, features, call history, and amount of your use of voice services (known as Customer Proprietary Network Information or “CPNI”). Certain mobile applications may collect device location, Wi-Fi parameters, IMS registration events, VoWifi call events, and network telemetry to support service optimization and routing. We do not sell your location data when you use Xfinity Mobile service, but may disclose this information when you direct us to do so. 
+
+In connection with providing mobile and other telephone services, we may disclose in the following ways: 
+
+*   **Public Safety Authorities**: If you have our Xfinity Voice Service, Comcast will disclose your name and contact information to public safety authorities such as 911/E911 and related emergency services.
+*   **Directory Services**: Your name, address, and telephone number may be sent to publishers to be printed in directories and posted in online directories. Once that information is printed or posted online, it is outside of our control and may be sorted or repackaged and made available again in different formats by anyone, including data aggregators, for a variety of purposes, including marketing. For a fee, you can choose to have a non-published number, which means that Comcast will not provide your name, address, and telephone number for publishing in the phone book and online directories. You can also choose to have a published number, but choose the “omit address feature,” which means we will not provide your street address for publishing in the phone book and online directories. If initiating service online, select “non-published” option, otherwise call 1-800-XFINITY to sign up.
+*   **Directory Assistance**: We may provide your name and telephone number to directory assistance services unless you have requested a non-published number.
+*   **Caller ID**: Caller ID features may identify your name and telephone number to the party you are calling. You can block your information from appearing on a single call by dialing \*86 before the call, or for all calls by contacting us to request permanent Caller ID blocking.
+
+Please note that while the non-published feature will keep your name, address, and telephone number out of printed and online directories over which Comcast exercises control, even a non-published phone number may exist in databases not controlled by Comcast – if, for example, your present telephone number or address was previously published under your name, or if you provided this information to businesses or government agencies. One way to help protect your privacy may be to request assignment of a new telephone number (with which your name has not previously been associated). You may also want to activate Caller ID Blocking or select the do-not-call option.
+
+_The Communications Act and CPNI_
+
+Section 222 of the Communications Act of 1934, as amended (the “Communications Act”), provides additional privacy protections for information about the quantity, technical configuration, type, destination, location, and amount of your use of telecommunications services, including Xfinity Voice and Mobile Services, and the information about those services contained on your bills for those Services. This information is known as customer proprietary network information, or “CPNI.” CPNI does not include your name, address, or telephone number, which is defined by the Communications Act as “subscriber list information.” However, that information is otherwise considered personally identifiable information. 
+
+If you are a customer of Xfinity Voice or Mobile Service, or another Service that is subject to these requirements, you have the right, and Comcast has a duty, under the Communications Act and other applicable laws, to protect the confidentiality of your CPNI. In addition, the FCC's rules provide additional privacy protections and choices regarding use and sharing that are specific to our Voice and Mobile service that we describe in this Privacy Policy.
+
+Video and Streaming Entertainment
+---------------------------------
+
+We provide digital streaming services, video platforms, and entertainment devices, such as Xfinity Stream, Xumo Play, NOW TV, and video content available through Xfinity and Xumo brand websites and apps. In connection with these Services, we may collect or disclose the following: 
+
+*   **Video selection and viewing activity**: We collect information about the content you browse, search for, are exposed to, interact with, rate, record, save to watchlists, and share, or content that is displayed to you, including titles, genres, channels, viewing duration, timestamps, impressions, and frequency of viewing. This information is used to deliver the content you selected; personalize our Services (including offering recommendations); tailor promotions, marketing messages, and strategy; measure content performance; and, for ad-supported Services, serve relevant advertising. Where applicable law limits the disclosure of personally identifiable video viewing information, we either obtain such consent to the disclosure, or we limit the disclosure to that which is permitted by law (such as for order fulfillment and request processing).
+*   **Authenticated Access**: If you access our Video or streaming Services through a third-party platform, site or service , we may send or receive account and entitlement information to authenticate your access and confirm your subscription. We may also share information back to that third-party platform for purposes including last-watched viewing functionality and advertising.
+*   **Xumo**: We may collect information from resellers or third parties that sell you a Xumo device, including purchase and account information necessary to activate and support your device. Xumo is a product of the Comcast Cable and Charter Communications joint venture and is governed by this Privacy Policy. 
+
+_The Cable Act and Personally Identifiable Information_
+
+This Privacy Policy is designed to comply with Section 631 of the Cable Communications Policy Act of 1984, as amended (the “Cable Act”). The Cable Act permits Comcast to use the cable system to collect personally identifiable information about you. Personally identifiable information is information that identifies you specifically; it does not include de-identified, anonymous, aggregate, or other data that does not identify you. We may collect personally identifiable information when it is necessary to render cable services or other services to you and to detect unauthorized reception or use of the services. We may use the cable system to collect personally identifiable information about you for additional purposes with your prior written or electronic consent. The Cable Act also permits Comcast to disclose personally identifiable information if the disclosure is necessary to render, or conduct a legitimate business activity related to, the cable service or other services provided to you; required by law or legal process; or limited to your name and address, subject to your opt-out consent. The frequency of any disclosure of personally identifiable information and the period during which such information will be maintained vary in accordance with our business needs and activities as described in this Privacy Policy.
+
+If you believe that you have been aggrieved by any act of ours in violation of the Cable Act or other applicable laws, we encourage you to contact us directly at [Comcast\_Privacy@comcast.com](mailto:Comcast_Privacy@comcast.com) in order to resolve your question or concern. You may also enforce the limitations imposed on us by the Cable Act as applicable with respect to your personally identifiable information through a civil lawsuit seeking damages, attorneys' fees, and litigation costs. Other rights and remedies may be available to you under federal or other applicable laws as well.
+
+This Privacy Policy neither supersedes, enhances, nor modifies any arbitration agreement to which you may be bound as a subscriber to one or more of the Services.
