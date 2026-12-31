@@ -1,7 +1,9 @@
 Terms of Service
 ================
 
-_Last updated: 23 November 2026_
+_Last updated: 30 December 2026_
+
+We've updated our Terms of Service to add a section on IPinfo Lite. Please see the IPinfo Lite section under IPinfo Data License.
 
 **Introduction**[](#introduction "Link to this section")
 --------------------------------------------------------
@@ -67,6 +69,14 @@ The End-User License described above applies to all IPinfo self-service plans. A
 *   Redistribution License: to redistribute, white-label or re-brand IPinfo Data as your own.
 
 If you would like a Commercial, OEM, Reseller or Redistribution license, please contact our sales team at [support@ipinfo.io](mailto:support@ipinfo.io).
+
+### IPinfo Lite[](#ipinfo-lite "Link to this section")
+
+IPinfo Lite data is free to use, including in commercial products and services, and is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0) at [https://creativecommons.org/licenses/by-sa/4.0/](https://creativecommons.org/licenses/by-sa/4.0/). You must give IPinfo attribution as that license requires, for example "IP address data is powered by IPinfo" with a link to [ipinfo.io](https://ipinfo.io/).
+
+The restrictions under Scope of the IPinfo Services License, License Types, and Caching, Records and Deletion do not apply to IPinfo Lite data. If these Terms conflict with CC BY-SA 4.0 for IPinfo Lite data, CC BY-SA 4.0 applies.
+
+If you want to use IPinfo Lite data without attribution, or on different terms, you need a paid subscription under a separate written agreement with IPinfo. Please contact [support@ipinfo.io](mailto:support@ipinfo.io) to be connected to a sales team member.
 
 ### **Caching, Records and Deletion**[](#caching-records-and-deletion "Link to this section")
 
