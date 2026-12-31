@@ -114,11 +114,17 @@ Discover how Harris, Hardy & Johnstone reduced hour-long reviews into minutes wi
 
 *   Legal professionals
 *   [Law enforcement](https://legal.thomsonreuters.com/en/legal/law-enforcement)
+*   Government agencies
 
 *   [City attorneys](https://legal.thomsonreuters.com/en/legal/city-attorneys)
 *   [Courts](https://legal.thomsonreuters.com/en/legal/courts)
 *   [Prosecutors](https://legal.thomsonreuters.com/en/legal/prosecutors)
 *   [Public defenders](https://legal.thomsonreuters.com/en/legal/public-defenders)
+
+*   [Investigation](https://legal.thomsonreuters.com/en/legal/investigation-solutions)
+*   [Data quality](https://legal.thomsonreuters.com/en/legal/data-quality-solutions)
+*   [Identity verification](https://legal.thomsonreuters.com/en/legal/identity-verification)
+*   [Fraud prevention & detection](https://legal.thomsonreuters.com/en/legal/fraud-prevention-detection)
 
 ![Waypoint graphic](/content/dam/ue/en-us/images/navigation-waypoints/group_150_4.svg)
 
