@@ -330,7 +330,7 @@ Where we agree to correct your Personal Information, we will use reasonable step
 
 **Erasure**
 
-You can delete your account, or remove certain Personal Information, by logging into your WeChat account and following the account deletion instructions [here](https://help.wechat.com/cgi-bin/micromsg-bin/oshelpcenter?opcode=2&lang=en&plat=ios&id=180323e2Ermm180323yqauAZ&Channel=helpcenter). Subsequent to account deletion, aggregated registration data is retained for spam prevention and systems security purposes.
+You can delete your account, or remove certain Personal Information, by logging into your WeChat account and following the account deletion instructions [here](https://cs.help.wechat.com/hc/en-us/articles/11916893901455-How-Do-I-Control-My-Personal-Data). Subsequent to account deletion, aggregated registration data is retained for spam prevention and systems security purposes.
 
 Note that we will not be able to delete your account if you have a positive balance in your Weixin Pay or WeChat Pay account or are the administrator of an Official Account or Mini Program.
 
@@ -368,7 +368,7 @@ You may request we stop processing and just store the Personal Information we ho
 
 **Portability**
 
-You have the right to receive a copy of certain of your Personal Information in a structured, commonly used and machine-readable format. This comprises any Personal Information we process on the basis of your consent (e.g., Shared Information and content saved to Favorites) or pursuant to our contract with you (e.g., profile data), as described in the section [**"How do we use your information?"**](#pp_how). You can exercise your right to export your data by following the instructions [here](https://help.wechat.com/cgi-bin/micromsg-bin/oshelpcenter?opcode=2&lang=en&plat=ios&id=180323e2Ermm180323yqauAZ&Channel=helpcenter).
+You have the right to receive a copy of certain of your Personal Information in a structured, commonly used and machine-readable format. This comprises any Personal Information we process on the basis of your consent (e.g., Shared Information and content saved to Favorites) or pursuant to our contract with you (e.g., profile data), as described in the section [**"How do we use your information?"**](#pp_how). You can exercise your right to export your data by following the instructions [here](https://cs.help.wechat.com/hc/en-us/articles/11916362921871-FAQ-for-Data-Export).
 
 You also have the right to request that we transfer that Personal Information to another party. If you wish for us to transfer the Personal Information to a third party, please ensure you provide details of such party. Note that we can only make such transfers where it is technically feasible. We are not responsible for the security of the Personal Information or its processing once received by the third party.  
 
@@ -376,7 +376,7 @@ You also have the right to request that we transfer that Personal Information to
 
 You may object to our use of your Personal Information that we use on the basis of our legitimate interests (e.g., when we use your Personal Information to ensure account security). If you object to such processing, please complete the request form [here](https://support.wechat.com/cgi-bin/mmsupportacctnodeweb-bin/t/dsr/index?lang=en).
 
-To the extent provided by applicable laws and regulations, you may withdraw any consent you previously provided to us by following the instructions set out [here](https://help.wechat.com/cgi-bin/micromsg-bin/oshelpcenter?opcode=2&lang=en&plat=ios&id=180323e2Ermm180323yqauAZ&Channel=helpcenter).
+To the extent provided by applicable laws and regulations, you may withdraw any consent you previously provided to us by following the instructions set out [here](https://cs.help.wechat.com/hc/en-us/articles/11916893901455-How-Do-I-Control-My-Personal-Data).
 
 11\. CHANGES TO THIS PRIVACY POLICY
 -----------------------------------
