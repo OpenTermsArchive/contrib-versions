@@ -468,6 +468,7 @@ We store personal data only for as long as is necessary for the respective purpo
 *   Support data (e.g., Zendesk tickets including applications via [careers@gumb.app](mailto:careers@gumb.app)): Until deletion is requested or statutory retention obligations apply, usually up to 24 months.
 *   Analytics data (e.g., GA4): 14 months.
 *   Contentsquare recordings: 1 month.
+*   Attendance reports for download: 7 days.
 *   Error data (Sentry): 90 days. After expiry, data is deleted or anonymized, unless longer storage is necessary for legal defense.
 
 18 Update of the Privacy Policy
