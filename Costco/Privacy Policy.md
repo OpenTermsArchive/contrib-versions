@@ -4,7 +4,7 @@ Costco Wholesale Corporation Your Privacy Rights
 
 [View Canada privacy policy](https://www.costco.ca/privacy-policy.html)
 
-Last Updated October 22, 2026
+Last Updated January 1, 2027
 
 You can print a [pdf of this Notice](https://gdx-assets.costco.com/adobe/assets/urn:aaid:aem:feea0337-86eb-4cb1-a03e-559f8bd44745/original/as/Your%20Privacy%20Rights%20-%20Costco.pdf) for your reference.
 
@@ -12,11 +12,11 @@ This Privacy Notice explains how Costco Wholesale Corporation’s United States 
 
   
 
-This Privacy Notice applies when you: access or use our websites or mobile applications that link to this Privacy Notice (our “Online Services”; become a Costco member; shop at our warehouses or services centers; or contact or otherwise interact with us (collectively, the “Services”). This Privacy Notice does not apply to content or sites operated by other companies that are linked to or from the Services, or to any products, mobile applications, or services provided by third parties.
+This Privacy Notice applies when you: access or use our websites or mobile applications that link to this Privacy Notice (our “Online Services”; become a Costco member; shop at our warehouses or services centers; visit our corporate offices or other locations, receive promotional or other email correspondence from us, or contact or otherwise interact with us (collectively, the “Services”). This Privacy Notice does not apply to content or sites operated by other companies that are linked to or from the Services, or to any products, mobile applications, or services provided by third parties.
 
   
 
-We will update this Privacy Notice when necessary to reflect changes in our Services, how we use personal information, or applicable law. The “Effective Date” at the top of this Notice indicates when this Privacy Notice was last revised.
+We will update this Privacy Notice when necessary to reflect changes in our Services, how we use personal information, or applicable law. The “Last Updated” date at the top of this Notice indicates when this Privacy Notice was last revised.
 
 *   [Personal Information We Collect](#info)
 *   [Cookies, Mobile IDs and Similar Technologies](#cookies)
@@ -42,6 +42,7 @@ Information you provide directly.
 *   **Membership information** such as account number, identity document information (e.g., driver's license or passport), date of birth, photograph, online account credentials, and employer name (if you sign up for membership via your employer).
 *   **Demographic information** such as age or gender, veteran status, or membership in organizations that offer discounted Costco memberships.
 *   **Commercial information** such as payment card information, delivery information, billing address, and other payment details. We also collect information you provide in order to utilize certain offerings, such as travel documentation you provide in connection with bookings through Costco Travel, and facial images and measurements when you use the virtual eyeglasses feature on our website.
+*   **Travel information.** If you book flights, cruises, hotels, rental cars and other travel-related goods or services, we are acting as an agent connecting you to various travel providers and may collect financial information, travel document details including government-issued identity numbers and documents, trip details, citizenship, gender, date of birth, payment card information, special needs information, travel preferences, loyalty program details, and emergency contact details on those providers’ behalf. When you make a reservation for someone else through us, we will ask you for their personal information. You should ensure that you have the consent of other individuals before providing us with their information. By providing us with that information, we consider that you have these other individuals’ consent and authorization to provide us with their personal information and to make bookings on their behalf in accordance with our travel providers’ privacy policies. If you do not have such consent and authorization, do not send us their personal information.
 *   **Any additional information you choose to provide,** including questions, survey responses, and feedback. When you use the virtual assistant or chat features on our Services, you provide consent for us and our service providers to collect, monitor, and process the content of your chat (that is, the words you type into the chat feature and the responses you receive).
 
 Information we collect through our interactions with you.
@@ -71,14 +72,26 @@ Information we create or generate.We generate new information relating to you by
 Information concerning minors. We do not collect personal information knowingly from individuals under 16. We process personal information relating to individuals under 16 only when provided to us by an adult in connection with the provision of a Service, such as to make travel reservations, prescription fulfillment, optical or hearing aid services, or as part of our legal or risk management activities.  
   
 
-Costco limits its processing of personal information relating to individuals we can identify as ages 16-17 to what is necessary to provide the requested Service and does not sell such information knowingly.
+Costco limits its processing of personal information relating to individuals we can identify as ages 16-17 to what is necessary to provide the requested Service and does not sell such information knowingly. Membership and online accounts associated with individuals under age 18 are automatically opt-out of sale and sharing of personal information with third parties, use for targeted advertising or marketing profiles, and use of personalized advertising digital trackers.
 
 ### COOKIES AND SIMILAR DIGITAL TRACKING TECHNOLOGIES
 
-Costco and our vendors, suppliers, and advertising providers use digital trackers. Digital trackers include cookies, pixels, and web beacons placed on your browser when you use the Services, advertising identifiers accessed on your mobile device, and collection of your IP addresses and device identifiers when you use our Services. We use these trackers to collect personal information about you and your online activities over time and across different websites or services.  
+Costco and our vendors, suppliers, and advertising providers use digital trackers. Digital trackers include cookies, pixels, and web beacons placed on your browser when you use the Services, advertising identifiers from your browser or device and collection of your IP addresses and or other device identifiers when you use our Services. We use these trackers to collect personal information about you and your online activities over time and across different websites or services.  
   
 
 You can opt out of tracking by certain types of digital trackers, as described under Your Privacy Choices. You also may opt out of placement of digital trackers by enabling Global Privacy Control, if supported, on your browser. Our Online Services are designed to honor Global Privacy Control signals.
+
+  
+
+**Global Privacy Controls.** Global Privacy Controls (GPC) signals can be enabled on your browser. If you visit a US Costco website or app with GPC enabled, Costco will automatically opt-out any membership, online account, or device it can associate with you from:
+
+*   Sale or sharing of your personal information to third parties
+*   Use of your personal information for targeted advertising or marketing profiles
+*   Use personalized advertising trackers on your devices; and
+*   Receipt of marketing or promotional email or direct mail from Costco.
+*   These actions occur automatically, as required by state law, without further action from you, and are not reversible.
+
+  
 
 ### OUR USE OF PERSONAL INFORMATION
 
@@ -87,6 +100,7 @@ We use the personal information we collect for the following purposes:
 *   **Identification.** To identify you and confirm your membership status when you visit one of our locations, or otherwise interact with the Services. For example, you may be asked to show or scan your membership card or digital membership, including your photograph, when entering or while visiting a location, to complete a transaction, or when exiting a location.
 *   **Product and service delivery.** To facilitate and fulfill transactions, maintain your account, and provide product recall or other information relating to products and Services purchased.
 *   **Business operations.** To manage, operate, and improve our business, such as monitoring the performance of our Services, optimizing internal operations, testing, troubleshooting and securing our networks, data, and systems, understanding our customer base and the effectiveness of our marketing events, promotional campaigns, and publications, and diagnosing or fixing technology problems.
+*   **Booking travel arrangements.** Travel-related personal information is required for booking your trip, contacting you in association with your trip, providing mandatory information to travel providers and government authorities, personalizing your travel experiences, and for other purposes identified by the applicable travel providers in their privacy notices. We may retain some or all of this information in order to provide services to you in association with your bookings.
 *   **Product improvement, development and research.** To improve our products, develop, test, and enhance our systems, processes, products or features, and conduct research, including training Artificial Intelligence tools and Large Language Models used to support our business operations.
 *   **Customer support.** To respond to your inquiries and send you information and notices about your membership account such as updates, order confirmations, delivery and pick-up notices, security alerts, and support and administrative messages.
 *   **Marketing, advertising, and personalization.** To recommend products and services to you and tailor our interactions with you and the content we display to you in our Services and communications.
@@ -169,7 +183,7 @@ We provide choices about the personal information we collect about you. The choi
 
   
 
-**Online Tracking** You may opt-out of digital trackers that support targeted advertising by visiting the Cookie Settings page. Your choice to opt out of targeted advertising trackers is specific to the device, website, and browser you are using, and is deleted when you clear your browser’s cookies. Although you cannot opt-out of strictly necessary, functional, and performance trackers through our Cookie Settings, in most cases, you can disable such trackers through your browser or device settings. If you choose to disable these trackers, it will affect how our Services function and may prevent you from using certain features. You also may opt out of placement of digital trackers used for targeted advertising by enabling Global Privacy Control on a supported website browser. Because Costco may not be able to associate a signal sent from your browser with your membership information, we recommend that you also submit an opt out request through [Your Privacy Choices](https://www.costco.com/DNSMIView) if you wish to opt out of the processing of other (offline) personal information for targeted advertising or other sales to third parties
+**Digital Tracking** You may opt-out of digital trackers that support targeted advertising by visiting the Cookie Settings page. Your choice to opt out of targeted advertising trackers is specific to the device, website, and browser you are using, and is deleted when you clear your browser’s cookies. Although you cannot opt-out of strictly necessary, functional, and performance trackers through our Cookie Settings, in most cases, you can disable such trackers through your browser or device settings. If you choose to disable these trackers, it will affect how our Services function and may prevent you from using certain features. You also may opt out of placement of digital trackers used for targeted advertising by enabling Global Privacy Control on a supported website browser. Because Costco may not be able to associate a signal sent from your browser with your membership information, we recommend that you also submit an opt out request through [Your Privacy Choices](https://www.costco.com/DNSMIView) if you wish to opt out of the processing of other (offline) personal information for targeted advertising or other sales to third parties
 
   
 
@@ -181,7 +195,7 @@ We provide choices about the personal information we collect about you. The choi
 
   
 
-**Precise location information.**  Our Online Services will ask for your consent to use your device's precise location. If you do not consent, we will not collect that information, but some Online Services features may not work. You can withdraw your consent for use of precise location at any time by turning off the precise location feature for the Online Services in your device settings.
+**Precise location information.**  Our Online Services will ask for your consent to use your device's precise location. If you do not consent, we will not collect that information, but some Online Services features may not work. You can withdraw your consent for use of precise location at any time by turning off the precise location feature for the Online Services in your device settings. Costco uses precise location information solely to provide requested services to you and does not sell or share such information to third parties.
 
   
 
@@ -195,11 +209,11 @@ We provide choices about the personal information we collect about you. The choi
 
 ### STATE-SPECIFIC PRIVACY RIGHTS
 
-You may have additional privacy rights under the law of the state in which you live. This section describes those rights for residents of **Arkansas, Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Maryland, Minnesota, Montana, Nebraska, Nevada, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, Utah, Virginia, and Washington**. If you are a resident of California, your privacy rights are described in the [California Privacy Rights](#cppa) section below.
+You may have additional privacy rights under the law of the state in which you live. This section describes those rights for residents of **Alabama, Arkansas, Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Louisiana, Maryland, Minnesota, Montana, Nebraska, Nevada, New Hampshire, New Jersey, Oklahoma, Oregon, Rhode Island, Tennessee, Texas, Utah, Vermont, Virginia, and Washington**. If you are a resident of California, your privacy rights are described in the [California Privacy Rights](#cppa) section below.
 
   
 
-**COLORADO, CONNECTICUT, DELAWARE, INDIANA, IOWA, KENTUCKY, MARYLAND, MINNESOTA, MONTANA, NEBRASKA, NEW HAMPSHIRE, NEW JERSEY, OREGON, RHODE ISLAND, TENNESSEE, TEXAS, UTAH, AND VIRGINIA**
+**ALABAMA, COLORADO, CONNECTICUT, DELAWARE, INDIANA, IOWA, KENTUCKY, LOUISIANA, MARYLAND, MINNESOTA, MONTANA, NEBRASKA, NEW HAMPSHIRE, NEW JERSEY, OKLAHOMA, OREGON, RHODE ISLAND, TENNESSEE, TEXAS, UTAH, VERMONT, AND VIRGINIA**
 
 You have the right to access, delete, and correct certain personal information we collect about you. When you request access to personal information, you have the right to receive that information in a portable and readily usable format. You also have the right to opt out of the sale of your personal information or use of personal information for targeted advertising. You have a right to limit our use of personal information considered sensitive. You also have a right not to receive discriminatory or retaliatory treatment for the exercise of your privacy rights.  
   
@@ -209,7 +223,7 @@ Some states provide their residents with the right to request a list of specific
 
 _**Making a Data Rights Request**_  
 
-You or your authorized agent may submit a request to exercise your access, deletion, and correction rights by submitting a [Data Rights Request](https://www.costco.com/RightsRequest) or calling 1-800-605-3364. We cannot respond to your request or provide you with personal information if we cannot verify your identity or authority to make the request and confirm that the personal information relates to you. We use personal information provided in connection with the verification process solely to verify your identity or the authority of your authorized agent.
+You or your authorized agent may submit a request to exercise your access, deletion, and correction rights by submitting a [Data Rights Request](https://www.costco.com/RightsRequest) or calling 1-800-605-3364. In order to process your request we are required to verify your identity or authority to make the request and confirm that the personal information subject to your request relates to you. We use personal information provided in connection with the verification process solely to verify your identity or the authority of your authorized agent.
 
   
 
@@ -222,18 +236,18 @@ If we deny your request, or you disagree with any action Costco takes or decline
   
 _**Opting Out of Sale and Targeted Advertising**_  
 
-You or your authorized agent may submit a request to opt out of targeted advertising, development of marketing inferences or profiles, and the sale of personal information by visiting our [Your Privacy Choices](https://www.costco.com/DNSMIView) webpage. Because we may not be able to associate your online activities with your membership, we recommend that you opt out of targeted advertising digital trackers, on our Cookie Settings page in addition to submitting the Your Privacy Choices webform.
+You or your authorized agent may submit a request to opt out of targeted advertising, development of marketing inferences or profiles, and the sale of personal information by visiting our [Your Privacy Choices](https://www.costco.com/DNSMIView) webpage. Because we may not be able to associate your online activities with your membership, we recommend that you opt out of personalized advertising digital trackers on our Cookie Settings page in addition to submitting the Your Privacy Choices webform.
 
   
 
 _**Sensitive Personal Information**_
 
-Costco will request your consent for processing sensitive personal information for purposes other than as necessary to provide you with a product or service you request, or as required by law. You may revoke your consent at any time. For example, you may revoke your consent to the use of device precise location information through our app by turning off the precise location feature in the app settings on your device.  
+Costco will request your consent for processing sensitive personal information for purposes other than as necessary to provide you with a product or service you request, or as required by law. You may revoke your consent at any time. For example, you may revoke your consent to the use of device precise location information through our app by turning off the precise location feature in the app settings on your device. Costco does not sell sensitive personal information to third parties.  
   
 
 _**Automated Decision Making**_
 
-You have the right to request that Costco not engage in certain types of automated decision making about you. Costco does not use automated decision making that is subject to this right. For that reason, we do not accept requests for access to, or to opt out of, automated decision making processes.  
+You have the right to request that Costco not engage in certain types of automated decision making about you. Costco does not use automated decision making in the provision of the Services. For that reason, we do not accept requests for access to, or to opt out of, automated decision making processes from our members, customers, or users.  
   
 
 _**Consumer Health Data**_
@@ -257,7 +271,7 @@ Costco does not use or disclose personal information relating to teens for targe
 
 **NEVADA**
 
-Residents of Nevada have the right to opt out of the sale of certain types of their information to other companies who will sell or license their information to others. At this time, Costco does not engage in such sales. If you are a Nevada resident and would like more information about our privacy practices, please email [Costcoprivacy@costco.com](mailto:Costcoprivacy@costco.com).
+Residents of Nevada have the right to opt out of the sale of certain types of their information to other companies who will sell or license their information to others. At this time, Costco does not engage in such sales.
 
   
 
@@ -350,7 +364,7 @@ California residents have the right to request that a business limit its process
 
 _Right to Access, Notice, and Opt Out for Automated Decision Making_
 
-You have the right to prior notice and an opportunity to opt out of the use of your personal information for certain types of automated decision making. You also have the right to request access to automated decision making information relating to you. Costco does not use automated decision making that is subject to these rights. For that reason, we do not accept requests to access or opt out of automated decision making.
+You have the right to prior notice and an opportunity to opt out of the use of your personal information for certain types of automated decision making. You also have the right to request access to automated decision making information relating to you. Costco does not use automated decision making subject to these rights in the provision of the Services. For that reason, we do not accept requests for access to, or to opt out of, automated decision making processes from our members, customers, or users.
 
   
 
@@ -418,7 +432,7 @@ ALPR information is subject to Costco’s access control processes and procedure
 
   
 
-Costco’s use of ALPR is reviewed through our privacy assessment process at least every two years. ALPR Information is stored for approximately 180 days before it is permanently deleted, unless we need to retain the information for compliance with applicable law, investigation of specific incidents, upon request of law enforcement, or other valid legal processes.
+Costco’s use of ALPR is reviewed through our privacy assessment process at least every two years. ALPR Information is stored for approximately 30 days before it is permanently deleted, unless we need to retain the information for compliance with applicable law, investigation of specific incidents, upon request of law enforcement, or other valid legal processes.
 
   
 
