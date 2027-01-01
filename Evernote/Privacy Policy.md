@@ -268,9 +268,9 @@ We do not use your Input or Output to train our artificial intelligence models o
 
 Third-party AI services, for example Claude or ChatGPT, that you choose to connect to your Evernote account, are separate from the AI Features described above and do not act as Evernote service providers. Their own terms of service and privacy policies govern how they process your data, and Evernote does not control that processing. See “How do we disclose your data?” for more information.
 
-*   [Privacy Center](https://evernote.com/en-us/privacy)
-*   [Privacy Policy](https://evernote.com/en-us/privacy/policy)
-*   [Region-Specific Information](https://evernote.com/en-us/privacy/regional)
-*   [3 Laws of Data Protection](https://evernote.com/en-us/privacy/3-laws-of-data-protection)
-*   [Transparency Report](https://evernote.com/en-us/privacy/transparency-report)
-*   [Vendors](https://evernote.com/en-us/privacy/vendors)
+*   [Privacy Center](https://evernote.com/privacy)
+*   [Privacy Policy](https://evernote.com/privacy/policy)
+*   [Region-Specific Information](https://evernote.com/privacy/regional)
+*   [3 Laws of Data Protection](https://evernote.com/privacy/3-laws-of-data-protection)
+*   [Transparency Report](https://evernote.com/privacy/transparency-report)
+*   [Vendors](https://evernote.com/privacy/vendors)
