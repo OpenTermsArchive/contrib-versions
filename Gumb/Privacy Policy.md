@@ -1,4 +1,4 @@
-*   Last Updated: November 19, 2026
+*   Last Updated: December 30, 2026
 *   26 min read
 
 Contents
@@ -143,6 +143,10 @@ The processing is carried out:
 *   otherwise pursuant to Art. 6 para. 1 lit. f GDPR on the basis of our legitimate interest in the proper response to inquiries.
 
 For the management and documentation of support requests, we use Zendesk, a service of Zendesk, Inc., USA. Zendesk acts as a processor pursuant to Art. 28 GDPR. The use of Zendesk is based on our legitimate interest in efficient and structured processing of support requests (Art. 6 para. 1 lit. f GDPR).
+
+If you book a video call with us online, we use Cal.com (Cal.com, Inc., USA) for this. On our behalf, Cal.com processes your name, email address, booking details, and technical data such as your IP address in the USA. Learn more in the [Cal.com privacy policy](https://cal.com/privacy).
+
+Depending on what we agree, we hold the call on Cal Video, Google Meet, Microsoft Teams, or Discord. The privacy policy of that provider then also applies.
 
 A transfer of personal data to the USA cannot be ruled out. This transfer takes place on the basis of the EU Standard Contractual Clauses pursuant to Art. 46 GDPR and - where applicable - on the basis of the provider’s certification under the EU-U.S. Data Privacy Framework. However, it cannot be completely ruled out that U.S. authorities may access personal data in individual cases.
 
@@ -486,7 +490,7 @@ Email: [privacy@gumb.app](mailto:privacy@gumb.app)
 
 Date of Entry into Force: September 20, 2020
 
-_Last Updated: November 19, 2026_
+_Last Updated: December 30, 2026_
 
 Questions about data protection?
 --------------------------------
