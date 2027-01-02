@@ -236,7 +236,7 @@ If you place an order online via our website or apps, we collect the data necess
 
 For payment processing, we use the following external payment service providers, who process your payment data as independent controllers:
 
-*   Stripe: Stripe Payments Europe, Ltd., 1 Grand Canal Street Lower, Dublin, Ireland. [Stripe privacy policy](https://stripe.com/en/privacy)
+*   Stripe: Stripe Payments Europe, Ltd., 1 Grand Canal Street Lower, Dublin, Ireland. [Stripe privacy policy](https://stripe.com/privacy)
 *   Wallee: Wallee Group AG, Neuwiesenstrasse 15, 8400 Winterthur, Switzerland. Creates the QR‑bills in CHF on our behalf. [Wallee privacy policy](https://wallee.com/privacy_policy.html)
 *   PayPal: PayPal (Europe) S.à r.l. et Cie, S.C.A., 22‑24 Boulevard Royal, L‑2449 Luxembourg. Now only for past payments (refunds, chargebacks). [PayPal privacy policy](https://www.paypal.com/us/legalhub/privacy-full)
 
@@ -444,7 +444,7 @@ If you wish to be included in our **applicant pool**, we obtain your express con
 
 Wellfound may transfer data to the USA; the basis is EU Standard Contractual Clauses. Further information: [Wellfound privacy policy](https://wellfound.com/privacy)
 
-You can also apply to us via the **Indeed platform** (Indeed Inc., USA). We process your personal data (master data, resume, certificates, cover letter) exclusively for the decision on an employment relationship. The legal basis is Art. 6 para. 1 lit. b GDPR (implementation of pre-contractual measures) in conjunction with § 26 BDSG. Indeed may transfer data to the USA; the basis is EU Standard Contractual Clauses as well as certification under the EU-U.S. Data Privacy Framework. Further information: [Indeed privacy policy.](https://www.indeed.com/legal/privacy)
+You can also apply to us via the **Indeed platform** (Indeed Inc., USA). We process your personal data (master data, resume, certificates, cover letter) exclusively for the decision on an employment relationship. The legal basis is Art. 6 para. 1 lit. b GDPR (implementation of pre-contractual measures) in conjunction with § 26 BDSG. Indeed may transfer data to the USA; the basis is EU Standard Contractual Clauses as well as certification under the EU-U.S. Data Privacy Framework. Further information: [Indeed privacy policy.](https://hrtechprivacy.com/brands/indeed)
 
 15 Participation in Sweepstakes
 -------------------------------
